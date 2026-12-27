@@ -20,3 +20,4 @@ If `docs/spec/` is empty, STOP and ask for the spec.
 6. Evidence to `reports/NNN.md`. Owner merges.
 After 3 failed fixes, stop and question the design.
 Writing shortcuts: add `shortcut: <what> | revisit when <trigger>` and list in docs/DEBT.md.
+MetaEditor MCP compile_file: use absolute paths (relative path returned file not found, see reports/000-smoke.md).
