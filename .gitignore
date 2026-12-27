@@ -1,0 +1,6 @@
+*.ex5
+*.log
+.env
+mcp_config.json
+*.set.local
+research/data/
