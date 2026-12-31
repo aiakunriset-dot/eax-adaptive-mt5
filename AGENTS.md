@@ -1,9 +1,17 @@
 # EAX Adaptive MT5 - agent rules
 
 Read `.agents/skills/quant-pro/SKILL.md` and `docs/DECISIONS.md` before any task.
-Status: NOT READY / DISARMED. DESIGN FREEZE, PRD and DEVELOPMENT remain HOLD; G7 is SEALED.
-Active baseline: MDR-20261231-29. Read [docs/spec/ACTIVE-DESIGN.md](docs/spec/ACTIVE-DESIGN.md) and [docs/spec/HANDOFF-CURRENT.md](docs/spec/HANDOFF-CURRENT.md) before work. The [Notion MDR](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048) is the canonical owner decision register; the repository is the versioned implementation/evidence record. On conflicts or missing sources STOP and reconcile. Do not use archived draft SPEC-v2.1 or HANDOFF-v1.3 as an active spec.
-Only explicitly authorized documentation or bounded non-trading evidence tasks may proceed while HOLD. Do not create PRD, production code, tickets, run tests, or enable demo/live trading under documentation-only authority. Antigravity remains the sole code writer (D01); owner merges.
+Status: NOT READY / DISARMED. LOGICAL DESIGN FROZEN per MDR-20270101-01; physical contract PARTIALLY VERIFIED; PRD and DEVELOPMENT remain HOLD; G7 is SEALED.
+Active design baseline: MDR-20261231-29, logically frozen by MDR-20270101-01. Read [docs/spec/ACTIVE-DESIGN.md](docs/spec/ACTIVE-DESIGN.md) and [docs/spec/HANDOFF-CURRENT.md](docs/spec/HANDOFF-CURRENT.md) before work. The [Notion MDR](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048) is the canonical owner decision register; the repository is the versioned implementation/evidence record. On conflicts or missing sources STOP and reconcile. Do not use archived draft SPEC-v2.1 or HANDOFF-v1.3 as an active spec.
+Only explicitly authorized documentation or bounded non-trading evidence tasks may proceed while HOLD. Do not create PRD, production code, tickets, run tests, or enable demo/live trading under documentation-only authority. Antigravity remains the production code writer (D01); Codex has temporary delegation only for isolated non-trading technical proof/harness per MDR-20270101-01. Owner merges.
+
+## Shared engineering methods (100x + CLI-Anything)
+
+Read the [shared agent protocol](https://app.notion.com/p/447fe767ef7a81cab886c6e5849a0817). Owner/MDR and repository safety rules take precedence; quant-pro remains the single engineering pipeline. CLI-Anything is optional automation methodology; 100x v0.2.1 is optional verification assistance, not a runtime dependency or authorization. Use its methods even when the local CLI is unavailable. Upstream source and installation: [100x](https://github.com/DeadInternetStudios/100x-engineer-skill/tree/9b1c8be5fb27fde9682f1b7e830227a9a0d21132).
+
+- Risk-critical: specify falsifiable state, transitions, pre/postconditions, invariants and conditional liveness as relevant. Test boundaries and failure cases first; use isolated mutation/negative controls to demonstrate the check catches defects, retain counterexamples and exact evidence. Finite/bounded checks do not prove full EA correctness. Reuse existing TPV, native MT5 and Python research tooling; avoid a parallel test framework or ledger.
+- Tiny/standard work stays proportionate to quant-pro. No prototype-first for risk-critical changes, no speculative features, no autonomous build/deploy, no automatic reviewer with approvals off, no weakening verification or permissions. Do not run 100x cook, overnight, grind, init/build or other write/test operations under HOLD except explicitly authorized isolated non-trading proof tasks. Never run arbitrary ledger commands; inspect each command first. No G7, order, position, AutoTrading, production code, PRD or ticket changes. No main edits without owner merge.
+- No automatic plugin installation, external reviewer, helper, browser or upload. If approved local 100x is installed, check version/discovery and effective preview-off settings first. No extra Node or CLI dependency in EAX execution. No claimed installation, benchmark gain or formal proof without actual evidence.
 
 ## Hard rules
 - Demo account only. Check the account type before using any terminal tool; if it is not demo, STOP.
