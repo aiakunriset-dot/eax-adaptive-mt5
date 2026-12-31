@@ -1,8 +1,9 @@
 # EAX Adaptive MT5 - agent rules
 
 Read `.agents/skills/quant-pro/SKILL.md` and `docs/DECISIONS.md` before any task.
-Status: NOT READY / DISARMED. Spec: v2.1 plus Handoff v1.3 (export both into `docs/spec/`).
-If `docs/spec/` is empty, STOP and ask for the spec.
+Status: NOT READY / DISARMED. DESIGN FREEZE, PRD and DEVELOPMENT remain HOLD; G7 is SEALED.
+Active baseline: MDR-20261231-29. Read [docs/spec/ACTIVE-DESIGN.md](docs/spec/ACTIVE-DESIGN.md) and [docs/spec/HANDOFF-CURRENT.md](docs/spec/HANDOFF-CURRENT.md) before work. The [Notion MDR](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048) is the canonical owner decision register; the repository is the versioned implementation/evidence record. On conflicts or missing sources STOP and reconcile. Do not use archived draft SPEC-v2.1 or HANDOFF-v1.3 as an active spec.
+Only explicitly authorized documentation or bounded non-trading evidence tasks may proceed while HOLD. Do not create PRD, production code, tickets, run tests, or enable demo/live trading under documentation-only authority. Antigravity remains the sole code writer (D01); owner merges.
 
 ## Hard rules
 - Demo account only. Check the account type before using any terminal tool; if it is not demo, STOP.
