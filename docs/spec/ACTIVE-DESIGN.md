@@ -6,7 +6,7 @@
 
 This is a repository snapshot of the approved-design consolidation FDC-01–06, not a new owner decision, production specification, approved PRD, or implementation authorization. The Indonesian source text is preserved to avoid changing its meaning; only Notion markup is converted to Markdown. Reported historical tests remain historical evidence, not tests rerun for this synchronization.
 
-- Canonical owner decisions: [Master Decision Register](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048).
+- Canonical owner decisions: [GitHub MDR](../notion-migration/master-decision-register.md) plus approved subsequent journal entries; [SSOT](../notion-migration/START-HERE.md). Notion references below are historical provenance.
 - Source snapshot: [Final Design Consolidation](https://app.notion.com/p/447fe767ef7a8178939ee8bb4d3f5424), as read on 2026-12-31.
 - Technical proof and operational handoff: [HANDOFF-CURRENT.md](HANDOFF-CURRENT.md).
 - The legacy 2026-12-27 SPEC/HANDOFF drafts are historical and non-normative; see [archive](archive/).
