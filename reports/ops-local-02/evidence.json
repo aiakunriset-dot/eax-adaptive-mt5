@@ -1,0 +1,100 @@
+{
+  "scope": "synthetic only",
+  "green": {
+    "checks": [
+      "tls_without_fixture_ca_rejected",
+      "metadata_resource_pin",
+      "missing_token",
+      "invalid_client_credentials",
+      "wrong_audience",
+      "wrong_client",
+      "wrong_scope",
+      "expired_token",
+      "invalid_origin",
+      "direct_backend_and_stream_denied",
+      "initialize_and_single_readonly_tool",
+      "same_file_changed_locally",
+      "non_synthetic_content_refused_after_enrollment",
+      "overlapping_rpc_ids_and_clients",
+      "write_and_arbitrary_paths_denied",
+      "symlink_denied",
+      "hardlink_denied",
+      "junction_denied",
+      "disconnect_cancels_backend",
+      "revoked_token_and_peer_unchanged",
+      "owner_revocation_and_no_read_authority",
+      "restart_invalidates_old_tokens"
+    ],
+    "before": {
+      "identity": "2630329986:5066549581326850",
+      "sha256": "201676b9bdfc515589c054c4e44733d4544fb1578dad5ff09c64a467018a18a7"
+    },
+    "after": {
+      "identity": "2630329986:5066549581326850",
+      "sha256": "3995e2d7abeb657e597987cb32694c5faf603f881152b169c343299a724bc068"
+    },
+    "fixture_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-02-Q9wkAd\\enrolled\\probe.txt",
+    "tls": "loopback, pinned synthetic CA",
+    "grant": "OAuth client_credentials with resource indicators; machine fixture only",
+    "independent_agent_ack": {
+      "inherited_codex_local": "VERIFIED",
+      "additional_mobile_or_web": "BLOCKED"
+    }
+  },
+  "red": {
+    "checks": [
+      "tls_without_fixture_ca_rejected",
+      "metadata_resource_pin",
+      "missing_token",
+      "invalid_client_credentials",
+      "wrong_audience",
+      "wrong_client",
+      "wrong_scope",
+      "expired_token",
+      "invalid_origin",
+      "direct_backend_and_stream_denied",
+      "initialize_and_single_readonly_tool",
+      "same_file_changed_locally"
+    ],
+    "failure": "ERR_ASSERTION",
+    "diagnostic": "Sensitive payload in MCP response."
+  },
+  "client_inventory": {
+    "Node": "v26.15.1",
+    "Codex": "codex-cli 0.180.0",
+    "CodexChatGPTLogin": true,
+    "ClaudeLocalLoggedIn": false,
+    "ClaudeAuthMethod": "none",
+    "ClaudeLocalFixtureConfig": true,
+    "AntigravityProcessRunning": true,
+    "AntigravityGlobalConfigExists": true,
+    "AntigravityFixtureProfile": true,
+    "SyntheticFixturePresent": true,
+    "TunnelCommandsPresent": []
+  },
+  "remote_network": "loopback only; no named ingress or tunnel configured",
+  "real_eax_remote_enrollment": false,
+  "dependencies": {
+    "node": "26.15.1",
+    "locked_packages": 117,
+    "mcp_sdk": "1.32.3",
+    "oidc_provider": "9.16.4",
+    "zod": "4.6.7",
+    "lock_sha256": "e44484e2560845a3a220513f6823a2db91dc630c2ebd2aa2cd38ac7124bf2b6d",
+    "initial_audit_high": 1,
+    "advisory": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+    "post_update_audit_exit": 0,
+    "post_update_audit_total": 0
+  },
+  "codex_https": {
+    "status": "BLOCKED",
+    "attempts": 3,
+    "last_attempt": {
+      "checks": [],
+      "audit": {},
+      "failure": "Error",
+      "diagnostic": "Codex HTTPS fixture probe blocked: null, time limit"
+    },
+    "observed_mcp_requests": 0
+  }
+}
