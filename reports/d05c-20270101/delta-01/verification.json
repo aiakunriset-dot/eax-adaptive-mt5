@@ -1,0 +1,181 @@
+{
+  "runs": {
+    "D05CDeltaRed-chart": {
+      "checks": 68,
+      "failed_assertions": [
+        "ar01_jack_buffer_mismatch",
+        "ar01_jack_buy_mismatch",
+        "ar01_jack_high_direction",
+        "ar01_jack_invalid_preserves_first_delivery",
+        "ar01_jack_low_direction",
+        "ar01_jack_none_mismatch",
+        "ar01_jack_sell_mismatch",
+        "ar01_macd_buffer_mismatch",
+        "ar01_macd_buy_mismatch",
+        "ar01_macd_high_direction",
+        "ar01_macd_invalid_preserves_first_delivery",
+        "ar01_macd_low_direction",
+        "ar01_macd_none_mismatch",
+        "ar01_macd_sell_mismatch"
+      ],
+      "resources": {
+        "failures": 14,
+        "stage": 4,
+        "created": 16,
+        "released": 16,
+        "kept": 7,
+        "ack": 9,
+        "rejected": 0
+      },
+      "journal_rows": 132,
+      "hashes": {
+        "source": "4bf15d0233e0e84102ccd242b50e04f3a76b59e0546a135bf69737fce864e218",
+        "ex5": "8206d95039b3b551c69579ea7d3cce27e28039631771c63068ce63e3da27e6f6",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      }
+    },
+    "D05CDeltaProof-chart": {
+      "checks": 68,
+      "failed_assertions": [],
+      "resources": {
+        "failures": 0,
+        "stage": 4,
+        "created": 16,
+        "released": 16,
+        "kept": 7,
+        "ack": 9,
+        "rejected": 0
+      },
+      "journal_rows": 132,
+      "hashes": {
+        "source": "aca9a57950daee4ebad5ccff841d306ba9692ec2771f1fd86593b3c8d22fd940",
+        "ex5": "e9232b4fcf1283f28c5d6010cd62af410f41d296face9136ef9b7b432c32fffe",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      }
+    },
+    "D05CDeltaProof-tester": {
+      "checks": 64,
+      "failed_assertions": [],
+      "resources": {
+        "failures": 0,
+        "stage": 4,
+        "created": 16,
+        "released": 16,
+        "kept": 7,
+        "ack": 9,
+        "rejected": 0
+      },
+      "journal_rows": 117,
+      "hashes": {
+        "source": "aca9a57950daee4ebad5ccff841d306ba9692ec2771f1fd86593b3c8d22fd940",
+        "ex5": "e9232b4fcf1283f28c5d6010cd62af410f41d296face9136ef9b7b432c32fffe",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      }
+    }
+  },
+  "vendor": {
+    "commit": "6ea9a765b7ae285cbaa8fea395914d8dff9edb9c",
+    "source": "f134768c53df9acfab85da4c9a871931d13eff93bccda1ee94134ee18d1385f3",
+    "ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+  },
+  "tester_report": {
+    "run_id": "7725976103775665740",
+    "generated_bars": 634,
+    "generated_ticks": 2510,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": 0.0,
+    "deals": 0,
+    "trades": 0
+  },
+  "parity": {
+    "rows": 15,
+    "max_abs_delta": 1.5720758028692217e-13,
+    "tolerance": 1e-10,
+    "prior_d05b_macd_delta": 0.0
+  },
+  "right_extension": {
+    "max_abs_delta": 0.0,
+    "period_change_max_abs_delta": 0.00014450253832265503
+  },
+  "negative_controls": {
+    "missing_mandatory_assertion": {
+      "observed": "missing_mandatory_assertion",
+      "detail": "missing_mandatory_assertion: ['freshness_unattested']"
+    },
+    "duplicate_assertion": {
+      "observed": "duplicate_assertion",
+      "detail": "duplicate_assertion: freshness_unattested"
+    },
+    "malformed_assertion_result": {
+      "observed": "malformed_assertion_result",
+      "detail": "malformed_assertion_result: CHECK freshness_unattested ok=2"
+    },
+    "unexpected_assertion_count": {
+      "observed": "unexpected_assertion_count",
+      "detail": "unexpected_assertion_count: ['unexpected']"
+    },
+    "final_release_rejected": {
+      "observed": "final_release_rejected",
+      "detail": "final_release_rejected: D05CDeltaProof-chart"
+    },
+    "source_hash_mismatch": {
+      "observed": "source_hash_mismatch",
+      "detail": "source_hash_mismatch: D05CDeltaProof-chart"
+    },
+    "artifact_hash_mismatch": {
+      "observed": "artifact_hash_mismatch",
+      "detail": "artifact_hash_mismatch: logs/D05CDeltaProof-chart-compile.json"
+    },
+    "missing_journal": {
+      "observed": "missing_journal",
+      "detail": "missing_journal: logs/D05CDeltaProof-chart-journal.json"
+    },
+    "truncated_journal": {
+      "observed": "truncated_journal",
+      "detail": "truncated_journal: D05CDeltaProof-chart"
+    }
+  },
+  "archive": {
+    "artifacts_matched": 79,
+    "chart_failure_controls": {
+      "D05CAlign": [
+        "old_source_gap"
+      ],
+      "D05CDuplicate": [
+        "duplicate_signal"
+      ],
+      "D05CFresh": [
+        "changed_quote_no_delivery",
+        "freshness_advanced_quote"
+      ],
+      "D05CGeneration": [
+        "old_native_rejected_after_restore",
+        "stale_generation"
+      ],
+      "D05CGreen": [],
+      "D05CProof": [],
+      "D05CRed": [
+        "duplicate_signal",
+        "duplicate_tf_preserved",
+        "freshness_advanced_quote",
+        "invalid_period_preserved",
+        "invalid_rms_preserved",
+        "old_native_rejected_after_restore",
+        "old_source_gap",
+        "stale_generation"
+      ],
+      "D05CShared": [
+        "peer_after_custom_bind",
+        "peer_after_rollback",
+        "rollback_shared_handle_kept"
+      ],
+      "D05CStatic": [
+        "duplicate_tf_preserved",
+        "invalid_period_preserved",
+        "invalid_rms_preserved"
+      ]
+    }
+  }
+}
