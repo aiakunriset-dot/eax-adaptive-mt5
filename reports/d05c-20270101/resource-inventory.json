@@ -1,0 +1,2148 @@
+﻿{
+  "baseline": "283abc76d6841392e4c34f34bac8a8978b25191e",
+  "resource_commit": "6ea9a765b7ae285cbaa8fea395914d8dff9edb9c",
+  "original_upload_commit": "5e23a5aa830b44dc52a05ae78be6d99a4f8d4438",
+  "manifest_verified": 4,
+  "files": [
+    {
+      "path": "ADX(drag_board).ex5",
+      "git_blob": "5d86880304f38fd838c6c8484508c03323ca689e",
+      "bytes": 66374,
+      "sha256": "a91c87929cbabfda6a4a50b96d61d028de01f812da5066d8746a9e6b146ca8e7",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "ADX(drag_board).mq5",
+      "git_blob": "ebdf9130fbafd71b21e31d848d708b56d9a0897d",
+      "bytes": 51331,
+      "sha256": "7ab1e03737c0c5c72a69e412c0a5138308c161e8c78bce04f4a16e9d2a72bd4a",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"ADX Dashboard\"",
+          "link": "\"https://forex-station.com/post1295588287.html#p1295588287\"",
+          "version": "\"1.00\"",
+          "description": "\"ADX Dashboard (M15, M30, H1, H4) - Draggable Heatmap with Current Pair Highlight\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "InpCalcBars",
+            "default": "300"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpADXPeriod",
+            "default": "14"
+          },
+          {
+            "type": "ENUM_ADX_METHOD",
+            "name": "InpADXMethod",
+            "default": "ADX_METHOD_CLASSIC"
+          },
+          {
+            "type": "double",
+            "name": "InpTrendLevel",
+            "default": "25.0"
+          },
+          {
+            "type": "ENUM_ADX_COLOR_MODE",
+            "name": "InpColorMode",
+            "default": "ADX_COLOR_DI_CROSS"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'0,145,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'155,0,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowValue",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpValueDigits",
+            "default": "1"
+          },
+          {
+            "type": "int",
+            "name": "InpCellFontSize",
+            "default": "8"
+          },
+          {
+            "type": "bool",
+            "name": "InpAutoTextColor",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCellTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"ADX1\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "CCI(drag_board).ex5",
+      "git_blob": "b460cd1334cbe37c4cf31f3ccfd55a38528d3413",
+      "bytes": 63002,
+      "sha256": "b005cbb2093655e99073d6d294fa8e5b52221b7244df09b5d3dba26ff7f27723",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "CCI(drag_board).mq5",
+      "git_blob": "401092dba798c146227678da13c3f238d0bac79c",
+      "bytes": 43347,
+      "sha256": "0b969b45d50622d95a2082c1dd8ad3b55efc8ec38ae640f12ab90bb1345ae00d",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"CCI Dashboard\"",
+          "link": "\"https://forex-station.com/post1295588289.html#p1295588289\"",
+          "version": "\"1.00\"",
+          "description": "\"CCI Dashboard (M15, M30, H1, H4) - Draggable Heatmap with Current Pair Highlight\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpCCIPeriod",
+            "default": "14"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpAppliedPrice",
+            "default": "PRICE_TYPICAL"
+          },
+          {
+            "type": "double",
+            "name": "InpUpperLevel",
+            "default": "0.0"
+          },
+          {
+            "type": "double",
+            "name": "InpLowerLevel",
+            "default": "0.0"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'0,145,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'155,0,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowValue",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpValueDigits",
+            "default": "1"
+          },
+          {
+            "type": "int",
+            "name": "InpCellFontSize",
+            "default": "8"
+          },
+          {
+            "type": "bool",
+            "name": "InpAutoTextColor",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCellTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"CCIDB\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "Currency_X.ex5",
+      "git_blob": "6bcd0a17b9db177e6141d2540b65251b4817be9e",
+      "bytes": 29768,
+      "sha256": "47b49c7e4c0b99d69d6e3fceb24b7538593430c0caad7caacf40bbe0ae8a89b0",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "Currency_X.mq5",
+      "git_blob": "89645f830f81d81d5ef42ce09336c7eb262e8e0c",
+      "bytes": 22771,
+      "sha256": "d3bd36bc5e0576fab665ee137f11a889a716de6f876c2f782590873d0ccb4722",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"c. 2019, www.forex-station.com\"",
+          "link": "\"https://forex-station.com/post1295388450.html#p1295388450\"",
+          "version": "\"1.11\"",
+          "indicator_chart_window": "#property indicator_plots 0"
+        },
+        "inputs": [
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "Corner",
+            "default": "2"
+          },
+          {
+            "type": "int",
+            "name": "UpDown",
+            "default": "60"
+          },
+          {
+            "type": "int",
+            "name": "LeftRight",
+            "default": "0"
+          },
+          {
+            "type": "color",
+            "name": "BackGroundColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "SortedDisplay",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "Symbol_Suffix",
+            "default": "\"\""
+          },
+          {
+            "type": "color",
+            "name": "PanelColor2",
+            "default": "C'20,20,20'"
+          },
+          {
+            "type": "color",
+            "name": "PanelColor3",
+            "default": "C'180,30,50'"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "Ichimoku(drag_board).ex5",
+      "git_blob": "a4e3f7585eeece7496421143177d23f413b95d5a",
+      "bytes": 75680,
+      "sha256": "31c6a55a3b864fb29413ca96a353f58d8197dce84ae0ed659229c434f028452b",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "Ichimoku(drag_board).mq5",
+      "git_blob": "aaa737cd51e10ecf86abaa8c937404d43d166a04",
+      "bytes": 58513,
+      "sha256": "1ddc3502e74d2a75a1cf3bb4c2a98373f25acfdcca86f75ec95f6295dcfd5e11",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"c. 2026, Forex-Station\"",
+          "strict": "#property link \"https://forex-station.com/post1295588240.html#p1295588240\"",
+          "version": "\"1.00\"",
+          "description": "\"Interactive Multi-Symbol / Multi-Timeframe Ichimoku Dashboard with Signal & Value dropdowns, Bar/Tenkan/Kijun/Senkou B step controls, and draggable panel.\"",
+          "indicator_chart_window": "#property indicator_plots 0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "InpSymbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "InpTimeFrames",
+            "default": "\"M1,M5,M15,M30,H1,H4,D1\""
+          },
+          {
+            "type": "ENUM_ICHIMOKU_SIGNAL",
+            "name": "InpSignal",
+            "default": "SIGNAL_THREE_LINES"
+          },
+          {
+            "type": "int",
+            "name": "InpBar",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "InpTenkan",
+            "default": "9"
+          },
+          {
+            "type": "int",
+            "name": "InpKijun",
+            "default": "26"
+          },
+          {
+            "type": "int",
+            "name": "InpSenkouB",
+            "default": "52"
+          },
+          {
+            "type": "ENUM_ICHIMOKU_VALUE",
+            "name": "InpValue",
+            "default": "VALUE_TENKAN"
+          },
+          {
+            "type": "string",
+            "name": "InpPanelID",
+            "default": "\"ICH_DASH\""
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpRefreshSeconds",
+            "default": "2"
+          },
+          {
+            "type": "int",
+            "name": "InpCellWidth",
+            "default": "74"
+          },
+          {
+            "type": "int",
+            "name": "InpRowHeight",
+            "default": "19"
+          },
+          {
+            "type": "int",
+            "name": "InpLeft",
+            "default": "15"
+          },
+          {
+            "type": "int",
+            "name": "InpTop",
+            "default": "25"
+          },
+          {
+            "type": "int",
+            "name": "InpFontSize",
+            "default": "8"
+          },
+          {
+            "type": "string",
+            "name": "InpFont",
+            "default": "\"Arial\""
+          },
+          {
+            "type": "color",
+            "name": "InpTitleBarColor",
+            "default": "C'0,114,198'"
+          },
+          {
+            "type": "color",
+            "name": "InpTitleTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "color",
+            "name": "InpCtrlBgColor",
+            "default": "C'245,246,248'"
+          },
+          {
+            "type": "color",
+            "name": "InpHeaderColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "color",
+            "name": "InpTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "InpBullColor",
+            "default": "clrPaleGreen"
+          },
+          {
+            "type": "color",
+            "name": "InpBearColor",
+            "default": "clrLightCoral"
+          },
+          {
+            "type": "color",
+            "name": "InpNeutralColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "color",
+            "name": "InpBorderColor",
+            "default": "clrSilver"
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyBuffer",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iIchimoku"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "MACD(drag_board).ex5",
+      "git_blob": "1f9362f3982a9b8e1e218352d36fe0369274aba2",
+      "bytes": 65388,
+      "sha256": "8260e34941b3686a2841bd61017b40887d53e9f1b7a0f81273ce028bb1973cfb",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "RSI(drag_board).ex5",
+      "git_blob": "59dd2ee11fe7a9990dfc6be23e2e66d1c0babdb5",
+      "bytes": 62424,
+      "sha256": "aa0365121922a0349422ac3176f62baed6c07dcd5777a7034623b1795cec813c",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "RSI(drag_board).mq5",
+      "git_blob": "120e79633774563295d5279340a7d7ea1bc349fd",
+      "bytes": 44114,
+      "sha256": "24f768615e8420ec7c2ec5f4ea0a3e2bdc5b1b631d17f4afa6c58f4c73f06964",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"RSI Dashboard\"",
+          "link": "\"https://forex-station.com/post1295588292.html#p1295588292\"",
+          "version": "\"1.00\"",
+          "description": "\"RSI Dashboard (M15, M30, H1, H4) - Draggable Heatmap with Current Pair Highlight\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "InpCalcBars",
+            "default": "500"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpRSIPeriod",
+            "default": "14"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpAppliedPrice",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "double",
+            "name": "InpUpperLevel",
+            "default": "50.0"
+          },
+          {
+            "type": "double",
+            "name": "InpLowerLevel",
+            "default": "50.0"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'0,145,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'155,0,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowValue",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpValueDigits",
+            "default": "1"
+          },
+          {
+            "type": "int",
+            "name": "InpCellFontSize",
+            "default": "8"
+          },
+          {
+            "type": "bool",
+            "name": "InpAutoTextColor",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCellTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"RSIDB\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "SignalBars(drag_board).ex5",
+      "git_blob": "a6b0c598caad6da2886d8551922d427ea7752c1f",
+      "bytes": 50772,
+      "sha256": "ffadda5bbe99857da87bfb5a62612ad6e3819487511b8ce11a36576d76d24147",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "SignalBars(drag_board).mq5",
+      "git_blob": "c2ad98b2c48f0f3b24495dae43c84457db9c1562",
+      "bytes": 33634,
+      "sha256": "184fb29b3004bb997f3c549ce84ada44eed6310ef77f05fde779c26137e7030f",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"c. 2025-2026, Forex-Station\"",
+          "link": "\"http://www.Forex-Station.com/\"",
+          "version": "\"2.00\"",
+          "description": "\"SignalBars MTF Dashboard (MACD, RSI, Stoch, EMA across M1..D1) in a draggable & minimizable panel\"",
+          "indicator_chart_window": "#property indicator_buffers 0",
+          "indicator_plots": "0"
+        },
+        "inputs": [
+          {
+            "type": "bool",
+            "name": "InpShowPrice",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "InpPriceFont",
+            "default": "\"Arial Bold\""
+          },
+          {
+            "type": "int",
+            "name": "InpPriceSize",
+            "default": "28"
+          },
+          {
+            "type": "bool",
+            "name": "InpPriceShadow",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpPriceShadowClr",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "InpPriceUpColor",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpPriceDnColor",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpPriceNeutral",
+            "default": "clrOrange"
+          },
+          {
+            "type": "color",
+            "name": "InpLabelColor",
+            "default": "clrGoldenrod"
+          },
+          {
+            "type": "color",
+            "name": "InpTitleColor",
+            "default": "clrGoldenrod"
+          },
+          {
+            "type": "color",
+            "name": "InpArrowUpColor",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpArrowDnColor",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpArrowNeutral",
+            "default": "clrOrange"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD1_Fast",
+            "default": "4"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD1_Slow",
+            "default": "10"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD1_Signal",
+            "default": "5"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD2_Fast",
+            "default": "12"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD2_Slow",
+            "default": "26"
+          },
+          {
+            "type": "int",
+            "name": "InpMACD2_Signal",
+            "default": "9"
+          },
+          {
+            "type": "int",
+            "name": "InpRSI1_Period",
+            "default": "3"
+          },
+          {
+            "type": "int",
+            "name": "InpRSI2_Period",
+            "default": "14"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch1_K",
+            "default": "5"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch1_D",
+            "default": "3"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch1_S",
+            "default": "3"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch2_K",
+            "default": "38"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch2_D",
+            "default": "23"
+          },
+          {
+            "type": "int",
+            "name": "InpStoch2_S",
+            "default": "17"
+          },
+          {
+            "type": "int",
+            "name": "InpEMA_Fast",
+            "default": "3"
+          },
+          {
+            "type": "ENUM_MA_METHOD",
+            "name": "InpFast_MA_MODE",
+            "default": "MODE_EMA"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpFast_MA_Px",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "int",
+            "name": "InpEMA_Slow",
+            "default": "5"
+          },
+          {
+            "type": "ENUM_MA_METHOD",
+            "name": "InpSlow_MA_MODE",
+            "default": "MODE_EMA"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpSlow_MA_Px",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpPanelX",
+            "default": "20"
+          },
+          {
+            "type": "int",
+            "name": "InpPanelY",
+            "default": "26"
+          },
+          {
+            "type": "int",
+            "name": "InpPanelFont",
+            "default": "8"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelBg",
+            "default": "C'17,24,39'"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelHdrBg",
+            "default": "C'30,41,59'"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelBorder",
+            "default": "C'71,85,105'"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelText",
+            "default": "C'226,232,240'"
+          },
+          {
+            "type": "string",
+            "name": "InpPanelID",
+            "default": "\"SBULTRA\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "CopyBuffer",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "iClose",
+          "iMA",
+          "iMACD",
+          "iOpen",
+          "iRSI",
+          "iStochastic"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "Stochastic(drag_board).ex5",
+      "git_blob": "9ba056c71c67b41a45ca7de67591c5a97e490985",
+      "bytes": 64732,
+      "sha256": "db5d690204ee1b3263cb923d897ff0ba48aef6fdbe021ec7021fbfaa25847e44",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "Stochastic(drag_board).mq5",
+      "git_blob": "34e97c626cf7818eaa3480057cb3e5f54c83fd1e",
+      "bytes": 46628,
+      "sha256": "bd3a7d97be69e21f379598347f8b3492cfa5a0e2df1d77cbe21159e5ab031319",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"Stochastic Dashboard\"",
+          "link": "\"https://forex-station.com/post1295588052.html#p1295588052\"",
+          "version": "\"1.00\"",
+          "description": "\"Stochastic Dashboard (M15, M30, H1, H4) - Draggable Heatmap with Current Pair Highlight\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpKPeriod",
+            "default": "5"
+          },
+          {
+            "type": "int",
+            "name": "InpDPeriod",
+            "default": "3"
+          },
+          {
+            "type": "int",
+            "name": "InpSlowing",
+            "default": "3"
+          },
+          {
+            "type": "ENUM_MA_METHOD",
+            "name": "InpMAMethod",
+            "default": "MODE_SMA"
+          },
+          {
+            "type": "ENUM_STO_PRICE",
+            "name": "InpPriceField",
+            "default": "STO_CLOSECLOSE"
+          },
+          {
+            "type": "enStochMode",
+            "name": "InpStochMode",
+            "default": "stoch_signal"
+          },
+          {
+            "type": "double",
+            "name": "InpUpperLevel",
+            "default": "50.0"
+          },
+          {
+            "type": "double",
+            "name": "InpLowerLevel",
+            "default": "50.0"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'0,145,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'155,0,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowValue",
+            "default": "true"
+          },
+          {
+            "type": "ENUM_STOCH_VALUE_MODE",
+            "name": "InpValueMode",
+            "default": "STOCH_VAL_MAIN"
+          },
+          {
+            "type": "int",
+            "name": "InpValueDigits",
+            "default": "1"
+          },
+          {
+            "type": "int",
+            "name": "InpCellFontSize",
+            "default": "8"
+          },
+          {
+            "type": "bool",
+            "name": "InpAutoTextColor",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCellTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"StochDB\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "Supertrend(single_drag_board).ex5",
+      "git_blob": "e3dc7077b489e88d6c2b4a0aa0b053c76ae54615",
+      "bytes": 69596,
+      "sha256": "92a121f938458727e514269535baafa841b9e562b9d6cf2b8ab99d5a8107298b",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "Supertrend(single_drag_board).mq5",
+      "git_blob": "263a9393e247c6fdcd010599036c882bb40f3922",
+      "bytes": 52542,
+      "sha256": "8782ed093ca06945a65853a7187716fd14e8186917a44975cc5787c8b705c664",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-directed root upload in resource tip",
+      "source": {
+        "properties": {
+          "copyright": "\"c. 2026, Forex-Station\"",
+          "link": "\"http://www.Forex-Station.com/\"",
+          "version": "\"1.00\"",
+          "description": "\"Multi-timeframe Supertrend dashboard with selectable timeframes, confirmed closed-candle signals, alerts, and a draggable / minimizable window panel.\"",
+          "indicator_chart_window": "#property indicator_buffers 0",
+          "indicator_plots": "0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "InpTimeFrames",
+            "default": "\"M5;M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "InpATRPeriod",
+            "default": "10"
+          },
+          {
+            "type": "double",
+            "name": "InpATRMultiplier",
+            "default": "3.0"
+          },
+          {
+            "type": "int",
+            "name": "InpHistoryBars",
+            "default": "2000"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "InpDashboardCorner",
+            "default": "CORNER_LEFT_UPPER"
+          },
+          {
+            "type": "int",
+            "name": "InpDashboardX",
+            "default": "15"
+          },
+          {
+            "type": "int",
+            "name": "InpDashboardY",
+            "default": "25"
+          },
+          {
+            "type": "int",
+            "name": "InpFontSize",
+            "default": "9"
+          },
+          {
+            "type": "int",
+            "name": "InpUpdateIntervalSeconds",
+            "default": "1"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowATR",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowSTLevel",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowDistance",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowTrendBars",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowAlignment",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "InpPanelID",
+            "default": "\"STDB\""
+          },
+          {
+            "type": "bool",
+            "name": "InpEnableAlerts",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpPopupAlert",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpSoundAlert",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "InpSoundFile",
+            "default": "\"alert.wav\""
+          },
+          {
+            "type": "bool",
+            "name": "InpPushAlert",
+            "default": "false"
+          },
+          {
+            "type": "bool",
+            "name": "InpEmailAlert",
+            "default": "false"
+          },
+          {
+            "type": "bool",
+            "name": "InpAlertBUY",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpAlertSELL",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpAlertAlignment",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpBackgroundColor",
+            "default": "C'248,250,252'"
+          },
+          {
+            "type": "color",
+            "name": "InpPanelBorder",
+            "default": "C'203,213,225'"
+          },
+          {
+            "type": "color",
+            "name": "InpHeaderColor",
+            "default": "C'226,232,240'"
+          },
+          {
+            "type": "color",
+            "name": "InpTextColor",
+            "default": "C'30,41,59'"
+          },
+          {
+            "type": "color",
+            "name": "InpMutedTextColor",
+            "default": "C'100,116,139'"
+          },
+          {
+            "type": "color",
+            "name": "InpBuyColor",
+            "default": "C'22,163,74'"
+          },
+          {
+            "type": "color",
+            "name": "InpSellColor",
+            "default": "C'220,38,38'"
+          },
+          {
+            "type": "color",
+            "name": "InpNeutralColor",
+            "default": "C'100,116,139'"
+          },
+          {
+            "type": "color",
+            "name": "InpBuyCellColor",
+            "default": "C'220,252,231'"
+          },
+          {
+            "type": "color",
+            "name": "InpSellCellColor",
+            "default": "C'254,226,226'"
+          },
+          {
+            "type": "color",
+            "name": "InpNeutralCellColor",
+            "default": "C'241,245,249'"
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyBuffer",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SendMail",
+          "SendNotification",
+          "iATR",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "research/pin-resources/jackjill/JackJill(bar)_MTF.mq5",
+      "git_blob": "9e7c88bd02bdbdcf2fd66c8364230f45bb27bf95",
+      "bytes": 28588,
+      "sha256": "f134768c53df9acfab85da4c9a871931d13eff93bccda1ee94134ee18d1385f3",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "source": {
+        "properties": {
+          "copyright": "\"Conversion of John F. Ehlers (TASC Dec 2026) Jack & Jill Indicator\"",
+          "link": "\"\"",
+          "version": "\"1.02\"",
+          "description": "\"Jack & Jill (bar) MTF - Full-height sub-window bars across candle width\"",
+          "indicator_separate_window": "#property indicator_minimum 0.0",
+          "indicator_maximum": "1.0",
+          "indicator_buffers": "9",
+          "indicator_plots": "1",
+          "indicator_label1": "\"J&J (bar) MTF\"",
+          "indicator_type1": "DRAW_COLOR_HISTOGRAM",
+          "indicator_width1": "5"
+        },
+        "inputs": [
+          {
+            "type": "enTimeFrames",
+            "name": "InpTimeFrame",
+            "default": "tf_cu"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpAppliedPrice",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "double",
+            "name": "InpPeriod0",
+            "default": "20.0"
+          },
+          {
+            "type": "int",
+            "name": "InpRMSLength",
+            "default": "81"
+          },
+          {
+            "type": "bool",
+            "name": "InpUseThickCanvas",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpBarGap",
+            "default": "1"
+          },
+          {
+            "type": "int",
+            "name": "InpOpacity",
+            "default": "230"
+          },
+          {
+            "type": "bool",
+            "name": "InpUseGradient",
+            "default": "true"
+          },
+          {
+            "type": "bool",
+            "name": "InpDrawOutline",
+            "default": "false"
+          },
+          {
+            "type": "color",
+            "name": "InpOutlineColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "C'96,170,204'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'35,100,130'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "C'255,140,255'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'180,70,180'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          }
+        ],
+        "buffer_bindings": [
+          {
+            "index": 0,
+            "name": "HistBuffer",
+            "kind": "INDICATOR_DATA"
+          },
+          {
+            "index": 1,
+            "name": "HistColorBuffer",
+            "kind": "INDICATOR_COLOR_INDEX"
+          },
+          {
+            "index": 2,
+            "name": "OscBuffer",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 3,
+            "name": "TrendBuffer",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 4,
+            "name": "JackBuffer",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 5,
+            "name": "JillBuffer",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 6,
+            "name": "JackNextPeriod",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 7,
+            "name": "JillNextPeriod",
+            "kind": "INDICATOR_CALCULATIONS"
+          },
+          {
+            "index": 8,
+            "name": "CountBuffer",
+            "kind": "INDICATOR_CALCULATIONS"
+          }
+        ],
+        "includes": [
+          "<Canvas\\Canvas.mqh>"
+        ],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyBuffer",
+          "EventSetTimer",
+          "OnChartEvent",
+          "iBarShift",
+          "iClose",
+          "iCustom",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "research/pin-resources/jackjill/JackJill(drag_board).ex5",
+      "git_blob": "3e01ab49bb07ad36bff031708462f66f73783a69",
+      "bytes": 60676,
+      "sha256": "2d82626ac41e84746e078c812a0ad681ebb2fe5ff01986a6de8bfb86cb7a908b",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "inspection": "Opaque EX5; version, inputs, buffers and source equivalence are unverified"
+    },
+    {
+      "path": "research/pin-resources/jackjill/JackJill(drag_board).mq5",
+      "git_blob": "adf91f8785a02c4854ff4ced23a851090fd56257",
+      "bytes": 43324,
+      "sha256": "1896dd4fc4dad6dc573d53b1ed0dc197aadcbf7187c2e97a998d883655a55766",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "source": {
+        "properties": {
+          "copyright": "\"Conversion of John F. Ehlers (TASC Dec 2026) Jack & Jill Indicator\"",
+          "link": "\"\"",
+          "version": "\"1.04\"",
+          "description": "\"Jack & Jill Dashboard (M15, M30, H1, H4) with 4-Color Trend & Slope Heatmap\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "InpCalcBars",
+            "default": "2000"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpAppliedPrice",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "double",
+            "name": "InpPeriod0",
+            "default": "20.0"
+          },
+          {
+            "type": "int",
+            "name": "InpRMSLength",
+            "default": "81"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "C'96,170,204'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'35,100,130'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "C'255,140,255'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'180,70,180'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"JackJillDB\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    },
+    {
+      "path": "research/pin-resources/macd/MACD(drag_board).mq5",
+      "git_blob": "713ab03dae41877d15a3c4c50c1413dfefcfeed9",
+      "bytes": 47775,
+      "sha256": "7e2731542f0757c78625953b1e46eca7ba71689ebc775450d50aa9669a4321b2",
+      "runtime_status": "NOT VERIFIED",
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "source": {
+        "properties": {
+          "copyright": "\"MACD Dashboard\"",
+          "link": "\"https://forex-station.com/post1295588290.html#p1295588290\"",
+          "version": "\"1.00\"",
+          "description": "\"MACD Dashboard (M15, M30, H1, H4) - Draggable Heatmap with Current Pair Highlight\"",
+          "indicator_chart_window": "#property indicator_plots   0"
+        },
+        "inputs": [
+          {
+            "type": "string",
+            "name": "Symbols",
+            "default": "\"AUDCAD;AUDCHF;AUDJPY;AUDNZD;AUDUSD;CADCHF;CADJPY;CHFJPY;EURAUD;EURCAD;EURCHF;EURGBP;EURJPY;EURNZD;EURUSD;GBPAUD;GBPCAD;GBPCHF;GBPJPY;GBPNZD;GBPUSD;NZDCAD;NZDCHF;NZDJPY;NZDUSD;USDCAD;USDCHF;USDJPY;XAUUSD;\""
+          },
+          {
+            "type": "string",
+            "name": "TimeFrames",
+            "default": "\"M15;M30;H1;H4\""
+          },
+          {
+            "type": "int",
+            "name": "BarToTest",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "InpCalcBars",
+            "default": "1000"
+          },
+          {
+            "type": "bool",
+            "name": "InpClickSwitch",
+            "default": "true"
+          },
+          {
+            "type": "int",
+            "name": "InpFastEMA",
+            "default": "12"
+          },
+          {
+            "type": "int",
+            "name": "InpSlowEMA",
+            "default": "26"
+          },
+          {
+            "type": "int",
+            "name": "InpSignalSMA",
+            "default": "9"
+          },
+          {
+            "type": "ENUM_APPLIED_PRICE",
+            "name": "InpAppliedPrice",
+            "default": "PRICE_CLOSE"
+          },
+          {
+            "type": "enMacdMode",
+            "name": "InpMacdMode",
+            "default": "macd_signal"
+          },
+          {
+            "type": "bool",
+            "name": "InpUse4Colors",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUp",
+            "default": "clrLime"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleUpWeak",
+            "default": "C'0,145,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDn",
+            "default": "clrRed"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleDnWeak",
+            "default": "C'155,0,0'"
+          },
+          {
+            "type": "color",
+            "name": "InpCandleWt",
+            "default": "C'34,34,34'"
+          },
+          {
+            "type": "color",
+            "name": "TextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "BorderColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "FillColor",
+            "default": "clrSilver"
+          },
+          {
+            "type": "bool",
+            "name": "InpShowValue",
+            "default": "true"
+          },
+          {
+            "type": "ENUM_MACD_VALUE_MODE",
+            "name": "InpValueMode",
+            "default": "MACD_VAL_MAIN_RAW"
+          },
+          {
+            "type": "int",
+            "name": "InpValueDigits",
+            "default": "-1"
+          },
+          {
+            "type": "int",
+            "name": "InpCellFontSize",
+            "default": "8"
+          },
+          {
+            "type": "bool",
+            "name": "InpAutoTextColor",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "InpCellTextColor",
+            "default": "clrWhite"
+          },
+          {
+            "type": "bool",
+            "name": "InpHighlightCurr",
+            "default": "true"
+          },
+          {
+            "type": "color",
+            "name": "CurrBgColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "color",
+            "name": "CurrTextColor",
+            "default": "clrBlack"
+          },
+          {
+            "type": "color",
+            "name": "CurrBorderColor",
+            "default": "clrGold"
+          },
+          {
+            "type": "int",
+            "name": "Window",
+            "default": "0"
+          },
+          {
+            "type": "ENUM_BASE_CORNER",
+            "name": "Corner",
+            "default": "CORNER_LEFT_LOWER"
+          },
+          {
+            "type": "int",
+            "name": "XShift",
+            "default": "0"
+          },
+          {
+            "type": "int",
+            "name": "YShift",
+            "default": "0"
+          },
+          {
+            "type": "bool",
+            "name": "InpDraggable",
+            "default": "true"
+          },
+          {
+            "type": "string",
+            "name": "UniqueID",
+            "default": "\"MACDDB\""
+          }
+        ],
+        "buffer_bindings": [],
+        "includes": [],
+        "api_mentions": [
+          "ChartSetSymbolPeriod",
+          "CopyRates",
+          "EventSetTimer",
+          "ObjectCreate",
+          "OnChartEvent",
+          "SymbolSelect",
+          "iTime"
+        ],
+        "flags": []
+      }
+    }
+  ]
+}

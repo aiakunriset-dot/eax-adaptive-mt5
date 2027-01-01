@@ -1,0 +1,169 @@
+--- D05CRed.mq5
++++ D05CProof.mq5
+@@ -1,12 +1,11 @@
+ #property strict
+ #property tester_indicator "EAX_D05C_20270101\\JackJill(bar)_MTF.ex5"
+-#define TAG "D05CRed|"
+-#define MODE -1
++#define TAG "D05CProof|"
++#define MODE 0
+ #define JACK_PATH "EAX_D05C_20270101\\JackJill(bar)_MTF"
+ #define JACK_ID "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+ 
+ enum Provider { MACD, JACK };
+-const ENUM_TIMEFRAMES default_frames[3]={PERIOD_M1,PERIOD_M5,PERIOD_M15};
+ const datetime cutoff=D'2026.12.16 10:16:00';
+ const double tolerance=1e-10;
+ int failures=0,stage=0,steps=0,created=0,released=0,kept=0,acks=0,rejected=0,waits=0;
+@@ -25,10 +24,12 @@
+ bool DecisionFresh(bool connected,bool sync,bool causal,bool attested,
+    int epoch,int evidence_epoch,long current_quote,long attested_quote)
+ {
+-   return connected&&sync&&causal&&attested&&epoch==evidence_epoch&&current_quote>0;
++   return connected&&sync&&causal&&attested&&epoch==evidence_epoch&&current_quote>0
++      &&(MODE==2||current_quote==attested_quote);
+ }
+ 
+ bool NativeValue(double value){return MathIsValidNumber(value)&&value!=EMPTY_VALUE;}
++bool WarmEnough(int bars,int shift,int minimum){return shift>=1&&bars-shift>=minimum;}
+ int Side(double value){return value>0.0?1:(value<0.0?-1:0);}
+ int CreateJack(ENUM_TIMEFRAMES tf,double period,int rms)
+ {
+@@ -40,7 +41,7 @@
+ void Release(int slot,int handle)
+ {
+    released++;
+-   if(PeerOwns(slot,handle))
++   if(MODE!=6&&PeerOwns(slot,handle))
+    {
+       kept++;
+       PrintFormat(TAG+"KEEP slot=%d handle=%d",slot,handle);
+@@ -79,6 +80,7 @@
+    {
+       bool valid=last!=PERIOD_M1&&last!=PERIOD_M5&&PeriodSeconds(last)>0
+          &&(next==MACD||(next==JACK&&MathIsValidNumber(period)&&period>=2&&next_rms>=2));
++      if(MODE!=1&&!valid)return false;
+       DoubleBits p;p.value=period;
+       string key=next==MACD?"native-iMACD|int:12|int:26|int:9|price:1":
+          JACK_PATH+"|v1.02|"+JACK_ID+StringFormat("|enum:0|enum:1|double:%I64u|int:%d|bool:0|source-default-tail",p.bits,next_rms);
+@@ -114,11 +116,12 @@
+       if(!bound||!s.complete||s.index<0||s.index>=3||!NativeValue(s.a)||!NativeValue(s.b)
+          ||s.tf!=frames[s.index]||s.identity!=identity||s.open<=0
+          ||s.close!=s.open+PeriodSeconds(s.tf)||s.close>cutoff)return false;
+-      return true;
+-   }
+-   bool Deliver(const Sample &s)
+-   {
+-      if(!Accept(s)||s.direction==0)return false;
++      return (MODE==3||s.generation==generation)
++         &&(MODE==5||s.close==(datetime)((long)cutoff/PeriodSeconds(s.tf)*PeriodSeconds(s.tf)));
++   }
++   bool Deliver(const Sample &s,bool fresh)
++   {
++      if(!fresh||!Accept(s)||s.direction==0||(MODE!=4&&delivered[s.index]==s.open))return false;
+       delivered[s.index]=s.open;
+       return true;
+    }
+@@ -143,7 +146,7 @@
+       int copied_b=CopyBuffer(handle,provider==JACK?3:1,shift,1,b);
+       int error_b=GetLastError(),bars=BarsCalculated(handle);
+       int warmup=provider==JACK?rms+1:35;
+-      if(copied_a!=1||copied_b!=1||!NativeValue(a[0])||!NativeValue(b[0])||bars-shift<warmup)
++      if(copied_a!=1||copied_b!=1||!NativeValue(a[0])||!NativeValue(b[0])||!WarmEnough(bars,shift,warmup))
+       {
+          if(waits++<12)PrintFormat(TAG+"WAIT provider=%d tf=%d shift=%d a=%d err_a=%d b=%d err_b=%d bars=%d warmup=%d",
+             provider,(int)tf,shift,copied_a,error_a,copied_b,error_b,bars,warmup);
+@@ -200,8 +203,14 @@
+    Check("freshness_disconnected",!DecisionFresh(false,true,true,true,5,5,1000,1000));
+    Check("freshness_unsync",!DecisionFresh(true,false,true,true,5,5,1000,1000));
+    Check("freshness_noncausal",!DecisionFresh(true,true,false,true,5,5,1000,1000));
+-   Check("first_signal",e.Deliver(s));
+-   Check("duplicate_signal",!e.Deliver(s));
++   bool fresh=DecisionFresh(true,true,true,true,5,5,1000,1000);
++   bool changed_quote=DecisionFresh(true,true,true,true,5,5,1001,1000);
++   Check("changed_quote_no_delivery",!e.Deliver(s,changed_quote));
++   if(MODE!=2)
++   {
++      Check("first_signal",e.Deliver(s,fresh));
++      Check("duplicate_signal",!e.Deliver(s,fresh));
++   }
+ }
+ 
+ void InvalidStaticCases(const Sample &original)
+@@ -231,8 +240,10 @@
+ 
+ void FailureCases()
+ {
++   if(tester){Print(TAG+"HOST native_load_failures=chart_only");return;}
+    ResetLastError();
+-   int missing=iCustom(_Symbol,PERIOD_M1,"EAX_D05C_20270101\\IntentionallyMissing");
++   string missing_path=StringFormat("EAX_D05C_20270101\\IntentionallyMissing_%s",_Symbol);
++   int missing=iCustom(_Symbol,PERIOD_M1,missing_path);
+    int error=GetLastError();
+    Check("missing_indicator",missing==INVALID_HANDLE);
+    PrintFormat(TAG+"MISSING handle=%d error=%d",missing,error);
+@@ -251,6 +262,31 @@
+    Check("failed_initialization_no_data",bad==INVALID_HANDLE||(copied!=1&&bars<=0));
+ }
+ 
++int TypedInputs(int handle,double period)
++{
++   ENUM_INDICATOR kind=IND_CUSTOM;
++   MqlParam params[];
++   ResetLastError();
++   int n=IndicatorParameters(handle,kind,params);
++   if(n<0)
++   {
++      PrintFormat(TAG+"PARAM_UNAVAILABLE tester=%d error=%d expected_period=%.17g",tester,GetLastError(),period);
++      return -1;
++   }
++   int first=(n>0&&params[0].type==TYPE_STRING)?1:0;
++   PrintFormat(TAG+"PARAMS count=%d kind=%d first=%d",n,(int)kind,first);
++   if(n<first+5||kind!=IND_CUSTOM)return 0;
++   for(int i=first;i<first+5;i++)
++      PrintFormat(TAG+"PARAM index=%d type=%s integer=%I64d double=%.17g",
++         i-first,EnumToString(params[i].type),params[i].integer_value,params[i].double_value);
++   bool exact=params[first].type==TYPE_INT&&params[first].integer_value==PERIOD_CURRENT
++      &&params[first+1].type==TYPE_INT&&params[first+1].integer_value==PRICE_CLOSE
++      &&params[first+2].type==TYPE_DOUBLE&&params[first+2].double_value==period
++      &&params[first+3].type==TYPE_INT&&params[first+3].integer_value==81
++      &&params[first+4].type==TYPE_BOOL&&params[first+4].integer_value==0;
++   return exact?1:0;
++}
++
+ void Finish()
+ {
+    e.Drop();peer.Drop();
+@@ -287,6 +323,14 @@
+    if(stage==1)
+    {
+       if(!Snapshot(e,prefix,"jack_early"))return;
++      Check("warmup_boundary",!WarmEnough(82,1,82)&&WarmEnough(83,1,82)&&!WarmEnough(83,0,82));
++      int metadata=TypedInputs(e.handles[0],20.0);
++      if(!tester||metadata>=0)Check("custom_native_parameter_metadata",metadata==1);
++      MqlTick tick;ZeroMemory(tick);
++      bool has_tick=SymbolInfoTick(_Symbol,tick);
++      bool attested=DecisionFresh((bool)TerminalInfoInteger(TERMINAL_CONNECTED),
++         SymbolIsSynchronized(_Symbol),has_tick&&tick.time>=prefix[0].close,false,1,1,tick.time_msc,0);
++      Check("native_unattested_no_delivery",!e.Deliver(prefix[0],attested));
+       GuardCases(prefix[0]);
+       FailureCases();
+       int g=e.generation;
+@@ -298,6 +342,8 @@
+       if(tester&&TimeCurrent()<cutoff+20*60)return;
+       if(!Snapshot(e,late,"jack_late"))return;
+       Check("prefix_closed_samples_stable",Same(prefix[0],late[0])&&Same(prefix[1],late[1])&&Same(prefix[2],late[2]));
++      Sample planted=late[0];planted.a+=1e-5;
++      Check("detect_planted_closed_bar_revision",!Same(prefix[0],planted));
+       int g=e.generation;
+       Check("typed_input_rebind",e.Configure(JACK,20.5,81,PERIOD_M15)&&e.generation==g+1&&!e.Accept(prefix[0]));
+       stage=3;return;
+@@ -305,6 +351,8 @@
+    if(stage==3)
+    {
+       if(!Snapshot(e,current,"jack_period_change"))return;
++      int metadata=TypedInputs(e.handles[0],20.5);
++      if(!tester||metadata>=0)Check("changed_native_parameter_metadata",metadata==1);
+       before_failure=current[0];
+       int guard_before=kept,peer_generation=peer.generation,peer_handle=peer.handles[0];
+       Check("partial_rebind_fail_closed",!e.Configure(MACD,20.0,81,PERIOD_M15,1)&&!e.bound
