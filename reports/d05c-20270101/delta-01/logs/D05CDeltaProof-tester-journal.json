@@ -1,0 +1,708 @@
+{
+  "records_count": 117,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|INIT tester=1 build=6410 source_ex5=66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=1 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=1 provider=0 g=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=1 provider=0 g=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05CDeltaProof|HANDLE slot=1 provider=0 g=1 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|SAMPLE native_before g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 a=-0.0002414878460972325 b=-0.0001598185190884846 dir=-1 first=1735776000 bars=716953 shift=2 now=1797416220"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|SAMPLE native_before g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 a=-0.000134478660577253 b=-1.91071612528009e-05 dir=-1 first=1735776000 bars=143844 shift=1 now=1797416220"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|SAMPLE native_before g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 a=-0.0004042595796063253 b=-0.0004220730296783264 dir=1 first=1735776000 bars=48182 shift=1 now=1797416220"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_buy_accept ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_sell_accept ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_none_accept_no_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_high_direction ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_low_direction ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_buy_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_sell_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_none_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_buffer_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_invalid_value ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_incomplete ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_invalid_preserves_first_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK ar01_macd_sell_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK native_shared_handles ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK invalid_period_preserved ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK invalid_rms_preserved ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK duplicate_tf_preserved ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|KEEP slot=0 handle=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|KEEP slot=0 handle=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|KEEP slot=0 handle=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=2 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=2 tf=5 id=14"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=2 tf=15 id=15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK native_to_custom ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK old_native_block ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05CDeltaProof|CHECK peer_after_custom_bind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|SAMPLE jack_early g=2 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 a=-0.0005029004959034022 b=-1 dir=-1 first=1735776000 bars=716954 shift=3 now=1797416280"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|SAMPLE jack_early g=2 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 a=-0.0002234067524053973 b=-1 dir=-1 first=1735776000 bars=143844 shift=1 now=1797416280"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|SAMPLE jack_early g=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 a=-0.0001758254957109351 b=-1 dir=-1 first=1735776000 bars=48182 shift=1 now=1797416280"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_buy_accept ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_sell_accept ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_none_accept_no_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_high_direction ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_low_direction ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_buy_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_sell_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_none_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_buffer_mismatch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_invalid_value ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_incomplete ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_invalid_preserves_first_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK ar01_jack_sell_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK warmup_boundary ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|PARAM_UNAVAILABLE tester=1 error=4014 expected_period=20"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK native_unattested_no_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK stale_generation ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK wrong_tf ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK wrong_identity ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK old_source_gap ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK forming_source ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK incomplete ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK empty_buffer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_positive_fixture ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_unattested ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_advanced_quote ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_old_epoch ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_disconnected ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_unsync ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK freshness_noncausal ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK changed_quote_no_delivery ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK first_signal ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK duplicate_signal ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|HOST native_load_failures=chart_only"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05CDeltaProof|CHECK same_config_no_op ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|SAMPLE jack_late g=2 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 a=-0.0005029004959034022 b=-1 dir=-1 first=1735776000 bars=716972 shift=21 now=1797417360"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|SAMPLE jack_late g=2 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 a=-0.0002234067524053973 b=-1 dir=-1 first=1735776000 bars=143848 shift=5 now=1797417360"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|SAMPLE jack_late g=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 a=-0.0001758254957109351 b=-1 dir=-1 first=1735776000 bars=48183 shift=2 now=1797417360"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|CHECK prefix_closed_samples_stable ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|CHECK detect_planted_closed_bar_revision ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|RELEASE slot=0 handle=13 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|RELEASE slot=0 handle=14 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|RELEASE slot=0 handle=15 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=3 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=3 tf=5 id=14"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|HANDLE slot=0 provider=1 g=3 tf=15 id=15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:36:00   D05CDeltaProof|CHECK typed_input_rebind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|SAMPLE jack_period_change g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 a=-0.0006474030342260573 b=-1 dir=-1 first=1735776000 bars=716973 shift=22 now=1797417420"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|SAMPLE jack_period_change g=3 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 a=-0.0002118948410148036 b=-1 dir=-1 first=1735776000 bars=143848 shift=5 now=1797417420"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|SAMPLE jack_period_change g=3 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 a=-0.0002004897890761637 b=-1 dir=-1 first=1735776000 bars=48183 shift=2 now=1797417420"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|PARAM_UNAVAILABLE tester=1 error=4014 expected_period=20.5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|RELEASE slot=0 handle=13 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|RELEASE slot=0 handle=14 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|RELEASE slot=0 handle=15 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=4 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|KEEP slot=0 handle=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|ABORT slot=0 g=4 failed_tf=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|CHECK partial_rebind_fail_closed ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|CHECK rollback_shared_handle_kept ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|CHECK peer_after_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=5 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=5 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|HANDLE slot=0 provider=0 g=5 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:37:00   D05CDeltaProof|CHECK custom_to_native ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|SAMPLE native_after g=5 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 a=-0.0002414878460972325 b=-0.0001598185190884846 dir=-1 first=1735776000 bars=716974 shift=23 now=1797417480"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|SAMPLE native_after g=5 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 a=-0.000134478660577253 b=-1.91071612528009e-05 dir=-1 first=1735776000 bars=143848 shift=5 now=1797417480"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|SAMPLE native_after g=5 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 a=-0.0004042595796063253 b=-0.0004220730296783264 dir=1 first=1735776000 bars=48183 shift=2 now=1797417480"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|CHECK native_regression ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|CHECK old_native_rejected_after_restore ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|CHECK old_custom_rejected_after_restore ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|KEEP slot=0 handle=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|KEEP slot=0 handle=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|KEEP slot=0 handle=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|RELEASE slot=1 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|RELEASE slot=1 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|RELEASE slot=1 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|CHECK release_balance ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.02 05:53:15.263",
+      "source": "Core 1",
+      "message": "2026.12.16 10:38:00   D05CDeltaProof|END failures=0 stage=4 created=16 released=16 kept=7 ack=9 rejected=0"
+    }
+  ]
+}

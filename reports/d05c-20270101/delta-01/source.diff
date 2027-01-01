@@ -1,0 +1,54 @@
+--- D05CDeltaRed.mq5
++++ D05CDeltaProof.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+ #property tester_indicator "EAX_D05C_20270101\\JackJill(bar)_MTF.ex5"
+-#define TAG "D05CDeltaRed|"
++#define TAG "D05CDeltaProof|"
+ #define MODE 0
+ #define JACK_PATH "EAX_D05C_20270101\\JackJill(bar)_MTF"
+ #define JACK_ID "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+@@ -31,6 +31,19 @@
+ bool NativeValue(double value){return MathIsValidNumber(value)&&value!=EMPTY_VALUE;}
+ bool WarmEnough(int bars,int shift,int minimum){return shift>=1&&bars-shift>=minimum;}
+ int Side(double value){return value>0.0?1:(value<0.0?-1:0);}
++
++bool BufferDirection(Provider provider,double a,double b,int &direction)
++{
++   if(!NativeValue(a)||!NativeValue(b))return false;
++   if(provider==MACD)
++   {
++      direction=a>b?1:(a<b?-1:0);
++      return true;
++   }
++   if(provider!=JACK)return false;
++   direction=Side(a);
++   return b==direction;
++}
+ int CreateJack(ENUM_TIMEFRAMES tf,double period,int rms)
+ {
+    return iCustom(_Symbol,tf,JACK_PATH,PERIOD_CURRENT,PRICE_CLOSE,period,rms,false);
+@@ -113,9 +126,11 @@
+    }
+    bool Accept(const Sample &s)
+    {
+-      if(!bound||!s.complete||s.index<0||s.index>=3||!NativeValue(s.a)||!NativeValue(s.b)
++      if(!bound||!s.complete||s.index<0||s.index>=3
+          ||s.tf!=frames[s.index]||s.identity!=identity||s.open<=0
+          ||s.close!=s.open+PeriodSeconds(s.tf)||s.close>cutoff)return false;
++      int expected_direction;
++      if(!BufferDirection(provider,s.a,s.b,expected_direction)||s.direction!=expected_direction)return false;
+       return (MODE==3||s.generation==generation)
+          &&(MODE==5||s.close==(datetime)((long)cutoff/PeriodSeconds(s.tf)*PeriodSeconds(s.tf)));
+    }
+@@ -153,8 +168,8 @@
+          return false;
+       }
+       if(!bound||g!=generation||iTime(_Symbol,tf,shift)!=expected)return false;
+-      int direction=Side(provider==JACK?a[0]:a[0]-b[0]);
+-      if(provider==JACK&&b[0]!=direction)return false;
++      int direction;
++      if(!BufferDirection(provider,a[0],b[0],direction))return false;
+       s.generation=g;s.index=index;s.tf=tf;s.open=expected;s.close=expected+duration;
+       s.a=a[0];s.b=b[0];s.direction=direction;s.identity=identity;s.complete=true;
+       if(label!="")PrintFormat(TAG+"SAMPLE %s g=%d tf=%d open=%I64d close=%I64d cutoff=%I64d a=%.16g b=%.16g dir=%d first=%I64d bars=%d shift=%d now=%I64d",
