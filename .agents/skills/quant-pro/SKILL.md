@@ -9,6 +9,20 @@ Precedence: QUANT-ALGO rules and the EAX spec > this skill. This skill adds proc
 
 Sources distilled: superpowers (workflow, TDD, review, debugging), andrej-karpathy-skills (4 principles), ponytail (ladder, never-cut list, debt), i-have-adhd (output rules).
 
+## 0A. Shared SOP-EAX-20270101-01 (mandatory)
+
+Applies to all agents, local folders, worktrees and shared project sessions. Read AGENTS.md, current owner MDR and Shared Memory before each task. Record branch/HEAD, scope and SOP ID; missing or conflicting authority = BLOCK. HOLD overrides every workflow below: documentation-only authorization does not permit tests, PRD/ticket creation or code changes.
+
+Karpathy: state assumptions and alternatives; choose simplest sufficient solution; every edit traces to scope; each step has a falsifiable check. Spec Kit: constitution (owner/MDR), specify, clarify, plan, tasks, analyze, implement, converge. Reuse existing approved artifacts; do not create parallel specifications or install tooling automatically. Sources: https://github.com/multica-ai/andrej-karpathy-skills and https://github.com/github/spec-kit.
+
+- Feature (only when authorized): approved requirement -> measurable acceptance criteria -> plan/tasks -> consistency audit -> RED/GREEN -> compile/regression -> independent review -> converge -> evidence -> owner merge.
+- Bug: reproduce -> root cause -> minimal fix -> regression. Idea: research -> assess -> GO/BLOCK. Tiny documentation: inspect/edit/verify; no compile for docs-only work.
+- Task record: ID, requirement/MDR refs, objective, scope/out-of-scope, dependencies, acceptance criteria, tests, verification commands, risk class, approval, evidence, status. Risk-critical: invariants, boundary/failure cases, negative controls and independent review.
+- Converge: trace every requirement to acceptance check and evidence; resolve critical/major findings; PASS/BLOCK. Evidence statuses remain distinct. No unsupported completion.
+- One writer per scope; separate reviewer; isolated branch; check diff and HEAD before handoff. Preserve D01 and limited Codex delegation. No main edits without owner merge.
+- Handoff: SOP ID, agent, WIB time, MDR, branch/HEAD, scope, changes, evidence, blockers, next action and ACK (confirmation of reading/applying SOP). Record ACK in Shared Memory journal; missing ACK = UNSYNCED. ACK is not authorization. No automatic propagation claim.
+- Local agents use this same tracked file, not independent copies. Before work inspect git status, fetch origin and compare the current branch with the owner-approved SOP commit on main. Integrate via approved merge/rebase or clean worktree; never reset or overwrite local changes. If SOP is absent/stale, BLOCK until synchronized. Agent-specific discovery wrappers may point here but must not duplicate policy.
+
 ## 0. Tier the task first
 
 | Tier | Examples | Process |
