@@ -1,0 +1,821 @@
+{
+  "cutover": "be7ea81a2bfc28b6970582f71837235d1764bc73",
+  "archive_readback": {
+    "stable_references": 10,
+    "matching_readbacks": 10,
+    "archive_index": "docs/notion-migration/d05-latest-review.md and docs/notion-migration/journal-batch-01.md",
+    "representation": "WP01 ZIPs retained byte-for-byte. D05-B delta text bundles are represented by original member files. verification.json retains the original local UTF-8 BOM; the Notion attachment omitted the BOM."
+  },
+  "archives": {
+    "WP01-E0.zip": {
+      "member_hashes": 56,
+      "notion_byte_match": true,
+      "sha256": "4ccd1e56ec0f94d689296d6fc2eb2a625b47e91a2a5edebb243766cb39345bfa"
+    },
+    "WP01-R2.zip": {
+      "member_hashes": 47,
+      "notion_byte_match": true,
+      "sha256": "131ea4f6e1f95b31790634ae2e7feab4f641231f3fe5f8098570d61bee99c00f"
+    }
+  },
+  "files": [
+    {
+      "path": "reports/tooling-20270101/native_benchmark.py",
+      "bytes": 4450,
+      "sha256": "7dda1234d0517ddf2d22cf67d780b745ccf3d052a9157f86b34c7c95f7dfadef",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/R3Fixed.mq5",
+      "bytes": 10946,
+      "sha256": "a9764030c3015e37dbb625443e4d0ea11a01d28d3a46aa944d207c0df10d7ee1",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/R3TempRed.mq5",
+      "bytes": 10947,
+      "sha256": "68e66edd15e2c28bc402d94cabb7d4470046cf1eb30020c04f04e8d5fe6137ae",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/WP01-E0.zip",
+      "bytes": 101400,
+      "sha256": "4ccd1e56ec0f94d689296d6fc2eb2a625b47e91a2a5edebb243766cb39345bfa",
+      "origin": "Local original ZIP matched to historical Notion attachment"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/WP01-R2.zip",
+      "bytes": 55324,
+      "sha256": "131ea4f6e1f95b31790634ae2e7feab4f641231f3fe5f8098570d61bee99c00f",
+      "origin": "Local original ZIP matched to historical Notion attachment"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/correction_c3.md",
+      "bytes": 1490,
+      "sha256": "ccb305241ddfa5e9003c5465d59ade2d30e21e5e89df27d25543f2a65ba7fe5c",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/correction_cases.mq5.in",
+      "bytes": 3655,
+      "sha256": "9f1c7b69368e1ab276374f374b47f0ad0b6ff1aa909a054806c043aee331f29c",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/correction_render.py",
+      "bytes": 3141,
+      "sha256": "0fc90db25cdee1a8461efeb7d92e9e04db6e17fe6b648063f843564a2565fefb",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/correction_verify.py",
+      "bytes": 2349,
+      "sha256": "d48157cf6e89bd311128cf24721b17dd124b4f1bd4d254fedb2dcf1fc9f6287c",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/D05Red.mq5",
+      "bytes": 10848,
+      "sha256": "14fea7c01867908f5c54abe82fb80217af285ad094c6f1be5d8de463194dd895",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/D05Reference.mq5",
+      "bytes": 10855,
+      "sha256": "07604877190b0f385a9d278854e61ceb546548fa78d5288e93b7de74b4478263",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/Reference.mq5.in",
+      "bytes": 7975,
+      "sha256": "5d57e0c6d53cbdf51297174ebb10499a94ee74853dbbb86895a00d9025c49a81",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/WP02-Edge-Dossier.md",
+      "bytes": 6987,
+      "sha256": "3254112da010f7363c174a1eb137a152e0a63da143608cea4bc3c9305f5e5d1d",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/cases.mqh",
+      "bytes": 2880,
+      "sha256": "70b27cb334c3c15569d535729b817ce42ca56ee38c0fa2eacd019b7f8ddf109c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Red-chart-chart.json",
+      "bytes": 108,
+      "sha256": "e6d0f425a7c3f0673f57885fdb633376bcd1d227b0e8c4be63923d2be3d96235",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Red-chart-closed.json",
+      "bytes": 52,
+      "sha256": "932c8db50acd90f5b8bee9d15367c071b3a83a4291822df3d32cb4e0f017c633",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Red-chart-compile.json",
+      "bytes": 413,
+      "sha256": "33704b0e90773f789abbf3cd52c9233cf20def52366e33ee1c340dcba1f2d714",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Red-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "34ab0ca0aa9b0237068ed7f3606cde0dce63df71f3d2d43168e607ace7d360c8",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Red-chart-journal.json",
+      "bytes": 12514,
+      "sha256": "48737d6c2b3c5eaf69bf7183dc03d6c9df94f9793e7f93ae1044f3bd8fcd01d7",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-chart-chart.json",
+      "bytes": 108,
+      "sha256": "693aeb889513776865001c4f0b10cf232fb2e301e0e7d542b0ef1dd1c74fd98a",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-chart-closed.json",
+      "bytes": 52,
+      "sha256": "3e00bb51e09acd026de9e563ac5ad912af296516675376e6952b24fb6e19f39c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-chart-compile.json",
+      "bytes": 419,
+      "sha256": "a9386371abc1b0cc925ea66677f30b8b08049f53fbc347ec646d41583f1fff17",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "338f52dc5c52e0d496232775d69ae97696e36057d92038f37a7131099234cf74",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-chart-journal.json",
+      "bytes": 13246,
+      "sha256": "d65824aaf11c82ec7c98f94421f7612ca27fe77dc7d619fec89c03c957f04e67",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-tester-hashes.json",
+      "bytes": 239,
+      "sha256": "338f52dc5c52e0d496232775d69ae97696e36057d92038f37a7131099234cf74",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-tester-journal.json",
+      "bytes": 13459,
+      "sha256": "9fa80fac6b5742374bf47b1cd3679cf129473740e12b4aae04bcf8af902d7660",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-tester-report.json",
+      "bytes": 218,
+      "sha256": "8f19868a340fcd4841d52180c14c7f674831f1064dd1172ae78b9ab0caf11d67",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-tester-run.json",
+      "bytes": 101,
+      "sha256": "bc6feb5f274f6690329899e5fb5443002ad4592ab6938f0dc797bf0c5dbedcc4",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/logs/D05Reference-tester-wait.json",
+      "bytes": 101,
+      "sha256": "b0038ac6fc505c2f73106ee45ca0aa5f10fc911cd9d031dd1f0689718a8e0ed8",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/run_native.py",
+      "bytes": 5173,
+      "sha256": "ed0bdedb0b8f45d5f0cde0a44295e69f2a6c3cdefbee3b3c3e784499f6a0bdbd",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05/verify_d05.py",
+      "bytes": 4068,
+      "sha256": "5bb0cceb99dd822934835427f3ad023eb715515ffcbf5016283e030fac4bff39",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaGreen.mq5",
+      "bytes": 17344,
+      "sha256": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaR01.mq5",
+      "bytes": 17343,
+      "sha256": "5bd9d4a80c8872fefbd8a7de4ee062fe2d109b4e87eb839721fd1e88a45c9838",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaR02.mq5",
+      "bytes": 17343,
+      "sha256": "62d98a1b80c3cb86c18397457ad3de80dbf94057d4c497863aa632c43a4fac40",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaR03.mq5",
+      "bytes": 17343,
+      "sha256": "d300be7d992b62bd21faad93fb37083e354ea7fc75962a4fbf96f74ab8ebf3f0",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaR04.mq5",
+      "bytes": 17343,
+      "sha256": "52dbb9f237231265b9371b7fc6bed059462f6e06c6b3ac1bdd8c3026c490777d",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaR06.mq5",
+      "bytes": 17343,
+      "sha256": "8aa5368d5433ddb6a96c029d3a270c2240f9ad59b8581675535a6c1cab589081",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaRed.mq5",
+      "bytes": 13755,
+      "sha256": "829089ffe7c70fb5672698b60946c419058decbd4db60741b3aba1c6f82ba6f7",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/D05DeltaRed2.mq5",
+      "bytes": 13762,
+      "sha256": "c6a7f59ea39c7221b30a3e7f2ecf9bce4cb80e21b7ff4bbff85202dee6f5e1a5",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/Green.mq5.in",
+      "bytes": 17343,
+      "sha256": "d3be662ccaa28a39404a103286b43252f159ffd88ab216f22b4ee8d0fa8d601b",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/RED-to-GREEN.diff",
+      "bytes": 14149,
+      "sha256": "693ada2162f47eea28ab174e72332a35cd38682a64c97ed2e4392805c41ee0f6",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/REPORT.md",
+      "bytes": 6093,
+      "sha256": "7e24017ba95ac4d46766812e9b4443eca3923e176501923acb124df58d39d5bb",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/Red.mq5.in",
+      "bytes": 13755,
+      "sha256": "abed330ab2eee95e3bc20d3a8983fb70a646c117b977d8d10cc61f50c6a310b4",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/cases.mqh",
+      "bytes": 4547,
+      "sha256": "cba0ea962b8c160708a8f0b928a6e3116ceb0c0446fb594851f49bf89770ede1",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/driver.mqh",
+      "bytes": 3486,
+      "sha256": "a62697c7d352ecd70a638651bacf0a296512a6cd5da6f9bcf6cac06961e78e88",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-chart-chart.json",
+      "bytes": 108,
+      "sha256": "1569185f724f716edc97dba5a2cfa90a507ae059e7b9c85bd5a3fdebeb56527a",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-chart-closed.json",
+      "bytes": 52,
+      "sha256": "b0e22477268f144b698b72ee8f2fb2e3950dc4270e571345f5a741a12feb10a0",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-chart-compile.json",
+      "bytes": 425,
+      "sha256": "0a52c04dd0b4b52894c35a1e5ff429167de6ed916962d8c77a7dc9b047bc45c4",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "dc546d398772d05f2dfa3391c17caa9345c9ee7f361693a96b2eab8a057722de",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-chart-journal.json",
+      "bytes": 23949,
+      "sha256": "40615905863dd4191fbdc21e8ccae3706fa5456c6efccdddd22516ae873e4104",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-tester-hashes.json",
+      "bytes": 239,
+      "sha256": "dc546d398772d05f2dfa3391c17caa9345c9ee7f361693a96b2eab8a057722de",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-tester-journal.json",
+      "bytes": 24226,
+      "sha256": "becca020e8eba17a1c6e6335607b50d18f396f7dc1f3b5df6ab17c5ce84155c2",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-tester-report.json",
+      "bytes": 218,
+      "sha256": "b2f9325bcc02090d096f1703b95060606826e97c9aa8e77cd012f5842d2331af",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-tester-run.json",
+      "bytes": 101,
+      "sha256": "c49fc342bbce0d0c2917d6e59ee8ad6b771458c5f9b02af8591f4fdbfa597d04",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaGreen-tester-wait.json",
+      "bytes": 101,
+      "sha256": "62d25d38184af9548595dc20a4ae790d85b14a2b83680e1e67eb36e268cf300b",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR01-chart-chart.json",
+      "bytes": 108,
+      "sha256": "c158f04673e45a2181f1a571955e374f7d040ea89bf217f7191e07c7f90c0b2c",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR01-chart-closed.json",
+      "bytes": 52,
+      "sha256": "5ff7b4ae2e65e136ead0afdc02f75f761119cd3ce5c09a0af466cdf5f5c5ecfd",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR01-chart-compile.json",
+      "bytes": 423,
+      "sha256": "c3d52cc9b7998f72a6db182e128fac1e562394c084b6bde7b20061aa47215a60",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR01-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "391395bb46f247f444a29bca760e5d2a4e3fce2e42f81584df56cef257836b39",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR01-chart-journal.json",
+      "bytes": 19624,
+      "sha256": "de215d3346b54323222113ef04c18601c6045cc0e9f3da7e33bf19870985828c",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR02-chart-chart.json",
+      "bytes": 108,
+      "sha256": "1b14c37454b740e34a1b5700f2de81b3e771bd1d17160db07fc8fc9d2dc11fc9",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR02-chart-closed.json",
+      "bytes": 52,
+      "sha256": "6adbd783aa28ec994846e84c0041e9076422971e83f4ee943366a342e61fa9c7",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR02-chart-compile.json",
+      "bytes": 423,
+      "sha256": "18eb6277bbb16f1ec8e00caf0441dd7722a0bd174f0deb83bb9872008e12ccb2",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR02-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "629a3e25d48585356c357085e36d8317e88d5273b06b7f43345878380606b3c1",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR02-chart-journal.json",
+      "bytes": 23521,
+      "sha256": "28c395c5ddf0c2dcc5e2eb20b8aae6430b780516057b75875296519def5b0ec6",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR03-chart-chart.json",
+      "bytes": 108,
+      "sha256": "3b6facf6fefca0b51472f1ab4366b1c56a79e77a78993316a0e68af00d2e6a46",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR03-chart-closed.json",
+      "bytes": 52,
+      "sha256": "9f2a2779efa57c248742ce85c65134521fa1ee889fa03a87fd8160395200c232",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR03-chart-compile.json",
+      "bytes": 423,
+      "sha256": "3a04af99e34708f29c097e44a66be195841965fea6fab2b2dd4a4e5d6eda80a4",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR03-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "e7668dbc73b927c98883de3f4bdab74f5b30756417a5667d98893d3a6c9f6066",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR03-chart-journal.json",
+      "bytes": 23539,
+      "sha256": "dfd99c07757076f86f8b81a945536719cf9a578069c0374360c899d3110935cd",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR04-chart-chart.json",
+      "bytes": 108,
+      "sha256": "308453bb43bc1be7ef090b1ed2ccfcf9a8f9bc80a292d0ea94bf94b662c9340e",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR04-chart-closed.json",
+      "bytes": 52,
+      "sha256": "db68985b8e8bc67da3d1d28149b703d9c8419ad8bb41a4ea7fb6d258debe97f8",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR04-chart-compile.json",
+      "bytes": 423,
+      "sha256": "100db0d8eca3da9b516011469a2e8365ce9a73bfdbbb3a4aafa043c3ca8c6269",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR04-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "7aace7b1ff2842a8d3539a2179a43cc94bf37b26c5141ae92fbc0db5e15fd72a",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR04-chart-journal.json",
+      "bytes": 23521,
+      "sha256": "a6da96926c928834d83f527c981e184fd25bec6c51709caf5e6eeb70190207a2",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR06-chart-chart.json",
+      "bytes": 108,
+      "sha256": "a59548206fa71fce683ea69a3310ae4559efacf47fea38b4e423bee92e24fd35",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR06-chart-closed.json",
+      "bytes": 52,
+      "sha256": "80358c79e62c6d7d3361eafcace98b7ed59d86d77ec6b3963c14a6e31e87ae37",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR06-chart-compile.json",
+      "bytes": 423,
+      "sha256": "a07f0725603e4c96bd1aec472c256e5482924e7424042f24124e6c6fa6766c4b",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR06-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "8c96a87c24417da92511ba178901f16a64233536ea3ee3c49c7609e1f1cdd9f0",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaR06-chart-journal.json",
+      "bytes": 23521,
+      "sha256": "ae2ff80da46e553c8f8cfe2d79d500ec01801d8baf205b7cc2e46e956f4e486c",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed-chart-compile.json",
+      "bytes": 855,
+      "sha256": "54c4ea08ac6002ba0d732526ee3342836249e5502a159be960776dd3c7a31ee9",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed2-chart-chart.json",
+      "bytes": 108,
+      "sha256": "92e58611356ab907a05998566da3b105c7c1ddd82db554a398b1fb702c99e763",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed2-chart-closed.json",
+      "bytes": 52,
+      "sha256": "8b6b3de9938641190260b1878798eaf4612aea271b8ce304aae310542f0b79f7",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed2-chart-compile.json",
+      "bytes": 424,
+      "sha256": "7b1921b9c14194d930423babe8193e00bbb256bd4cb6ab936bd696f90b972ce2",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed2-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "cdf5c034c3a234afd0afa47b1b6397ea96f28a44c73e5d5ee46744205f6ded01",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/logs/D05DeltaRed2-chart-journal.json",
+      "bytes": 10537,
+      "sha256": "b6dd8971e5adcc7464562473fa379c715f86990da35ec5b946e45bcbeecf06b7",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/render_red.py",
+      "bytes": 1978,
+      "sha256": "e9788d27028d782ff54631dfa5b417838cc34df7a0618ec9946b9f7e803e8045",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/run_native.py",
+      "bytes": 5372,
+      "sha256": "8bbc6bc3af163e433879abc7b3ccb9eed303b8861335ca15b5aac67084286e28",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/verification.json",
+      "bytes": 13193,
+      "sha256": "ce972b48c61e52e7d34cf0e97b50ce423b9beefcc2b11634212d924b20c83931",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b-delta/verify.py",
+      "bytes": 6178,
+      "sha256": "1c68c65d8923aef93028edbb7b7e0c3b7edc0691ea0f07f5c890a947cee7a446",
+      "origin": "Local original; published source, diff, runner, selected logs and verification matched to historical Notion attachments"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/D05BProof.mq5",
+      "bytes": 10298,
+      "sha256": "e46d629844889d6f13c004e301764433d664a7afa3635cd68825d491e2807112",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/D05BReady.mq5",
+      "bytes": 10699,
+      "sha256": "c0b4229dad12fcbe0a3010e8aeb8a96518ff5ae6351d998cf0ea24d69f063867",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/D05BRed.mq5",
+      "bytes": 10295,
+      "sha256": "541461f190eb36eaebdd54b05d611e51e2d893aa75038cc8f1056e2aa765988a",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/Interchange.mq5.in",
+      "bytes": 10407,
+      "sha256": "18c294757182b4eef68949719890ef237f85a29b1aaf4de97e86a1a1648d32c4",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/N01-N12.md",
+      "bytes": 2834,
+      "sha256": "47e4f840cd6f58d0da816da3e7eeb4e3eb522fae2b4c03e84b8a55e43ab3ec75",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-chart-chart.json",
+      "bytes": 108,
+      "sha256": "0ef826edbfbe423c45c7653d18798e58751bdd708da4c05f28ca59543ec7fcfc",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-chart-closed.json",
+      "bytes": 52,
+      "sha256": "7f06910f71a3f9e2cf6aa21186be93f392ecec3e9708417fc292b04e9331e5fa",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-chart-compile.json",
+      "bytes": 417,
+      "sha256": "82ebc177926b391e94a4c2a8ccd157ab0138f236b8fd48b57e7c78064e5f3245",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "c66654a3d711a826a5accf733e231f78f72362cdc395bc49efd9e8cdcb1ac377",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-chart-journal.json",
+      "bytes": 12439,
+      "sha256": "0e735588c8dee13c6075af296c10e07807b39d29df41de9cc51087bdb7794b0f",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-tester-hashes.json",
+      "bytes": 239,
+      "sha256": "c66654a3d711a826a5accf733e231f78f72362cdc395bc49efd9e8cdcb1ac377",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-tester-journal.json",
+      "bytes": 6036,
+      "sha256": "2dfbc7930e78d2b54135e401370a0b5004fbce8877cd7252ce401fa6766d5477",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-tester-report.json",
+      "bytes": 218,
+      "sha256": "fae5201c32bab8f5b7e88bd0aadedc52b2afd8b8eb8b6db5b963d2523b8a8c4d",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-tester-run.json",
+      "bytes": 101,
+      "sha256": "8c392c70de84833101d43d5def0bf5597e684d74dd7e4a69c117024970e4e7fa",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BProof-tester-wait.json",
+      "bytes": 101,
+      "sha256": "65b9bcfe9603b8c7df3f6fdd99274e073e18eba227e122ec4e2867212abc789d",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-chart-chart.json",
+      "bytes": 108,
+      "sha256": "6079b4f564b9f186ec752c7b9643777e2b8f392b0318bb2a0cec8fb3f8bb3340",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-chart-closed.json",
+      "bytes": 52,
+      "sha256": "fe226478c858ea0200500c95e301dcd0556143eed6d9d49ad237f9693c3f6d8c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-chart-compile.json",
+      "bytes": 417,
+      "sha256": "05fa0ecacceac1875d302508f0b37941c4cfa1f26a343c07f8de0c827661a42f",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "533d509e8165dd03f07cd8f83f8819c88311ce18791445e93bee95477629d32c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-chart-journal.json",
+      "bytes": 12439,
+      "sha256": "8ef81b23a8ca203a741eb1a0b2fa084726fc0d062056130657dbd827632784af",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-tester-hashes.json",
+      "bytes": 239,
+      "sha256": "533d509e8165dd03f07cd8f83f8819c88311ce18791445e93bee95477629d32c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-tester-journal.json",
+      "bytes": 12653,
+      "sha256": "1d47969aead58803b59623a8c43887c8df4c2ecde2ebd5f758754ec955b47cfe",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-tester-report.json",
+      "bytes": 218,
+      "sha256": "b031927680668ed2c312cc99e5cd1538fbcfd2125cc9a1712ea34115f487669b",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-tester-run.json",
+      "bytes": 101,
+      "sha256": "33bc4b67705f527c0c6389b960c9f1adfe448c2bcc3c17f473435f6fbb39f320",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BReady-tester-wait.json",
+      "bytes": 101,
+      "sha256": "bebfcd7bf8b48b8a386858de7088a5aaae8f454b4b3f922fbcf1508ebb032fe6",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BRed-chart-chart.json",
+      "bytes": 108,
+      "sha256": "2dd9bdf2e98ddb2b11b5db4a6258c3c6abffe3a066449d137dbc7e73f2aa480c",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BRed-chart-closed.json",
+      "bytes": 52,
+      "sha256": "3a76f1a8758d3b857e18dc91be109a6de8a5c5e2cd8c28c88f2fe4bce8222fb9",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BRed-chart-compile.json",
+      "bytes": 415,
+      "sha256": "48ea75514d643aa49586b360ba28cc64627f869e88cfe78affebb0e8e318672f",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BRed-chart-hashes.json",
+      "bytes": 239,
+      "sha256": "314f13ee3601ef180bbce647e362fc4fc54d395cc98ad7ff9c9701b4e8eb93d2",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/logs/D05BRed-chart-journal.json",
+      "bytes": 12213,
+      "sha256": "7d79de6ead72a3aa772fe02f450dc95551d1d4abfcc80142811877e67fa64ae7",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/run_native.py",
+      "bytes": 5467,
+      "sha256": "6b73a17ced6cbc3e2343c44f52e8bd3e4046ba9b48ce0ccc9dbaa41385908ddd",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/d05b/verify.py",
+      "bytes": 5250,
+      "sha256": "bd771706d2d72e367e0e88b2fc54f836ad6c1c5d01e951ce2a8b0253e79e04e9",
+      "origin": "Local original native proof artifacts"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3Fixed-chart.json",
+      "bytes": 106,
+      "sha256": "711a6de7eed16d596f7b61e287ffd97751c1f2c63b55213e32569cee9d9f166d",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3Fixed-closed.json",
+      "bytes": 52,
+      "sha256": "5a4740e83cc1eb2b48d39e3c4f755a8c7fa62c5b593c4e77c934aff72b609cc9",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3Fixed-compile.json",
+      "bytes": 418,
+      "sha256": "f5b8a7a08631908d638000e21ec8aaef490a209d6498a91bded251b3b1f7d96c",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3Fixed-hashes.json",
+      "bytes": 451,
+      "sha256": "2f5151d529ee6306d3e75f8392134d2be8446a9890981e03d9d175c26a5171bf",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3Fixed-journal.json",
+      "bytes": 14977,
+      "sha256": "2039fff889f75b0e3e3ee4304e126799212e7cf6cb21b94c17cf668923481548",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3TempRed-chart.json",
+      "bytes": 106,
+      "sha256": "475b22c73af56b9f8a09fbd2c5eb9ee17020437063f94f7a8007b70eac9b3923",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3TempRed-closed.json",
+      "bytes": 52,
+      "sha256": "2b134c2653f97d21ecadc1d764c3264eadcc17e7cb7b2f93c78e788429e1cc4e",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3TempRed-compile.json",
+      "bytes": 420,
+      "sha256": "5934ec8cac58ae7da23623afc6d9d8e63e5bbd6fae1a39f065c2e98a53606505",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3TempRed-hashes.json",
+      "bytes": 451,
+      "sha256": "4737690e923da15976ee87b6d46252565e485f152bfe5e6a7f09c794f940fa87",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/logs/R3TempRed-journal.json",
+      "bytes": 5757,
+      "sha256": "6aa8354882ff6b6c1d1bc5ff2dc05d22330e87e0b2b4a5c446adbc43b4e1b006",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    },
+    {
+      "path": "reports/wp01-20270101/closure/proof/native.py",
+      "bytes": 4005,
+      "sha256": "3fe13e1d2711fbeac53507db4601c953f76138ccb48d63665c12ddc63c97c1b0",
+      "origin": "Local original WP01 C1?C3 proof or native runner dependency"
+    }
+  ]
+}

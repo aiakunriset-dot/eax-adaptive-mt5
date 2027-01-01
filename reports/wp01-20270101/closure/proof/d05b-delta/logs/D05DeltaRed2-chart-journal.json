@@ -1,0 +1,300 @@
+{
+  "records_count": 49,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:15.145",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|INIT build=6410 tester=0 proof_only=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:15.150",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|BIND slot=0 requested=1 active=1 count=3 g=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:15.155",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|BIND slot=1 requested=2 active=2 count=3 g=1 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE rsi14 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=30.55303002754144 signal=0 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE rsi14 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=26.99563136370791 signal=0 dir=-1 perm=0 history_first=1709078400 bars=150629 shift=3035"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE rsi14 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=28.19136592573601 signal=0 dir=-1 perm=0 history_first=1709078400 bars=52947 shift=1015"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE adx14 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1 history_first=1709078400 bars=735776 shift=15074"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE adx14 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0 history_first=1709078400 bars=150629 shift=3035"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE adx14 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933066 signal=0 dir=0 perm=1 history_first=1709078400 bars=52947 shift=1015"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 native_without_attestation ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 controlled_unattested_positive_inputs ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 unanimous_buy_permission_all_three ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 disconnect ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 unsynchronized ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 causal_data_required ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 old_epoch ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 old_generation ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R02 wrong_attested_quote ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 missing_directional_frame ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 missing_permission_frame ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 duplicate_frame ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 wrong_tf_identity ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 wrong_typed_identity ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 old_observation_generation ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 mixed_cutoff ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R06 prior_bar_gap ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 direction_none ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 direction_disagreement ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.177",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 r1_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 r1_unvalidated_recovery_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R04 unanimous_sell_r1_revalidated ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 identical_config_noop ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 period_only_rebind ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 tf_only_rebind ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R01 restored_but_old_observation_rejected ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 r1_unchanged_after_e1_rebind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.178",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R05 rsi_and_adx_native_three_frames ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|BIND slot=0 requested=0 active=0 count=1 g=2 valid=1 owned=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|BIND slot=2 requested=0 active=0 count=1 g=1 valid=1 owned=5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:16.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 create_independent_same_binding ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SAMPLE peer_before g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|SHARED native_equal=1 first=10 peer=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 drop_keeps_peer_alias ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|BIND slot=0 requested=0 active=-1 count=0 g=3 valid=0 owned=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 forced_tf2_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.180",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 rollback_keeps_peer_alias ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.181",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 peer_reads_after_drop_and_rollback ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.181",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|CHECK R03 logical_ownership_balanced ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:25:17.181",
+      "source": "D05DeltaRed2 (EURUSD,M1)",
+      "message": "D05DeltaRed2|END failures=19 stage=2 attempts_release=9 acks=8 rejects=1 kept=0 created=9 released=9 owned=0"
+    }
+  ]
+}

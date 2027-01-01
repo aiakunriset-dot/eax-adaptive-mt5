@@ -1,6 +1,6 @@
 # EAX — GitHub single source of truth
 
-Owner instruction, 2027-01-01 WIB: migrate from Notion and make GitHub the single source of truth across agents. Applies to documentation and coordination only. Notion is a historical archive; no new Notion writes required. Effective on the owner-approved repository revision; this migration branch is the staging location until owner merge.
+Owner instruction, 2027-01-01 WIB: GitHub `main` is the active single source of truth across agents. The cutover is pinned to [be7ea81](https://github.com/aiakunriset-dot/eax-adaptive-mt5/commit/be7ea81a2bfc28b6970582f71837235d1764bc73) via [PR #4](https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/4). Use Notion as a read-only historical archive and for attachment recovery.
 
 ## Read order
 1. [AGENTS.md](../../AGENTS.md) and [quant-pro](../../.agents/skills/quant-pro/SKILL.md).
@@ -8,6 +8,7 @@ Owner instruction, 2027-01-01 WIB: migrate from Notion and make GitHub the singl
 3. [Active design](../spec/ACTIVE-DESIGN.md), [handoff](../spec/HANDOFF-CURRENT.md), [TS](technical-specification.md), [PRD review candidate](prd-review-candidate.md). PRD remains HOLD.
 4. [SOP and shared memory](shared-memory.md), [engineering protocol and conflict register](current-design-and-protocol.md), [archive index and owner queue](archive-indexes.md).
 5. [D05 latest review and WP02 dossier](d05-latest-review.md), [reference proof](d05-reference-evidence.md), and subsequent journal records. Historical grill/audit: journal-batch-01 through 12 and archive-* files here. Original Notion links are provenance, not mandatory dependencies.
+6. [Codex cutover ACK and task reconciliation](../journal/20270101-codex-eax-ssot-01.md) and [recovered evidence manifest](../../reports/wp01-20270101/recovery-manifest.json).
 
 ## Cross-agent workflow
 - One writer per scope, independent reviewer, isolated branch, owner merge. Local agents fetch origin, inspect status and HEAD; web agents read exact GitHub ref and record it. No automatic sync claims.

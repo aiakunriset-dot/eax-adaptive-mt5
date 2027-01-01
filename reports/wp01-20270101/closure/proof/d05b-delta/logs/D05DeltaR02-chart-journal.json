@@ -1,0 +1,648 @@
+{
+  "records_count": 107,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.514",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|INIT build=6410 tester=0 proof_only=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.514",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.514",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=1 active=1 count=3 g=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=1 p=2 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=1 p=2 tf=5 id=14"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=1 p=2 tf=15 id=15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:04.515",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=1 requested=2 active=2 count=3 g=1 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi14 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=30.55303002754144 signal=0 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:1|native-builtin-v1|build:6410|int:14,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi14 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=26.99563136370791 signal=0 dir=-1 perm=0 history_first=1709078400 bars=150629 shift=3035 key=EURUSD|p:1|native-builtin-v1|build:6410|int:14,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi14 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=28.19136592573601 signal=0 dir=-1 perm=0 history_first=1709078400 bars=52947 shift=1015 key=EURUSD|p:1|native-builtin-v1|build:6410|int:14,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE adx14 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:2|native-builtin-v1|build:6410|int:14|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE adx14 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0 history_first=1709078400 bars=150629 shift=3035 key=EURUSD|p:2|native-builtin-v1|build:6410|int:14|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE adx14 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933066 signal=0 dir=0 perm=1 history_first=1709078400 bars=52947 shift=1015 key=EURUSD|p:2|native-builtin-v1|build:6410|int:14|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 native_without_attestation ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 controlled_unattested_positive_inputs ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 unanimous_buy_permission_all_three ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 disconnect ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 unsynchronized ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 causal_data_required ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 old_epoch ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 old_generation ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 wrong_attested_quote ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 missing_directional_frame ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 missing_permission_frame ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 duplicate_frame ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 wrong_tf_identity ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 wrong_typed_identity ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 old_observation_generation ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 mixed_cutoff ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R06 prior_bar_gap ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 direction_none ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 direction_disagreement ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 r1_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 r1_unvalidated_recovery_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 unanimous_sell_r1_revalidated ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 identical_config_noop ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=1 active=1 count=3 g=2 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 period_only_rebind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=30 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=1 active=1 count=3 g=3 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 tf_only_rebind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 r1_unchanged_after_e1_rebind ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:05.526",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R05 rsi_and_adx_native_three_frames ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi_after_period_and_tf_delta g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.67332542593205 signal=0 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:1|native-builtin-v1|build:6410|int:21,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:30"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi_after_period_and_tf_delta g=3 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=31.38230943084007 signal=0 dir=-1 perm=0 history_first=1709078400 bars=150629 shift=3035 key=EURUSD|p:1|native-builtin-v1|build:6410|int:21,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:30"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi_after_period_and_tf_delta g=3 tf=30 open=1797413400 close=1797415200 cutoff=1797416160 main=40.29154978130201 signal=0 dir=-1 perm=0 history_first=1709078400 bars=28436 shift=508 key=EURUSD|p:1|native-builtin-v1|build:6410|int:21,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5|ENUM_TIMEFRAMES:30"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 native_changed_identity_read ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=15 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=1 active=1 count=3 g=4 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R01 restored_but_old_observation_rejected ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=1 tf=5 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=1 active=1 count=2 g=5 valid=1 owned=5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=1 handle=13 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=1 handle=14 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=1 handle=15 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=1 p=2 tf=1 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=1 requested=2 active=2 count=1 g=2 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:06.511",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 bind_e1_two_r1_one ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi_two g=5 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=30.55303002754144 signal=0 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:1|native-builtin-v1|build:6410|int:14,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE rsi_two g=5 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=26.99563136370791 signal=0 dir=-1 perm=0 history_first=1709078400 bars=150629 shift=3035 key=EURUSD|p:1|native-builtin-v1|build:6410|int:14,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1|ENUM_TIMEFRAMES:5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE adx_one g=2 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:2|native-builtin-v1|build:6410|int:14|ENUM_TIMEFRAMES:1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R04 two_directional_one_permission ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R02 reconnect_rejects_old_r1_attestation ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=0 handle=11 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=0 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=0 active=0 count=1 g=6 valid=1 owned=2"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=2 p=0 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=2 requested=0 active=0 count=1 g=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:07.512",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 create_independent_same_binding ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SAMPLE peer_before g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 perm=0 history_first=1709078400 bars=735776 shift=15074 key=EURUSD|p:0|native-builtin-v1|build:6410|int:12,int:26,int:9,ENUM_APPLIED_PRICE:1|ENUM_TIMEFRAMES:1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|SHARED native_equal=1 first=10 peer=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 same_native_handle_observed ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|KEEP slot=0 handle=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 drop_keeps_peer_alias ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CREATE slot=0 p=0 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|KEEP slot=0 handle=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|BIND slot=0 requested=0 active=-1 count=0 g=7 valid=0 owned=2"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 forced_tf2_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 rollback_keeps_peer_alias ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 peer_reads_after_drop_and_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=1 handle=12 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|RELEASE slot=2 handle=10 ack=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|CHECK R03 logical_ownership_balanced ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 18:30:08.513",
+      "source": "D05DeltaR02 (EURUSD,M1)",
+      "message": "D05DeltaR02|END failures=8 stage=4 attempts_release=19 acks=19 rejects=0 kept=2 created=21 released=21 owned=0"
+    }
+  ]
+}

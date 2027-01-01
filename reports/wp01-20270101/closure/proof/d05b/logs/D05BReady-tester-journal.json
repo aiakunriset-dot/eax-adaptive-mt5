@@ -1,0 +1,342 @@
+{
+  "records_count": 56,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|INIT build=6410 tester=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N02 rsi_boundary ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N03 adx_boundary ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N08 short_empty_invalid ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N09 unanimity ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N12 freshness_unverified_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|BIND slot=0 requested=0 active=0 count=3 g=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|BIND slot=1 requested=2 active=2 count=3 g=1 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05BReady|CHECK N01 native_reference_start ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE macd_initial slot=0 provider=0 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE macd_initial slot=0 provider=0 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=-0.000134478660577253 signal=-1.91071612528009e-05 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE macd_initial slot=0 provider=0 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=-0.0004042595796063253 signal=-0.0004220730296783264 dir=1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|CHECK N04 macd_initial_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|AGG macd_initial n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE adx_initial slot=1 provider=2 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE adx_initial slot=1 provider=2 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|SAMPLE adx_initial slot=1 provider=2 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933063 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|CHECK N04 adx_initial_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|AGG adx_initial n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|CHECK N04 wrong_slot_cutoff_block ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|BIND slot=0 requested=1 active=1 count=2 g=2 valid=1 owned=5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|CHECK N05 switch_rsi ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05BReady|CHECK N06 r_unchanged_after_rsi ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|SAMPLE rsi slot=0 provider=1 g=2 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=30.55303002754144 signal=0 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|SAMPLE rsi slot=0 provider=1 g=2 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=26.99563136370791 signal=0 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|CHECK N04 rsi_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|AGG rsi n=2 dir=-1 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|CHECK N02 rsi_native ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|BIND slot=0 requested=0 active=0 count=3 g=3 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|CHECK N05 switch_macd ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|CHECK N05 same_provider_old_generation_block ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:18:00   D05BReady|CHECK N06 r_unchanged_after_macd ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE macd_restored slot=0 provider=0 g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE macd_restored slot=0 provider=0 g=3 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=-0.000134478660577253 signal=-1.91071612528009e-05 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE macd_restored slot=0 provider=0 g=3 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=-0.0004042595796063253 signal=-0.0004220730296783264 dir=1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N04 macd_restored_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|AGG macd_restored n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933063 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N04 adx_preserved_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|AGG adx_preserved n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N03 adx_native ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|BIND slot=1 requested=2 active=-1 count=0 g=2 valid=0 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N08 tmp_tf2_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N07 e_unchanged_after_r_fail ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|BIND slot=1 requested=2 active=2 count=1 g=3 valid=1 owned=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:19:00   D05BReady|CHECK N07 r_recover_one ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|SAMPLE adx_recovered slot=1 provider=2 g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|CHECK N04 adx_recovered_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|AGG adx_recovered n=1 dir=0 permit=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|CHECK N07 e_unchanged_after_r_recover ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|CHECK N09 native_cardinality ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|CHECK N11 logical_handle_balance ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|RESOURCE created=13 released=13 peak=6 remaining=0 acks=13 rejects=0 binds=6 bind_us=546204 reads=15 read_us=26754 mql_mb_start=0 mql_mb_end=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:58:47.215",
+      "source": "Core 1",
+      "message": "2026.12.16 10:20:00   D05BReady|END failures=0 stage=3"
+    }
+  ]
+}

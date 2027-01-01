@@ -1,0 +1,93 @@
+Binding e,x;
+Observation prior;
+int stage=0,ticks=0;
+int peer_ids[3];
+bool Full(Binding &slot,double expected)
+{
+   for(int i=0;i<3;i++)
+   {
+      Observation r;
+      if(!slot.ReadObservation(i,r))return false;
+      Check(MathAbs(r.signature-expected)<1e-7,"buffer_signature");
+      if(!slot.Consume(r)){Check(false,"fresh_consume");return false;}
+   }
+   return true;
+}
+void Change(string label,double shift,string version,string digest)
+{
+   int before=e.generation,n=e.eligibility_count,creates=e.created;
+   Check(e.Configure(1,5,PERIOD_M15,shift,version,digest),"bind_"+label);
+   bool stale=e.Consume(prior);
+   PrintFormat(TAG+"C2 %s shift=%.2f version=%s hash=%s g=%d->%d creates=%d stale=%d delta=%d",
+      label,shift,version,digest,before,e.generation,e.created-creates,stale,e.eligibility_count-n);
+   Check(e.generation==before+1 && e.created-creates==3,"identity_"+label);
+   Check(!stale && e.eligibility_count==n,"stale_"+label);
+}
+void Finish()
+{
+   e.Drop();x.Drop();
+   Check(e.owned==0 && x.owned==0 && e.created==e.released && x.created==x.released,"cleanup");
+   PrintFormat(TAG+"END failures=%d E=%d/%d X=%d/%d",failures,e.created,e.released,x.created,x.released);
+   stage=99;ExpertRemove();
+}
+int OnInit()
+{
+   if(AccountInfoInteger(ACCOUNT_TRADE_MODE)!=ACCOUNT_TRADE_MODE_DEMO)return INIT_FAILED;
+   e.Reset();x.Reset();e.slot=0;x.slot=1;
+   PrintFormat(TAG+"INIT build=%d tester=%d",(int)TerminalInfoInteger(TERMINAL_BUILD),MQLInfoInteger(MQL_TESTER));
+   if(!e.Configure(0,5,PERIOD_M15,0.25,A_VERSION,A_HASH) ||
+      !x.Configure(1,5,PERIOD_M15,0.25,B_VERSION,B_HASH) || !EventSetTimer(1))return INIT_FAILED;
+   return INIT_SUCCEEDED;
+}
+void OnTimer()
+{
+   if(stage==99)return;
+   if(++ticks>35){Check(false,"timeout_waiting_for_complete_read");Finish();return;}
+   if(stage==0)
+   {
+      if(!Full(e,1001.05)||!Full(x,2002.050025)||!e.ReadObservation(0,prior))return;
+      for(int i=0;i<3;i++)peer_ids[i]=x.handles[i];
+      e.forced_tf=1;
+      Check(!e.Configure(1,5,PERIOD_M15,0.25,B_VERSION,B_HASH),"inject_tf2");
+      e.forced_tf=-1;
+      int n=e.eligibility_count;
+      Observation invalid;
+      bool readable=e.ReadObservation(0,invalid),stale=e.Consume(prior);
+      PrintFormat(TAG+"C1 abort g=%d owned=%d readable=%d stale=%d peerTF1=%d",e.generation,e.owned,readable,stale,peer_ids[0]);
+      Check(e.generation==2 && !e.BindingValid() && e.owned==0 && !readable && !stale && e.eligibility_count==n,"failed_e1");
+      stage=1;return;
+   }
+   if(stage==1)
+   {
+      if(!Full(x,2002.050025))return;
+      for(int i=0;i<3;i++)Check(x.handles[i]==peer_ids[i],"x1_pointer");
+      Check(x.generation==1 && x.owned==3 && x.released==0,"x1_generation_and_ownership");
+      Print(TAG+"C1 X1 read and consumed 3/3 g=1");
+      if(MUTANT){Finish();return;}
+      x.Drop();
+      Check(e.Configure(1,5,PERIOD_M15,0.25,B_VERSION,B_HASH),"restore_b");
+      stage=2;return;
+   }
+   if(stage==2)
+   {
+      if(!Full(e,2002.050025)||!e.ReadObservation(0,prior))return;
+      Change("TYPE_DOUBLE",0.50,B_VERSION,B_HASH);stage=3;return;
+   }
+   if(stage==3)
+   {
+      if(!Full(e,2002.050050)||!e.ReadObservation(0,prior))return;
+      Change("version_token_only",0.50,B_VERSION+"-fixture",B_HASH);stage=4;return;
+   }
+   if(stage==4)
+   {
+      if(!Full(e,2002.050050)||!e.ReadObservation(0,prior))return;
+      Change("hash_token_only",0.50,B_VERSION+"-fixture",A_HASH);stage=5;return;
+   }
+   if(stage==5)
+   {
+      if(!Full(e,2002.050050))return;
+      Print(TAG+"C2 fresh read and consume 3/3 after hash token change");
+      Finish();
+   }
+}
+void OnDeinit(const int reason){EventKillTimer();e.Drop();x.Drop();}

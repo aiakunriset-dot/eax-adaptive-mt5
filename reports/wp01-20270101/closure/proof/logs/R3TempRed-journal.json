@@ -1,0 +1,192 @@
+{
+  "records_count": 31,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.326",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|INIT build=6410 tester=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.327",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=0 p=0 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.328",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=0 p=0 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.329",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=0 p=0 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.329",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|BIND_COMMIT provider=0 generation=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.330",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=1 p=1 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.332",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=1 p=1 tf=2 id=14"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=1 p=1 tf=3 id=15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:44.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|BIND_COMMIT provider=1 generation=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=1 stamp=1 provider=0 value=-1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=2 stamp=1 provider=0 value=1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=3 stamp=1 provider=0 value=1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=1 stamp=1 provider=1 value=1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.333",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=2 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=3 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|READ tf=1 stamp=1 provider=0 value=-1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|CREATE slot=0 p=1 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|INJECT creation_failure_tf=2"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|TEMP slot=0 tf=1 id=13 peer=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|MUTANT temp release ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|BIND_ABORT requested=1 generation=2 valid=0 owned=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:58:45.334",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|C1 abort g=2 owned=0 readable=0 stale=0 peerTF1=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|FAIL timeout_waiting_for_complete_read"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|FAIL release_ack"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=13 ok=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=14 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|DROP id=15 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:20.341",
+      "source": "R3TempRed (EURUSD,M1)",
+      "message": "R3TempRed|END failures=2 E=4/4 X=3/3"
+    }
+  ]
+}

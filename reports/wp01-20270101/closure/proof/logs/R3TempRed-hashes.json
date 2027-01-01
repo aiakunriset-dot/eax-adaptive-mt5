@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+    "TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9"
+  },
+  "mq5": "68e66edd15e2c28bc402d94cabb7d4470046cf1eb30020c04f04e8d5fe6137ae",
+  "local": "68e66edd15e2c28bc402d94cabb7d4470046cf1eb30020c04f04e8d5fe6137ae",
+  "ex5": "c8a9ca2e3db18149f98ec91f536605225fd3209a18a868c15ac55605f91632ea"
+}

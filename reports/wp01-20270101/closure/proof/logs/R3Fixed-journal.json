@@ -1,0 +1,486 @@
+{
+  "records_count": 80,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.215",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|INIT build=6410 tester=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.216",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=0 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.217",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=0 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.218",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=0 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.218",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=0 generation=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.220",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=1 p=1 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.221",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=1 p=1 tf=2 id=14"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=1 p=1 tf=3 id=15"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:35.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=1 generation=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=1 provider=0 value=-1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=1 provider=0 value=1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=1 provider=0 value=1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=1 provider=1 value=1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=1 provider=0 value=-1 signature=1001.05000000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=1 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|INJECT creation_failure_tf=2"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|TEMP slot=0 tf=1 id=13 peer=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|KEEP slot=0 id=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_ABORT requested=1 generation=2 valid=0 owned=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:36.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C1 abort g=2 owned=0 readable=0 stale=0 peerTF1=13"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=1 provider=1 value=1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.222",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=1 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.223",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C1 X1 read and consumed 3/3 g=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.223",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=13 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.223",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=14 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=15 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.225",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.233",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.235",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:37.235",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=1 generation=3 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.235",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=3 provider=1 value=1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=3 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=3 provider=1 value=-1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=3 provider=1 value=1 signature=2002.05002500"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.237",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.239",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.250",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.250",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=1 generation=4 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:38.250",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C2 TYPE_DOUBLE shift=0.50 version=v2.00 hash=c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9 g=3->4 creates=3 stale=0 delta=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=4 provider=1 value=1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=4 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=4 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=4 provider=1 value=1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.234",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.236",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.238",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.240",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.240",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=1 generation=5 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:39.240",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C2 version_token_only shift=0.50 version=v2.00-fixture hash=c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9 g=4->5 creates=3 stale=0 delta=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=5 provider=1 value=1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=5 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=5 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=5 provider=1 value=1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.224",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.225",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=1 id=10"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.229",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=2 id=11"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.230",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|CREATE slot=0 p=1 tf=3 id=12"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.230",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|BIND_COMMIT provider=1 generation=6 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:40.230",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C2 hash_token_only shift=0.50 version=v2.00-fixture hash=3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6 g=5->6 creates=3 stale=0 delta=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=1 stamp=6 provider=1 value=1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=2 stamp=6 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|READ tf=3 stamp=6 provider=1 value=-1 signature=2002.05005000"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|C2 fresh read and consume 3/3 after hash token change"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=10 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=11 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|DROP id=12 ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 14:59:41.231",
+      "source": "R3Fixed (EURUSD,M1)",
+      "message": "R3Fixed|END failures=0 E=16/16 X=3/3"
+    }
+  ]
+}

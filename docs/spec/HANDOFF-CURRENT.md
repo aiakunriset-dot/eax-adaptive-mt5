@@ -1,14 +1,15 @@
 # EAX Adaptive MT5 — Current Developer Handoff
 
-**MDR-20261231-29 · logical candidate · PARTIALLY VERIFIED**
+**MDR-20261231-29 · logically frozen by MDR-20270101-01 · physical contract PARTIALLY VERIFIED**
 
-**DESIGN FREEZE HOLD · PRD HOLD · DEVELOPMENT HOLD · G7 SEALED · NOT READY / DISARMED**
+**LOGICAL DESIGN FROZEN · PRD HOLD · DEVELOPMENT HOLD · G7 SEALED · NOT READY / DISARMED**
 
 ## Current handoff and authority
 
 Read [AGENTS.md](../../AGENTS.md), [DECISIONS.md](../DECISIONS.md), [ACTIVE-DESIGN.md](ACTIVE-DESIGN.md) and [the canonical GitHub MDR](../notion-migration/master-decision-register.md) and [SSOT](../notion-migration/START-HERE.md). The active design snapshot includes the logical parameter dictionary, architecture, algorithms and 40 acceptance criteria. This handoff does not duplicate them or establish a second authority. See [FDC snapshot](../notion-migration/current-design-and-protocol.md). Historical Notion links below are provenance.
 
-- Only documentation synchronization is authorized in this change. No production code, tickets, PRD approval, tester run, demo/live trading, or G7 access is authorized. Antigravity remains the designated code writer per D01; owner merges.
+- Owner authorized GitHub cutover reconciliation, historical evidence recovery, and D05-C isolated non-trading proof. Antigravity remains the designated production code writer per D01. Owner merges.
+- D05-B has scoped independent review evidence. Retain MACD, RSI and ADX as the native regression baseline. D05-C waits for the owner-supplied JackJill v1.02 source and license. See the [current Codex handoff](../journal/20270101-codex-eax-ssot-01.md) and [evidence manifest](../../reports/wp01-20270101/recovery-manifest.json).
 - TPV-01 remote inventory succeeded against main commit [b9b732e](https://github.com/aiakunriset-dot/eax-adaptive-mt5/commit/b9b732e1dc538230f6ce2c4d8225dc80712c6b5f); local environment and worktree remain unverified. The 27 Dec smoke report is historical only; there is no product EA or PIN provider at that inspected commit.
 - TPV-02–06 remain unverified. First obtain authorization for bounded non-trading proof, inspect the actual local environment, and establish the PIN ABI/loader, parameter schema, broker manifest and recovery evidence. Do not claim tester parity or infer a physical buffer map, broker values, or calibrated defaults.
 - The historical Q49/Q51 evidence gaps do not reinstate superseded modes. MDR-29 governs V1 R-based protection. Mandatory SL/TP/trailing, continuous basket lock, strict account and risk enforcement are preserved. Native MQL5 remains the sole live authority; Python is offline research only.

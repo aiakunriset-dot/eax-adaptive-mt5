@@ -1,0 +1,348 @@
+{
+  "records_count": 57,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|INIT build=6410 tester=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N02 rsi_boundary ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N03 adx_boundary ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N08 short_empty_invalid ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N09 unanimity ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N12 freshness_unverified_blocks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=0 requested=0 active=0 count=3 g=1 valid=1 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=1 requested=2 active=2 count=3 g=1 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:35.443",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N01 native_reference_start ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_initial slot=0 provider=0 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_initial slot=0 provider=0 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=-0.000134478660577253 signal=-1.910716125280827e-05 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_initial slot=0 provider=0 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=-0.0004042595796063253 signal=-0.0004220730296783251 dir=1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 macd_initial_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG macd_initial n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_initial slot=1 provider=2 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_initial slot=1 provider=2 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_initial slot=1 provider=2 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933066 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 adx_initial_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG adx_initial n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 wrong_slot_cutoff_block ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=0 requested=1 active=1 count=2 g=2 valid=1 owned=5"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N05 switch_rsi ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:36.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N06 r_unchanged_after_rsi ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE rsi slot=0 provider=1 g=2 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=30.55303002754144 signal=0 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE rsi slot=0 provider=1 g=2 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=26.99563136370791 signal=0 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 rsi_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG rsi n=2 dir=-1 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N02 rsi_native ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=0 requested=0 active=0 count=3 g=3 valid=1 owned=6"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N05 switch_macd ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N05 same_provider_old_generation_block ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:37.444",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N06 r_unchanged_after_macd ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_restored slot=0 provider=0 g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_restored slot=0 provider=0 g=3 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=-0.000134478660577253 signal=-1.910716125280827e-05 dir=-1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE macd_restored slot=0 provider=0 g=3 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=-0.0004042595796063253 signal=-0.0004220730296783251 dir=1 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 macd_restored_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG macd_restored n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 main=24.68060160499168 signal=0 dir=0 perm=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_preserved slot=1 provider=2 g=1 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 main=42.69441140933066 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 adx_preserved_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG adx_preserved n=3 dir=0 permit=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N03 adx_native ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=1 requested=2 active=-1 count=0 g=2 valid=0 owned=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N08 tmp_tf2_rollback ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N07 e_unchanged_after_r_fail ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|BIND slot=1 requested=2 active=2 count=1 g=3 valid=1 owned=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:38.445",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N07 r_recover_one ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|SAMPLE adx_recovered slot=1 provider=2 g=3 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 main=33.51683159624393 signal=0 dir=0 perm=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N04 adx_recovered_consumer ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|AGG adx_recovered n=1 dir=0 permit=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N07 e_unchanged_after_r_recover ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N09 native_cardinality ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N11 logical_handle_balance ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|CHECK N11 chart_release_acks ok=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|RESOURCE created=13 released=13 peak=6 remaining=0 acks=13 rejects=0 binds=6 bind_us=336 reads=15 read_us=499 mql_mb_start=0 mql_mb_end=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 16:57:39.458",
+      "source": "D05BProof (EURUSD,M1)",
+      "message": "D05BProof|END failures=0 stage=3"
+    }
+  ]
+}
