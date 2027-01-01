@@ -1,0 +1,31 @@
+{
+  "version": "2.6.0",
+  "integrity": "sha512-F3+4O9CY/jEehp3k6vhmi//tD7/ZQ5WafKpfLfeoxS7MgwXpZR/uPqhLckaapy7Sbb0wGwwRPGy1rlIwHed8Fg==",
+  "locked_packages": 13,
+  "lock_sha256": "7ffaa726e58553ccdb9bfd92d07c1ba6cc902f6c32413aea6c5b2f527fdc248d",
+  "runtime_tool_names": [
+    "read_file",
+    "read_text_file",
+    "read_media_file",
+    "read_multiple_files",
+    "list_directory",
+    "list_directory_with_sizes",
+    "directory_tree",
+    "search_files",
+    "get_file_info",
+    "list_allowed_directories"
+  ],
+  "write_denied": true,
+  "capabilities": [
+    "resources",
+    "tools"
+  ],
+  "transport": "stdio",
+  "network_endpoints": 0,
+  "test_scope": "synthetic_only",
+  "package": "@modelcontextprotocol/server-filesystem",
+  "registry_tarball": "https://registry.npmjs.org/@modelcontextprotocol/server-filesystem/-/server-filesystem-2.6.0.tgz",
+  "tarball_integrity_verified": true,
+  "packaged_license_sha256": "0382b0057770ca05e9c350a50aa3b1c1fea84da0bc81d723bf00b9aa841be58a",
+  "package_license": "SEE LICENSE IN LICENSE; Apache-2.0 transition with remaining MIT contributions"
+}

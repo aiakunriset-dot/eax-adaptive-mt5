@@ -1,0 +1,79 @@
+{
+  "local_gateway": {
+    "runtime": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu",
+    "node": "v26.15.1",
+    "fixture": {
+      "scope": "fixture",
+      "physical_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu\\probe.txt",
+      "physical_identity": "2630329986:4222124651070822",
+      "bytes": 59,
+      "sha256": "823a50774d16d22c4c89b81e01a9e86bff9a9a26ee4e05585cef198a9600f434",
+      "text": "EAX-OPS-LOCAL-01 synthetic nonce 65246e9beb79e04341b8d65c\r\n"
+    },
+    "eax_entrypoint": {
+      "scope": "eax-entrypoint",
+      "physical_path": "C:\\EAX\\eax-adaptive-mt5\\reports\\eax-ops-local-20270101\\docs\\notion-migration\\START-HERE.md",
+      "physical_identity": "2630329986:14636698789030568",
+      "bytes": 3584,
+      "sha256": "ded4431591b21b8a2997d10d794d1228008be80397a0b29e184f321dfebda579"
+    },
+    "controls": [
+      "initialization",
+      "tool-allowlist",
+      "denied-writes",
+      "excluded-and-traversal",
+      "resource-uri-denied",
+      "windows-symlink",
+      "windows-junction",
+      "windows-hardlink",
+      "node-read-write-permissions",
+      "node-network-permission",
+      "no-listener",
+      "stdio-eof"
+    ]
+  },
+  "codex_cli_rounds": [
+    {
+      "phase": "before",
+      "agent": "Codex CLI",
+      "tool": "eax_local_probe/read_eax_probe",
+      "status": "VERIFIED",
+      "ack": "SOP-EAX-20270101-01",
+      "physical_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu\\probe.txt",
+      "physical_identity": "2630329986:4222124651070822",
+      "sha256": "823a50774d16d22c4c89b81e01a9e86bff9a9a26ee4e05585cef198a9600f434",
+      "nonce": "65246e9beb79e04341b8d65c"
+    },
+    {
+      "phase": "after",
+      "agent": "Codex CLI",
+      "tool": "eax_local_probe/read_eax_probe",
+      "status": "VERIFIED",
+      "ack": "SOP-EAX-20270101-01",
+      "physical_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu\\probe.txt",
+      "physical_identity": "2630329986:4222124651070822",
+      "sha256": "0b462a0a95c31faf4a75415b908aa3031bf6fe14201d6ef992bc929498a97aec",
+      "nonce": "f5d087f71a108649a4793fbe"
+    }
+  ],
+  "configured_clients": {
+    "antigravity_workspace": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu\\antigravity-fixture-workspace",
+    "claude_config": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\eax-ops-local-01-lt72dqqu\\fixture-mcp.json"
+  },
+  "client_inventory": {
+    "codex_cli_version": "0.180.0",
+    "codex_cli_auth": "ChatGPT login present; workspace entitlement not established",
+    "claude_code_version": "2.1.356",
+    "claude_code_auth": "loggedIn=false; authMethod=none",
+    "claude_existing_server_keys": [
+      "metaeditor",
+      "metatrader"
+    ],
+    "antigravity_global_server_keys": [
+      "metaeditor",
+      "metatrader"
+    ],
+    "antigravity_independent_run": "NOT VERIFIED",
+    "chatgpt_remote_activation": "BLOCKED"
+  }
+}
