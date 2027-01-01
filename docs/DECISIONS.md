@@ -2,7 +2,7 @@
 
 **Current baseline: MDR-20261231-29 · design candidate · PARTIALLY VERIFIED.**
 
-Canonical owner decisions: [Notion MDR](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048). Active repo mirror: [ACTIVE-DESIGN.md](spec/ACTIVE-DESIGN.md). Technical handoff: [HANDOFF-CURRENT.md](spec/HANDOFF-CURRENT.md). Do not treat this index as a second decision register.
+Canonical owner decisions: [GitHub MDR](notion-migration/master-decision-register.md) plus subsequent explicitly approved entries under `docs/journal/`. Start at [GitHub SSOT](notion-migration/START-HERE.md). Notion is historical provenance only. Active repo mirror: [ACTIVE-DESIGN.md](spec/ACTIVE-DESIGN.md). Technical handoff: [HANDOFF-CURRENT.md](spec/HANDOFF-CURRENT.md). Do not treat this index as a second decision register.
 
 DESIGN FREEZE HOLD · PRD HOLD · DEVELOPMENT HOLD · G7 SEALED · NOT READY / DISARMED.
 
