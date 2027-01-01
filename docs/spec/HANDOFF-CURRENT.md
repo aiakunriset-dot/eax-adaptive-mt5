@@ -6,7 +6,7 @@
 
 ## Current handoff and authority
 
-Read [AGENTS.md](../../AGENTS.md), [DECISIONS.md](../DECISIONS.md), [ACTIVE-DESIGN.md](ACTIVE-DESIGN.md) and [the canonical MDR](https://app.notion.com/p/445fe767ef7a8181ba74e449037ec048). The active design snapshot includes the logical parameter dictionary, architecture, algorithms and 40 acceptance criteria. This handoff does not duplicate them or establish a second authority. See [FDC in Notion](https://app.notion.com/p/447fe767ef7a8178939ee8bb4d3f5424).
+Read [AGENTS.md](../../AGENTS.md), [DECISIONS.md](../DECISIONS.md), [ACTIVE-DESIGN.md](ACTIVE-DESIGN.md) and [the canonical GitHub MDR](../notion-migration/master-decision-register.md) and [SSOT](../notion-migration/START-HERE.md). The active design snapshot includes the logical parameter dictionary, architecture, algorithms and 40 acceptance criteria. This handoff does not duplicate them or establish a second authority. See [FDC snapshot](../notion-migration/current-design-and-protocol.md). Historical Notion links below are provenance.
 
 - Only documentation synchronization is authorized in this change. No production code, tickets, PRD approval, tester run, demo/live trading, or G7 access is authorized. Antigravity remains the designated code writer per D01; owner merges.
 - TPV-01 remote inventory succeeded against main commit [b9b732e](https://github.com/aiakunriset-dot/eax-adaptive-mt5/commit/b9b732e1dc538230f6ce2c4d8225dc80712c6b5f); local environment and worktree remain unverified. The 27 Dec smoke report is historical only; there is no product EA or PIN provider at that inspected commit.
