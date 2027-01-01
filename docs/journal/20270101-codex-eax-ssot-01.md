@@ -37,3 +37,9 @@
 4. Publish reproducible artifacts on the isolated branch and hand off to Claude for independent review before owner merge.
 
 Logical design FROZEN · PRD and production development HOLD · G7 SEALED · NOT READY / DISARMED.
+
+### Readback checkpoint · 2027-01-01 20:30:41 WIB
+
+**VERIFIED.** The private GitHub branch was pushed and fetched into a fresh bare repository. `FETCH_HEAD` matched `07b1aa54953cb40c42cc89e1bded30a55f72a46f`. `git archive FETCH_HEAD` supplied the remote bytes for the ACK, recovery manifest and all 133 original files. All 133 lengths and SHA-256 values matched the manifest. The four offline verifiers had already passed on the recovered files.
+
+Submitted in [draft PR #5](https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/5) for owner merge. D05-C remains BLOCKED pending the owner's source and license.
