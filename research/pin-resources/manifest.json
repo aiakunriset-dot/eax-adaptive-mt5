@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "source_commit": "5e23a5aa830b44dc52a05ae78be6d99a4f8d4438",
+  "authorization": "Owner granted private internal access 2027-01-01; no public redistribution; upstream license not independently verified.",
+  "scope": "D05-C non-trading technical proof only",
+  "files": [
+    {
+      "path": "jackjill/JackJill(bar)_MTF.mq5",
+      "git_blob_sha1": "9e7c88bd02bdbdcf2fd66c8364230f45bb27bf95",
+      "sha256": "f134768c53df9acfab85da4c9a871931d13eff93bccda1ee94134ee18d1385f3",
+      "bytes": 28588,
+      "version": "1.02",
+      "provenance": "Owner-uploaded project fixture",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "jackjill/JackJill(drag_board).mq5",
+      "git_blob_sha1": "adf91f8785a02c4854ff4ced23a851090fd56257",
+      "sha256": "1896dd4fc4dad6dc573d53b1ed0dc197aadcbf7187c2e97a998d883655a55766",
+      "bytes": 43324,
+      "version": "1.04",
+      "provenance": "Owner-uploaded project fixture",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "jackjill/JackJill(drag_board).ex5",
+      "git_blob_sha1": "3e01ab49bb07ad36bff031708462f66f73783a69",
+      "sha256": "2d82626ac41e84746e078c812a0ad681ebb2fe5ff01986a6de8bfb86cb7a908b",
+      "bytes": 60676,
+      "version": null,
+      "provenance": "Owner-uploaded project fixture",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "macd/MACD(drag_board).mq5",
+      "git_blob_sha1": "713ab03dae41877d15a3c4c50c1413dfefcfeed9",
+      "sha256": "7e2731542f0757c78625953b1e46eca7ba71689ebc775450d50aa9669a4321b2",
+      "bytes": 47775,
+      "version": "1.00",
+      "provenance": "Owner-uploaded project fixture",
+      "runtime_status": "NOT VERIFIED"
+    }
+  ]
+}
