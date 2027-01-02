@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "source_commit": "6ea9a765b7ae285cbaa8fea395914d8dff9edb9c",
+  "inventory_evidence_commit": "bdfabaffb0de39ec4a1121a6ae6c4224b896255c",
+  "inventory_evidence_path": "reports/d05c-20270101/resource-inventory.json",
+  "authorization": "Owner granted private internal access 2027-01-01; upstream license not independently verified; no public redistribution.",
+  "scope": "Research/reference and authorized non-trading proof only; no production adoption.",
+  "files": [
+    {
+      "path": "adx/ADX(drag_board).ex5",
+      "original_path": "ADX(drag_board).ex5",
+      "git_blob_sha1": "5d86880304f38fd838c6c8484508c03323ca689e",
+      "sha256": "a91c87929cbabfda6a4a50b96d61d028de01f812da5066d8746a9e6b146ca8e7",
+      "bytes": 66374,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "adx/ADX(drag_board).mq5",
+      "original_path": "ADX(drag_board).mq5",
+      "git_blob_sha1": "ebdf9130fbafd71b21e31d848d708b56d9a0897d",
+      "sha256": "7ab1e03737c0c5c72a69e412c0a5138308c161e8c78bce04f4a16e9d2a72bd4a",
+      "bytes": 51331,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "cci/CCI(drag_board).ex5",
+      "original_path": "CCI(drag_board).ex5",
+      "git_blob_sha1": "b460cd1334cbe37c4cf31f3ccfd55a38528d3413",
+      "sha256": "b005cbb2093655e99073d6d294fa8e5b52221b7244df09b5d3dba26ff7f27723",
+      "bytes": 63002,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "cci/CCI(drag_board).mq5",
+      "original_path": "CCI(drag_board).mq5",
+      "git_blob_sha1": "401092dba798c146227678da13c3f238d0bac79c",
+      "sha256": "0b969b45d50622d95a2082c1dd8ad3b55efc8ec38ae640f12ab90bb1345ae00d",
+      "bytes": 43347,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "currency-x/Currency_X.ex5",
+      "original_path": "Currency_X.ex5",
+      "git_blob_sha1": "6bcd0a17b9db177e6141d2540b65251b4817be9e",
+      "sha256": "47b49c7e4c0b99d69d6e3fceb24b7538593430c0caad7caacf40bbe0ae8a89b0",
+      "bytes": 29768,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "currency-x/Currency_X.mq5",
+      "original_path": "Currency_X.mq5",
+      "git_blob_sha1": "89645f830f81d81d5ef42ce09336c7eb262e8e0c",
+      "sha256": "d3bd36bc5e0576fab665ee137f11a889a716de6f876c2f782590873d0ccb4722",
+      "bytes": 22771,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "ichimoku/Ichimoku(drag_board).ex5",
+      "original_path": "Ichimoku(drag_board).ex5",
+      "git_blob_sha1": "a4e3f7585eeece7496421143177d23f413b95d5a",
+      "sha256": "31c6a55a3b864fb29413ca96a353f58d8197dce84ae0ed659229c434f028452b",
+      "bytes": 75680,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "ichimoku/Ichimoku(drag_board).mq5",
+      "original_path": "Ichimoku(drag_board).mq5",
+      "git_blob_sha1": "aaa737cd51e10ecf86abaa8c937404d43d166a04",
+      "sha256": "1ddc3502e74d2a75a1cf3bb4c2a98373f25acfdcca86f75ec95f6295dcfd5e11",
+      "bytes": 58513,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "jackjill/JackJill(bar)_MTF.mq5",
+      "original_path": "research/pin-resources/jackjill/JackJill(bar)_MTF.mq5",
+      "git_blob_sha1": "9e7c88bd02bdbdcf2fd66c8364230f45bb27bf95",
+      "sha256": "f134768c53df9acfab85da4c9a871931d13eff93bccda1ee94134ee18d1385f3",
+      "bytes": 28588,
+      "version": null,
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "jackjill/JackJill(drag_board).ex5",
+      "original_path": "research/pin-resources/jackjill/JackJill(drag_board).ex5",
+      "git_blob_sha1": "3e01ab49bb07ad36bff031708462f66f73783a69",
+      "sha256": "2d82626ac41e84746e078c812a0ad681ebb2fe5ff01986a6de8bfb86cb7a908b",
+      "bytes": 60676,
+      "version": null,
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "jackjill/JackJill(drag_board).mq5",
+      "original_path": "research/pin-resources/jackjill/JackJill(drag_board).mq5",
+      "git_blob_sha1": "adf91f8785a02c4854ff4ced23a851090fd56257",
+      "sha256": "1896dd4fc4dad6dc573d53b1ed0dc197aadcbf7187c2e97a998d883655a55766",
+      "bytes": 43324,
+      "version": null,
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "macd/MACD(drag_board).ex5",
+      "original_path": "MACD(drag_board).ex5",
+      "git_blob_sha1": "1f9362f3982a9b8e1e218352d36fe0369274aba2",
+      "sha256": "8260e34941b3686a2841bd61017b40887d53e9f1b7a0f81273ce028bb1973cfb",
+      "bytes": 65388,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "macd/MACD(drag_board).mq5",
+      "original_path": "research/pin-resources/macd/MACD(drag_board).mq5",
+      "git_blob_sha1": "713ab03dae41877d15a3c4c50c1413dfefcfeed9",
+      "sha256": "7e2731542f0757c78625953b1e46eca7ba71689ebc775450d50aa9669a4321b2",
+      "bytes": 47775,
+      "version": null,
+      "provenance": "Owner-uploaded fixture declared in resource manifest",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "rsi/RSI(drag_board).ex5",
+      "original_path": "RSI(drag_board).ex5",
+      "git_blob_sha1": "59dd2ee11fe7a9990dfc6be23e2e66d1c0babdb5",
+      "sha256": "aa0365121922a0349422ac3176f62baed6c07dcd5777a7034623b1795cec813c",
+      "bytes": 62424,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "rsi/RSI(drag_board).mq5",
+      "original_path": "RSI(drag_board).mq5",
+      "git_blob_sha1": "120e79633774563295d5279340a7d7ea1bc349fd",
+      "sha256": "24f768615e8420ec7c2ec5f4ea0a3e2bdc5b1b631d17f4afa6c58f4c73f06964",
+      "bytes": 44114,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "signalbars/SignalBars(drag_board).ex5",
+      "original_path": "SignalBars(drag_board).ex5",
+      "git_blob_sha1": "a6b0c598caad6da2886d8551922d427ea7752c1f",
+      "sha256": "ffadda5bbe99857da87bfb5a62612ad6e3819487511b8ce11a36576d76d24147",
+      "bytes": 50772,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "signalbars/SignalBars(drag_board).mq5",
+      "original_path": "SignalBars(drag_board).mq5",
+      "git_blob_sha1": "c2ad98b2c48f0f3b24495dae43c84457db9c1562",
+      "sha256": "184fb29b3004bb997f3c549ce84ada44eed6310ef77f05fde779c26137e7030f",
+      "bytes": 33634,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "stochastic/Stochastic(drag_board).ex5",
+      "original_path": "Stochastic(drag_board).ex5",
+      "git_blob_sha1": "9ba056c71c67b41a45ca7de67591c5a97e490985",
+      "sha256": "db5d690204ee1b3263cb923d897ff0ba48aef6fdbe021ec7021fbfaa25847e44",
+      "bytes": 64732,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "stochastic/Stochastic(drag_board).mq5",
+      "original_path": "Stochastic(drag_board).mq5",
+      "git_blob_sha1": "34e97c626cf7818eaa3480057cb3e5f54c83fd1e",
+      "sha256": "bd3a7d97be69e21f379598347f8b3492cfa5a0e2df1d77cbe21159e5ab031319",
+      "bytes": 46628,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "supertrend/Supertrend(single_drag_board).ex5",
+      "original_path": "Supertrend(single_drag_board).ex5",
+      "git_blob_sha1": "e3dc7077b489e88d6c2b4a0aa0b053c76ae54615",
+      "sha256": "92a121f938458727e514269535baafa841b9e562b9d6cf2b8ab99d5a8107298b",
+      "bytes": 69596,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    },
+    {
+      "path": "supertrend/Supertrend(single_drag_board).mq5",
+      "original_path": "Supertrend(single_drag_board).mq5",
+      "git_blob_sha1": "263a9393e247c6fdcd010599036c882bb40f3922",
+      "sha256": "8782ed093ca06945a65853a7187716fd14e8186917a44975cc5787c8b705c664",
+      "bytes": 52542,
+      "version": null,
+      "provenance": "Owner-directed root upload in resource tip",
+      "runtime_status": "NOT VERIFIED"
+    }
+  ]
+}
