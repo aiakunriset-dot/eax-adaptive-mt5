@@ -1,0 +1,10 @@
+KI	3	22:06:26.675	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+MG	3	22:06:26.677	Compiler	Please update your MetaEditor to the latest version
+PP	2	22:06:27.726	MQL5.community	authorization failed
+OI	2	22:07:01.119	MQL5.community	authorization failed
+DI	0	22:09:01.436	Services	service 'DeltaRed' started
+GP	0	22:09:01.538	Services	service 'DeltaRed' stopped
+ED	0	22:10:03.580	Services	service 'DeltaRed' disabled
+RR	0	22:10:09.669	Terminal	exit with code 0
+ES	0	22:10:09.842	Terminal	stopped with 0
+LK	0	22:10:10.211	Terminal	shutdown with 0

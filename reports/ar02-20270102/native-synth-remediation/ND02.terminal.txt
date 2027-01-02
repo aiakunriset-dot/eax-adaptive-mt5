@@ -1,0 +1,144 @@
+OI	3	22:13:04.884	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+OG	3	22:13:04.884	Compiler	Please update your MetaEditor to the latest version
+RP	2	22:13:06.475	MQL5.community	authorization failed
+RI	2	22:13:39.532	MQL5.community	authorization failed
+MO	0	22:13:46.190	Services	service 'DeltaGreen' started
+GD	0	22:13:46.274	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) loaded succesfully
+NI	0	22:13:46.374	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) loaded succesfully
+QL	0	22:13:46.381	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) loaded succesfully
+LL	0	22:13:46.407	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) loaded succesfully
+JR	0	22:13:46.517	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) loaded succesfully
+ED	0	22:13:46.625	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) loaded succesfully
+EG	0	22:13:46.734	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) removed
+IK	0	22:13:46.734	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) removed
+JL	0	22:13:46.734	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) removed
+CM	0	22:13:46.801	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+QJ	0	22:13:46.913	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+MK	0	22:13:47.016	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+EJ	0	22:13:47.125	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) removed
+HN	0	22:13:47.126	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) removed
+GQ	0	22:13:47.126	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) removed
+CI	0	22:13:47.127	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+QG	0	22:13:47.237	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+DG	0	22:13:47.347	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+OQ	0	22:13:47.458	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+EN	0	22:13:47.459	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+PI	0	22:13:47.464	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+JE	0	22:13:47.781	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+QP	0	22:13:47.782	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+OO	0	22:13:47.783	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+KG	0	22:13:47.783	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) loaded succesfully
+KD	0	22:13:47.893	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) loaded succesfully
+NI	0	22:13:48.001	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) loaded succesfully
+IO	0	22:13:48.112	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) loaded succesfully
+NM	0	22:13:48.221	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) loaded succesfully
+PQ	0	22:13:48.330	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) loaded succesfully
+RD	0	22:13:48.443	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) removed
+OH	0	22:13:48.444	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) removed
+PS	0	22:13:48.444	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+HM	0	22:13:48.444	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) removed
+EM	0	22:13:48.559	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+IH	0	22:13:48.664	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+RG	0	22:13:48.765	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) removed
+KK	0	22:13:48.766	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) removed
+LL	0	22:13:48.766	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) removed
+ML	0	22:13:48.771	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+HJ	0	22:13:48.882	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+PD	0	22:13:48.993	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+FF	0	22:13:49.095	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+LR	0	22:13:49.095	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+LM	0	22:13:49.096	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+GJ	0	22:13:49.425	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+PE	0	22:13:49.426	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+RR	0	22:13:49.427	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+GN	0	22:13:49.756	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+RH	0	22:13:49.866	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+CH	0	22:13:49.868	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+FE	0	22:13:49.977	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+QP	0	22:13:50.078	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+LL	0	22:13:50.079	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+CK	0	22:13:50.082	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+NH	0	22:13:50.195	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+PE	0	22:13:50.299	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+JO	0	22:13:50.409	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) loaded succesfully
+IR	0	22:13:50.421	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+IM	0	22:13:50.422	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+HJ	0	22:13:50.428	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+II	0	22:13:50.519	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) loaded succesfully
+PP	0	22:13:50.631	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+CO	0	22:13:50.631	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) removed
+FS	0	22:13:50.631	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) removed
+EH	0	22:13:50.635	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+MF	0	22:13:50.648	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+GQ	0	22:13:50.739	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+HN	0	22:13:50.742	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+FL	0	22:13:50.847	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+CI	0	22:13:50.958	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+QD	0	22:13:50.966	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+LP	0	22:13:50.972	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+JO	0	22:13:51.068	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+HO	0	22:13:51.083	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+MI	0	22:13:51.177	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+HE	0	22:13:51.287	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+OQ	0	22:13:51.288	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+KN	0	22:13:51.290	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+CL	0	22:13:51.395	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+GJ	0	22:13:51.507	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+OG	0	22:13:51.612	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+IG	0	22:13:51.628	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+KQ	0	22:13:51.629	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+KN	0	22:13:51.639	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+CJ	0	22:13:51.723	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+GE	0	22:13:51.726	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+GS	0	22:13:51.834	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+OP	0	22:13:51.946	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+NM	0	22:13:51.960	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+KI	0	22:13:51.965	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+PF	0	22:13:52.054	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+IP	0	22:13:52.157	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+IQ	0	22:13:52.268	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+KM	0	22:13:52.274	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+JK	0	22:13:52.274	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+PD	0	22:13:52.280	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+QP	0	22:13:52.380	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+QO	0	22:13:52.381	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+HM	0	22:13:52.490	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+DI	0	22:13:52.596	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+IE	0	22:13:52.597	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+NR	0	22:13:52.597	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+MP	0	22:13:52.710	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+NN	0	22:13:52.817	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+EK	0	22:13:52.932	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+FK	0	22:13:52.947	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+OE	0	22:13:52.947	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+QR	0	22:13:52.955	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+PM	0	22:13:53.042	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+DI	0	22:13:53.058	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+HG	0	22:13:53.149	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+GD	0	22:13:53.256	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+JQ	0	22:13:53.265	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+OM	0	22:13:53.297	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+LJ	0	22:13:53.370	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+CD	0	22:13:53.554	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+DE	0	22:13:53.659	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+PQ	0	22:13:53.665	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+EO	0	22:13:53.665	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+IH	0	22:13:53.671	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+MG	0	22:13:53.771	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+IG	0	22:13:53.785	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+NQ	0	22:13:53.893	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+FM	0	22:13:54.004	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+OL	0	22:13:54.114	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+FI	0	22:13:54.227	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+OD	0	22:13:54.357	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+KG	0	22:13:54.621	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+LS	0	22:13:54.622	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+IM	0	22:13:54.622	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+FI	0	22:13:54.623	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+DF	0	22:13:54.628	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+ER	0	22:13:54.629	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+LS	0	22:13:55.584	Services	service 'DeltaGreen' stopped
+GE	0	22:14:04.408	Services	service 'DeltaGreen' disabled
+JR	0	22:14:12.069	Terminal	exit with code 0
+DS	0	22:14:12.344	Terminal	stopped with 0
+JK	0	22:14:12.479	Terminal	shutdown with 0

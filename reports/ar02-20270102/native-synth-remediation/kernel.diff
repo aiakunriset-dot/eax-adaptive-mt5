@@ -1,0 +1,256 @@
+--- AR02SubjectKernel.mqh
++++ DeltaKernel.mqh
+@@ -300,10 +300,11 @@
+    MqlRates r[];
+    if(!SubLoadRates(phase_last, tf, r)) return false;
+ 
++   if(cut_min < w || cut_min > phase_last) return false;
+    int idx = cut_min / w - 1;
+    int shift = n - 1 - idx;
+-   datetime exp_open = (datetime)(epoch + (long)cut_min * 60 - (long)w * 60);
+-   datetime exp_close = (datetime)(epoch + (long)cut_min * 60);
++   datetime exp_open = (datetime)(epoch + (long)(cut_min / w * w) * 60 - (long)w * 60);
++   datetime exp_close = (datetime)(epoch + (long)(cut_min / w * w) * 60);
+    if(idx + 1 < SubMinWarmup(p) || shift < 1 || r[idx].time != exp_open || r[idx + 1].time != exp_close)
+       return false;
+ 
+@@ -421,8 +422,17 @@
+    double          m_param_d;
+    int             m_param_i;
+    string          m_identity;
++private:
+    int             m_phase_last;
+    int             m_cutoff_min;
++public:
++   int Cutoff() const { return m_cutoff_min; }
++   bool Advance(int cut)
++   {
++      if(!m_bound || cut < m_cutoff_min || cut > m_phase_last) return false;
++      m_cutoff_min = cut;
++      return true;
++   }
+ 
+    void Reset(int inst_id, int slot_id, int cap = SUB_LEDGER_DEFAULT_CAP)
+    {
+@@ -473,11 +483,9 @@
+          valid = valid && next_i >= 1;
+ 
+       m_authorized = false;
+-      if(!valid) return false;
++      if(!valid || cut_min < m_cutoff_min || cut_min > phase_last || phase_last > FINAL) return false;
+ 
+       string key = SubBuildIdentity(next_p, next_d, next_i, last_tf);
+-      m_phase_last = phase_last;
+-      m_cutoff_min = cut_min;
+ 
+       // F-02: Same-config reconfirm MUST re-probe every active handle, params, and causal readiness.
+       if(m_bound && m_identity == key)
+@@ -500,6 +508,8 @@
+                return false;
+             }
+          }
++         m_phase_last = phase_last;
++         m_cutoff_min = cut_min;
+          m_authorized = true;
+          return true;
+       }
+@@ -559,9 +569,12 @@
+          m_handles[i] = pending[i];
+          m_frames[i] = req[i];
+          int sec = PeriodSeconds(m_frames[i]);
+-         m_baseline[i] = (datetime)(epoch + (long)cut_min * 60 - (long)sec);
++         m_baseline[i] = (datetime)(epoch + (long)cut_min * 60 / sec * sec - sec);
+       }
+       int old_gen = m_generation;
++      if(SUB_MUTANT == 8) ArrayFree(m_ledger);
++      m_phase_last = phase_last;
++      m_cutoff_min = cut_min;
+       m_generation++;
+       m_provider = next_p;
+       m_param_d = next_d;
+@@ -583,8 +596,6 @@
+    {
+       if(!m_bound || tf_idx < 0 || tf_idx >= 3 || m_handles[tf_idx] == INVALID_HANDLE)
+          return false;
+-      m_phase_last = phase_last;
+-      m_cutoff_min = cut_min;
+       return SubProbeHandle(m_handles[tf_idx], m_provider, m_frames[tf_idx], tf_idx,
+                             phase_last, cut_min, m_generation, m_identity, out, false);
+    }
+@@ -595,7 +606,9 @@
+       if(s.tf != m_frames[s.tf_index] || s.identity != m_identity || s.generation != m_generation) return false;
+       if(s.open <= 0 || s.close != s.open + PeriodSeconds(s.tf)) return false;
+       datetime cut_dt = (datetime)(epoch + (long)m_cutoff_min * 60);
+-      if(s.close > cut_dt) return false;
++      int seconds = PeriodSeconds(s.tf);
++      if(s.close > cut_dt || (SUB_MUTANT != 7 &&
++         s.close != epoch + (cut_dt-epoch)/seconds*seconds)) return false;
+       int exp_dir = 0;
+       if(!SubValidateBuffers(m_provider, s.valA, s.valB, exp_dir) || s.dir != exp_dir) return false;
+       return true;
+@@ -609,11 +622,13 @@
+       return DeliverInternal(s, fresh);
+    }
+ 
++#ifdef LEDGER_TEST
+    // F-01: Isolated ledger test seam strictly for duplicate-suppression isolation tests.
+    bool TestSeamDeliver(const SubSample &s, bool fresh)
+    {
+       return DeliverInternal(s, fresh);
+    }
++#endif
+ };
+ 
+ void SubCheck(string id, bool pass)
+@@ -734,25 +749,25 @@
+                hA, e_oor, sA.bars_calc, c_oor, (long)sA.open, (long)sA.open, (int)(c_oor != 1));
+    SubCheck("F03_genuine_copybuffer_short", a_ok && c_bad_buf == -1 && c_oor == -1 && e_bad_buf != 0 && e_oor != 0);
+ 
+-   // 4. Genuine wrong closed bar timestamp from real CopyRates adjacent bar
++   // 4. Controlled adjacent timestamp from real CopyRates adjacent bar
+    MqlRates r[];
+    bool rates_ok = SubLoadRates(FINAL, PERIOD_M1, r);
+    datetime exp_open = (datetime)(epoch + (long)1485 * 60 - 60);
+    datetime adj_open = rates_ok ? r[1485 - 2].time : 0;
+    bool wrong_bar_rejected = (adj_open != exp_open);
+-   PrintFormat(SUB_TAG + "FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=%d err=0 bc=%d copied=1 obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=%d",
++   PrintFormat(SUB_TAG + "FAULT class=CONTROLLED kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=%d err=0 bc=%d copied=1 obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=%d",
+                hA, sA.bars_calc, (long)adj_open, (long)exp_open, sA.valA, sA.valB, (int)wrong_bar_rejected);
+-   SubCheck("F03_genuine_wrong_closed_bar", rates_ok && wrong_bar_rejected);
+-
+-   // 5. Genuine wrong marker using real pinned B (2002.050025) validated against A contract (1001.05)
++   SubCheck("F03_controlled_wrong_closed_bar", rates_ok && wrong_bar_rejected);
++
++   // 5. Controlled wrong marker using real pinned B (2002.050025) validated against A contract (1001.05)
+    int hB = SubAcquireClaim("F03_B_PROBE", PROV_B, 0.25, 5, PERIOD_M1, "f03", FINAL, 9, 1, "f03_b");
+    SubSample sB;
+    bool b_ok = (hB != INVALID_HANDLE) && SubProbeHandle(hB, PROV_B, PERIOD_M1, 0, FINAL, 1485, 1, "F03_B_PROBE", sB, false);
+    int dummy_dir = 0;
+    bool marker_rejected = !SubValidateBuffers(PROV_A, sB.valA, sB.valB, dummy_dir);
+-   PrintFormat(SUB_TAG + "FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=%d err=0 bc=%d copied=1 obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=%d",
++   PrintFormat(SUB_TAG + "FAULT class=CONTROLLED kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=%d err=0 bc=%d copied=1 obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=%d",
+                hB, sB.bars_calc, (long)sB.open, (long)sB.open, sB.valA, sB.valB, (int)marker_rejected);
+-   SubCheck("F03_genuine_wrong_marker", b_ok && marker_rejected);
++   SubCheck("F03_controlled_wrong_marker", b_ok && marker_rejected);
+ 
+    // 6. Genuine initial BarsCalculated probe immediately after native iCustom(J20, M15)
+    int hJ = SubAcquireClaim("F03_J_PROBE", PROV_J20, 20.0, 81, PERIOD_M15, "f03", FINAL, 9, 1, "f03_j");
+@@ -784,9 +799,9 @@
+    int l0 = e.LedgerSize();
+    SubCheck("F01_pre_baseline_rejected", r1455 && !e.Entry(bar1455, true) && e.LedgerSize() == l0);
+    int l1 = e.LedgerSize();
+-   SubCheck("F01_equal_baseline_rejected", r1470 && !e.Entry(bar1470, true) && e.LedgerSize() == l1);
++   SubCheck("F01_equal_baseline_rejected", r1470 && e.Accept(bar1470) && !e.Entry(bar1470, true) && e.LedgerSize() == l1);
+    int l2 = e.LedgerSize();
+-   SubCheck("F01_post_baseline_once", r1485 && e.Entry(bar1485, true) && !e.Entry(bar1485, true) && e.LedgerSize() == l2 + 1);
++   SubCheck("F01_post_baseline_once", r1485 && e.Advance(1485) && e.Entry(bar1485, true) && !e.Entry(bar1485, true) && e.LedgerSize() == l2 + 1);
+ 
+    NativeBinding restarted;
+    restarted.Reset(2, 3, SUB_LEDGER_DEFAULT_CAP);
+@@ -797,18 +812,18 @@
+    bool rp3 = restarted.ReadClosedBar(0, FINAL, 1500, r_next);
+    bool restart_ok = rcfg && rp1 && rp2 && rp3
+                      && !restarted.Entry(r_pre, true)
+-                     && !restarted.Entry(r_eq, true)
++                     && restarted.Accept(r_eq) && !restarted.Entry(r_eq, true)
+                      && restarted.LedgerSize() == 0
+-                     && restarted.Entry(r_next, true)
++                     && restarted.Advance(1500) && restarted.Entry(r_next, true)
+                      && !restarted.Entry(r_next, true);
+-   SubCheck("F01_restart_reinit_baseline", restart_ok);
++   SubCheck("F01_reinit_baseline", restart_ok);
+    restarted.Drop("reinit", FINAL);
+ 
+    // --- F-02: Failed replacement preserves active & peer, blocks delivery; reconfirm re-probes ---
+    int old_gen = e.m_generation;
+    int old_h0 = e.m_handles[0];
+    SubSample prior, peer_obs;
+-   bool p_ok = e.ReadClosedBar(0, FINAL, 1485, prior) && peer.ReadClosedBar(0, FINAL, 1485, peer_obs);
++   bool p_ok = peer.Advance(1485) && e.ReadClosedBar(0, FINAL, 1485, prior) && peer.ReadClosedBar(0, FINAL, 1485, peer_obs);
+    bool f02_abort_ok = p_ok;
+    for(int ti = 0; ti < 3; ti++)
+    {
+@@ -856,7 +871,7 @@
+    bool reconf_f04 = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f04", FINAL, 1485);
+    bool inv_p = !e.Configure(PROV_J20, 1.0, 81, PERIOD_M15, "f04", FINAL, 1485);
+    bool inv_tf = !e.Configure(PROV_J20, 20.0, 81, PERIOD_M5, "f04", FINAL, 1485);
+-   bool r1500 = e.ReadClosedBar(0, FINAL, 1500, bar1500);
++   bool r1500 = e.Advance(1500) && e.ReadClosedBar(0, FINAL, 1500, bar1500);
+    int l_before_f04 = e.LedgerSize();
+    bool denied_before = !e.Entry(bar1500, true);
+    int ledger_before = e.LedgerSize();
+@@ -882,7 +897,7 @@
+    // --- F-05: Ownership guard (peer still reads real MT5 CopyBuffer), typed J20->J20.5, A->B->A ledger, capacity fail-closed ---
+    bool sw_j20 = e.Configure(PROV_J20, 20.0, 81, PERIOD_M15, "f05", FINAL, 1500);
+    SubSample peer_live_read, j20_s;
+-   bool peer_still_reads = peer.ReadClosedBar(0, FINAL, 1500, peer_live_read) && peer.Accept(peer_live_read);
++   bool peer_still_reads = peer.Advance(1500) && peer.ReadClosedBar(0, FINAL, 1500, peer_live_read) && peer.Accept(peer_live_read);
+    bool j20_reads = e.ReadClosedBar(0, FINAL, 1500, j20_s) && e.Accept(j20_s);
+    SubCheck("F05_ownership_peer_reads", sw_j20 && peer_still_reads && j20_reads);
+ 
+@@ -899,6 +914,7 @@
+    bool sw_back = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f05", FINAL, 1500);
+    SubSample back_s;
+    bool back_read = e.ReadClosedBar(0, FINAL, 1500, back_s) && e.Accept(back_s);
++#ifdef LEDGER_TEST
+    SubCheck("F05_ledger_aba_no_renew", sw_back && back_read && !e.TestSeamDeliver(back_s, true));
+ 
+    // Direction/value flip on same consumed key never renews
+@@ -915,12 +931,15 @@
+             peer.Entry(peer_live_read, true) && !peer.Entry(peer_live_read, true)
+             && m5_ok && e.TestSeamDeliver(e_m5, true) && !e.TestSeamDeliver(e_m5, true));
+ 
++#else
++   SubCheck("return_macd",sw_back && back_read);
++#endif
+    // Bounded ledger capacity fail-closed & recovery via reinit + trusted re-probe
+    NativeBinding cap_b;
+    cap_b.Reset(3, 4, 2);
+    bool c_init = cap_b.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "cap", FINAL, 1470);
+    SubSample c0, c1, c2;
+-   bool cr0 = cap_b.ReadClosedBar(0, FINAL, 1485, c0);
++   bool cr0 = cap_b.Advance(1485) && cap_b.ReadClosedBar(0, FINAL, 1485, c0);
+    bool cr1 = cap_b.ReadClosedBar(1, FINAL, 1485, c1);
+    bool cr2 = cap_b.ReadClosedBar(2, FINAL, 1485, c2);
+    bool d0 = cap_b.Entry(c0, true);
+@@ -931,7 +950,7 @@
+    cap_b.Reset(4, 4, 4);
+    bool c_rec = cap_b.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "caprec", FINAL, 1485);
+    SubSample c_after;
+-   bool cr_after = cap_b.ReadClosedBar(0, FINAL, 1500, c_after) && cap_b.Entry(c_after, true);
++   bool cr_after = cap_b.Advance(1500) && cap_b.ReadClosedBar(0, FINAL, 1500, c_after) && cap_b.Entry(c_after, true);
+    SubCheck("F05_ledger_capacity_fail_closed",
+             c_init && cr0 && cr1 && cr2 && d0 && d1 && d2_blocked && c_rec && cr_after);
+    cap_b.Drop("caprec", FINAL);
+@@ -949,6 +968,8 @@
+             && SubRegLiveCount() == 0);
+ }
+ 
++#include "DeltaChecks.mqh"
++
+ void OnStart()
+ {
+    PrintFormat(SUB_TAG + "BEGIN mode=%s symbol=%s mutant=%d capture90=%d",
+@@ -976,7 +997,22 @@
+          return;
+       }
+    }
++#ifdef SEAM_NEGATIVE
++   NativeBinding ordinary;
++   SubSample sample;
++   Print(ordinary.TestSeamDeliver(sample,true));
++#endif
++#ifdef RESTART_B
++   RestartCase(false);
++#else
+    RunRegressionSuite();
++   if(SUB_CAPTURE_90==1 || SUB_MUTANT==7)
++   {
++      CheckFreshness(1500);
++      CheckFreshness(1499);
++      RestartCase(true);
++   }
++#endif
+    PrintFormat(SUB_TAG + "END mode=%s rows=%d checks=%d failures=%d acquired=%d kept=%d released=%d acks=%d rejected_acks=%d",
+                SUB_MODE_NAME, g_rows_emitted, g_checks, g_failures,
+                g_claims_acquired, g_kept, g_released, g_acks, g_rejected_acks);

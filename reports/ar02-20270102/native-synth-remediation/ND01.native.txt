@@ -1,0 +1,16 @@
+RP	0	22:09:01.498	DeltaRed	FIX|WRITE first=0 last=1440 count=1441 error=0
+JJ	0	22:09:01.499	DeltaRed	FIX|WRITE first=1441 last=1500 count=60 error=0
+KM	0	22:09:01.499	DeltaRed	DeltaRed|PARAM run=red phase=1500 slot=1 tf=1 p=4 kind=23 count=4 offset=0
+JG	0	22:09:01.499	DeltaRed	DeltaRed|HANDLE run=red phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+IH	0	22:09:01.536	DeltaRed	DeltaRed|PARAM run=red phase=1500 slot=1 tf=5 p=4 kind=23 count=4 offset=0
+GK	0	22:09:01.536	DeltaRed	DeltaRed|HANDLE run=red phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+GG	0	22:09:01.537	DeltaRed	DeltaRed|PARAM run=red phase=1500 slot=1 tf=15 p=4 kind=23 count=4 offset=0
+JL	0	22:09:01.537	DeltaRed	DeltaRed|HANDLE run=red phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+LQ	0	22:09:01.537	DeltaRed	DeltaRed|COMMIT run=red phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+GM	0	22:09:01.538	DeltaRed	DeltaRed|ready=1 old=978396240 current=978397140 baseline=978395340 dir=1 gen=1 cut=1500 ledger=0
+JP	0	22:09:01.538	DeltaRed	DeltaRed|stale_accepted=1 delivered=1 ledger=1
+EK	0	22:09:01.538	DeltaRed	DeltaRed|reverse=1 cut=1485
+NL	0	22:09:01.538	DeltaRed	DeltaRed|RELEASE run=red phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+KM	0	22:09:01.538	DeltaRed	DeltaRed|RELEASE run=red phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+KM	0	22:09:01.538	DeltaRed	DeltaRed|RELEASE run=red phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+ER	0	22:09:01.538	DeltaRed	DeltaRed|END

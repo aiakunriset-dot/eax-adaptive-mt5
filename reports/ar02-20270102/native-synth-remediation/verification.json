@@ -1,0 +1,619 @@
+{
+  "archive": {
+    "replays": {
+      "RED": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 19
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      },
+      "GREEN": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      },
+      "AR02SubMutBaseline": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      },
+      "AR02SubMutReconfirm": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 19
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      },
+      "AR02SubMutAuth": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      },
+      "AR02SubMutReadiness": {
+        "events": {
+          "HANDLE": 43,
+          "COMMIT": 12,
+          "KEEP": 21,
+          "RELEASE": 22,
+          "ABORT": 4
+        },
+        "aliases": 21,
+        "numeric_reuses": 13,
+        "issues": {}
+      },
+      "AR02SubMutCommit": {
+        "events": {
+          "HANDLE": 40,
+          "COMMIT": 10,
+          "KEEP": 23,
+          "RELEASE": 17,
+          "ABORT": 20
+        },
+        "aliases": 23,
+        "numeric_reuses": 9,
+        "issues": {
+          "unexplained abort prefix": {
+            "count": 13,
+            "first": [
+              39,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "retire_old": {
+            "count": 2,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "owners": {
+            "count": 5,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "last owner": {
+            "count": 3,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 1,
+            "first": [
+              125,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=5 handle=13 owners=1 reason=new_cand"
+            ]
+          }
+        }
+      },
+      "AR02SubMutOwner": {
+        "events": {
+          "HANDLE": 55,
+          "COMMIT": 5,
+          "RELEASE": 55,
+          "ABORT": 27
+        },
+        "aliases": 9,
+        "numeric_reuses": 43,
+        "issues": {
+          "last owner": {
+            "count": 52,
+            "first": [
+              23,
+              "RELEASE run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 ack=1 reason=drop"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 43,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "owners": {
+            "count": 86,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "unexplained abort prefix": {
+            "count": 5,
+            "first": [
+              51,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "alias": {
+            "count": 3,
+            "first": [
+              221,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=3 reason=reuse_cand"
+            ]
+          },
+          "ack": {
+            "count": 9,
+            "first": [
+              222,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=10 owners=2 ack=0 reason=abort"
+            ]
+          }
+        }
+      },
+      "RESTORED_GREEN": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      }
+    },
+    "rejected": [
+      {
+        "index_1based": 16,
+        "before": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old",
+        "after": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=99999 owners=0 ack=1 reason=retire_old",
+        "rejected": "retire_old"
+      },
+      {
+        "index_1based": 8,
+        "before": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12",
+        "after": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=99999 h1=11 h2=12",
+        "rejected": "commit"
+      },
+      {
+        "index_1based": 3,
+        "before": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+        "after": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=9 reason=new_cand",
+        "rejected": "owners"
+      },
+      {
+        "index_1based": 214,
+        "before": "KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop",
+        "after": "KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=10 owners=2 reason=drop",
+        "rejected": "drop"
+      },
+      {
+        "index_1based": 221,
+        "before": "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED",
+        "after": "ABORT run=f02 phase=1500 slot=1 gen=99 tf_index=0 fault=2 class=INJECTED",
+        "rejected": "abort"
+      },
+      {
+        "index_1based": 3,
+        "before": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+        "after": "HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+        "rejected": "context"
+      },
+      {
+        "index_1based": 16,
+        "before": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old",
+        "after": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=2 handle=10 owners=0 ack=1 reason=retire_old",
+        "rejected": "retire_old"
+      },
+      {
+        "index_1based": 8,
+        "before": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12",
+        "after": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=4 h0=10 h1=11 h2=12",
+        "rejected": "commit"
+      },
+      {
+        "mutation": "commit before third acquisition",
+        "rejected": "commit"
+      },
+      {
+        "mutation": "last owner outstanding at END",
+        "rejected": "unclosed"
+      }
+    ],
+    "prior": [
+      "truncated_stream",
+      "duplicate_check",
+      "missing_check",
+      "malformed_check",
+      "impossible_release_owners_gt_0",
+      "failed_release_ack",
+      "mutated_oracle_bit",
+      "wrong_oracle_tf",
+      "swapped_oracle_buffers",
+      "oracle_hash_drift"
+    ]
+  },
+  "native": {
+    "ND01/DeltaRed": [
+      "ready=1 old=978396240 current=978397140 baseline=978395340 dir=1 gen=1 cut=1500 ledger=0",
+      "stale_accepted=1 delivered=1 ledger=1",
+      "reverse=1 cut=1485"
+    ],
+    "ND02/DeltaGreen": {
+      "checks": 66,
+      "failed": [],
+      "rows": 90,
+      "restart": [
+        "START cut=1470 slot=1 tf=1 open=978395340 gen=1 dir=1 equal=0 ledger=0",
+        "NEXT cut=1485 slot=1 tf=1 open=978396240 dir=1 delivered=1 duplicate=0 ledger=1"
+      ],
+      "ownership": {
+        "events": {
+          "HANDLE": 100,
+          "COMMIT": 21,
+          "RELEASE": 85,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 76,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaRestart": {
+      "checks": 2,
+      "failed": [],
+      "rows": 0,
+      "restart": [
+        "START cut=1485 slot=1 tf=1 open=978396240 gen=1 dir=1 equal=0 ledger=0",
+        "NEXT cut=1500 slot=1 tf=1 open=978397140 dir=-1 delivered=1 duplicate=0 ledger=1"
+      ],
+      "ownership": {
+        "events": {
+          "HANDLE": 3,
+          "COMMIT": 1,
+          "RELEASE": 3
+        },
+        "aliases": 0,
+        "numeric_reuses": 0,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaBaseline": {
+      "checks": 2,
+      "failed": [
+        "baseline_unused",
+        "next_once"
+      ],
+      "rows": 0,
+      "restart": [
+        "START cut=1485 slot=1 tf=1 open=978396240 gen=1 dir=1 equal=1 ledger=1",
+        "NEXT cut=1500 slot=1 tf=1 open=978397140 dir=-1 delivered=1 duplicate=0 ledger=2"
+      ],
+      "ownership": {
+        "events": {
+          "HANDLE": 3,
+          "COMMIT": 1,
+          "RELEASE": 3
+        },
+        "aliases": 0,
+        "numeric_reuses": 0,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaReconfirm": {
+      "checks": 23,
+      "failed": [
+        "F02_reconfirm_unready_blocks"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 19
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaAuth": {
+      "checks": 23,
+      "failed": [
+        "F04_invalid_static_denies_fresh"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaReady": {
+      "checks": 23,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_unready_blocks",
+        "F02_reconfirm_reprobe_restores",
+        "F03_controlled_wrong_marker",
+        "F03_injected_fault_matrix"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 43,
+          "COMMIT": 12,
+          "KEEP": 21,
+          "RELEASE": 22,
+          "ABORT": 4
+        },
+        "aliases": 21,
+        "numeric_reuses": 13,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaCommit": {
+      "checks": 23,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F03_injected_fault_matrix",
+        "F04_commit_barrier_atomic",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 40,
+          "COMMIT": 10,
+          "KEEP": 23,
+          "RELEASE": 17,
+          "ABORT": 20
+        },
+        "aliases": 23,
+        "numeric_reuses": 9,
+        "issues": {
+          "unexplained abort prefix": {
+            "count": 13,
+            "first": [
+              39,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "retire_old": {
+            "count": 2,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "owners": {
+            "count": 5,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "last owner": {
+            "count": 3,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 1,
+            "first": [
+              125,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=5 handle=13 owners=1 reason=new_cand"
+            ]
+          }
+        }
+      }
+    },
+    "ND03/DeltaOwner": {
+      "checks": 23,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_reprobe_restores",
+        "F03_injected_fault_matrix",
+        "F04_invalid_static_denies_fresh",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205",
+        "return_macd",
+        "F05_ledger_capacity_fail_closed",
+        "logical_and_native_balance"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 55,
+          "COMMIT": 5,
+          "RELEASE": 55,
+          "ABORT": 27
+        },
+        "aliases": 9,
+        "numeric_reuses": 43,
+        "issues": {
+          "last owner": {
+            "count": 52,
+            "first": [
+              23,
+              "RELEASE run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 ack=1 reason=drop"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 43,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "owners": {
+            "count": 86,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "unexplained abort prefix": {
+            "count": 5,
+            "first": [
+              51,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "alias": {
+            "count": 3,
+            "first": [
+              221,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=3 reason=reuse_cand"
+            ]
+          },
+          "ack": {
+            "count": 9,
+            "first": [
+              222,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=10 owners=2 ack=0 reason=abort"
+            ]
+          }
+        }
+      }
+    },
+    "ND03/DeltaCausal": {
+      "checks": 65,
+      "failed": [
+        "stale_1500_m1",
+        "reverse_1500_m1",
+        "stale_1500_m5",
+        "reverse_1500_m5",
+        "stale_1500_m15",
+        "reverse_1500_m15",
+        "stale_1499_m1",
+        "reverse_1499_m1",
+        "stale_1499_m5",
+        "reverse_1499_m5",
+        "stale_1499_m15",
+        "reverse_1499_m15"
+      ],
+      "rows": 0,
+      "restart": [
+        "START cut=1470 slot=1 tf=1 open=978395340 gen=1 dir=1 equal=0 ledger=0",
+        "NEXT cut=1485 slot=1 tf=1 open=978396240 dir=1 delivered=1 duplicate=0 ledger=1"
+      ],
+      "ownership": {
+        "events": {
+          "HANDLE": 70,
+          "COMMIT": 11,
+          "KEEP": 15,
+          "RELEASE": 55,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 46,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaLedger": {
+      "checks": 25,
+      "failed": [],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "ND03/DeltaForget": {
+      "checks": 25,
+      "failed": [
+        "F05_ledger_aba_no_renew"
+      ],
+      "rows": 0,
+      "restart": [],
+      "ownership": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "ND04/DeltaGreen": {
+      "checks": 66,
+      "failed": [],
+      "rows": 90,
+      "restart": [
+        "START cut=1470 slot=1 tf=1 open=978395340 gen=1 dir=1 equal=0 ledger=0",
+        "NEXT cut=1485 slot=1 tf=1 open=978396240 dir=1 delivered=1 duplicate=0 ledger=1"
+      ],
+      "ownership": {
+        "events": {
+          "HANDLE": 100,
+          "COMMIT": 21,
+          "RELEASE": 85,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 76,
+        "issues": {}
+      }
+    }
+  },
+  "manifest_entries": 40
+}
