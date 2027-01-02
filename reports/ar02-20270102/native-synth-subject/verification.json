@@ -1,0 +1,230 @@
+{
+  "task_id": "EAX-AR02-NATIVE-SYNTH-SUBJECT-01",
+  "oracle_seal_payload_sha256": "471171ca799a67d50e3796b44d737dbc45892df9909675c0f1e1e050b1d56264",
+  "oracle_rows_matched_green": 90,
+  "oracle_rows_matched_restored_green": 90,
+  "green_vs_restored_green_bitwise_equal": true,
+  "compiled_services_0_err_0_warn": 8,
+  "runs": {
+    "RED": {
+      "rows": 90,
+      "checks": 26,
+      "failed": [
+        "F01_pre_baseline_rejected",
+        "F01_equal_baseline_rejected",
+        "F01_restart_reinit_baseline",
+        "F02_reconfirm_unready_blocks",
+        "F05_ledger_capacity_fail_closed"
+      ],
+      "acquired": 91,
+      "kept": 15,
+      "released": 76,
+      "acks": 76,
+      "rejected_acks": 0,
+      "commits": 18,
+      "aborts": 19,
+      "genuine_faults": 7,
+      "injected_faults": 19
+    },
+    "GREEN": {
+      "rows": 90,
+      "checks": 26,
+      "failed": [],
+      "acquired": 91,
+      "kept": 15,
+      "released": 76,
+      "acks": 76,
+      "rejected_acks": 0,
+      "commits": 18,
+      "aborts": 20,
+      "genuine_faults": 7,
+      "injected_faults": 20
+    },
+    "AR02SubMutBaseline": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F01_pre_baseline_rejected",
+        "F01_equal_baseline_rejected",
+        "F01_restart_reinit_baseline"
+      ],
+      "acquired": 61,
+      "kept": 15,
+      "released": 46,
+      "acks": 46,
+      "rejected_acks": 0,
+      "commits": 8,
+      "aborts": 20,
+      "genuine_faults": 7,
+      "injected_faults": 20
+    },
+    "AR02SubMutReconfirm": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_reconfirm_unready_blocks"
+      ],
+      "acquired": 61,
+      "kept": 15,
+      "released": 46,
+      "acks": 46,
+      "rejected_acks": 0,
+      "commits": 8,
+      "aborts": 19,
+      "genuine_faults": 7,
+      "injected_faults": 19
+    },
+    "AR02SubMutAuth": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F04_invalid_static_denies_fresh"
+      ],
+      "acquired": 61,
+      "kept": 15,
+      "released": 46,
+      "acks": 46,
+      "rejected_acks": 0,
+      "commits": 8,
+      "aborts": 20,
+      "genuine_faults": 7,
+      "injected_faults": 20
+    },
+    "AR02SubMutReadiness": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_unready_blocks",
+        "F02_reconfirm_reprobe_restores",
+        "F03_genuine_wrong_marker",
+        "F03_injected_fault_matrix"
+      ],
+      "acquired": 43,
+      "kept": 21,
+      "released": 22,
+      "acks": 22,
+      "rejected_acks": 0,
+      "commits": 12,
+      "aborts": 4,
+      "genuine_faults": 7,
+      "injected_faults": 20
+    },
+    "AR02SubMutCommit": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F03_injected_fault_matrix",
+        "F04_commit_barrier_atomic",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205"
+      ],
+      "acquired": 40,
+      "kept": 23,
+      "released": 17,
+      "acks": 17,
+      "rejected_acks": 0,
+      "commits": 10,
+      "aborts": 20,
+      "genuine_faults": 7,
+      "injected_faults": 6
+    },
+    "AR02SubMutOwner": {
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_reprobe_restores",
+        "F03_injected_fault_matrix",
+        "F04_invalid_static_denies_fresh",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205",
+        "F05_ledger_aba_no_renew",
+        "F05_ledger_dir_change_no_renew",
+        "F05_ledger_slot_tf_independent",
+        "F05_ledger_capacity_fail_closed",
+        "logical_and_native_balance"
+      ],
+      "acquired": 55,
+      "kept": 0,
+      "released": 55,
+      "acks": 46,
+      "rejected_acks": 9,
+      "commits": 5,
+      "aborts": 27,
+      "genuine_faults": 7,
+      "injected_faults": 19
+    },
+    "RESTORED_GREEN": {
+      "rows": 90,
+      "checks": 26,
+      "failed": [],
+      "acquired": 91,
+      "kept": 15,
+      "released": 76,
+      "acks": 76,
+      "rejected_acks": 0,
+      "commits": 18,
+      "aborts": 20,
+      "genuine_faults": 7,
+      "injected_faults": 20
+    }
+  },
+  "terminal_audits": {
+    "RED": {
+      "loads": 67,
+      "removals": 67,
+      "indicators": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ]
+    },
+    "GREEN": {
+      "loads": 67,
+      "removals": 67,
+      "indicators": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ]
+    },
+    "MUTANTS": {
+      "loads": 205,
+      "removals": 205,
+      "indicators": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ]
+    },
+    "RESTORED_GREEN": {
+      "loads": 67,
+      "removals": 67,
+      "indicators": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ]
+    }
+  },
+  "f06_negative_controls_passed": [
+    "truncated_stream",
+    "duplicate_check",
+    "missing_check",
+    "malformed_check",
+    "impossible_release_owners_gt_0",
+    "failed_release_ack",
+    "mutated_oracle_bit",
+    "wrong_oracle_tf",
+    "swapped_oracle_buffers",
+    "oracle_hash_drift"
+  ],
+  "f06_negative_controls_count": 10,
+  "firewall_isolation_and_cleanup_verified": true,
+  "nsreject01_rejected_before_dispatch": true,
+  "manifest_verified": true,
+  "subject_status": "VERIFIED_WITHIN_SYNTHETIC_SCOPE_PENDING_CLAUDE_INDEPENDENT_AUDIT",
+  "full_afterprime_B3_B4": "BLOCKED"
+}

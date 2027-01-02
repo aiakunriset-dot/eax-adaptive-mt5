@@ -1,0 +1,445 @@
+NO	0	20:27:45.682	AR02SubjectGreen	AR02SubGreen|BEGIN mode=GREEN symbol=EAX_SYN_AR02_70102 mutant=0 capture90=1
+DG	0	20:27:45.691	AR02SubjectGreen	FIX|WRITE first=0 last=1440 count=1441 error=0
+OJ	0	20:27:45.725	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=0 kind=43 count=2 offset=1
+MS	0	20:27:45.725	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand
+PK	0	20:27:45.780	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=0 kind=43 count=2 offset=1
+QD	0	20:27:45.780	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=0 gen=1 handle=11 owners=1 reason=new_cand
+PH	0	20:27:45.787	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=0 kind=43 count=2 offset=1
+FG	0	20:27:45.787	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=0 gen=1 handle=12 owners=1 reason=new_cand
+II	0	20:27:45.795	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12
+HJ	0	20:27:45.821	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=1 kind=43 count=3 offset=1
+IS	0	20:27:45.821	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=1 gen=2 handle=13 owners=1 reason=new_cand
+GJ	0	20:27:45.923	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=1 kind=43 count=3 offset=1
+OD	0	20:27:45.923	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=1 gen=2 handle=14 owners=1 reason=new_cand
+HH	0	20:27:46.032	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=1 kind=43 count=3 offset=1
+QG	0	20:27:46.032	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=1 gen=2 handle=15 owners=1 reason=new_cand
+KJ	0	20:27:46.139	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=2 p=1 h0=13 h1=14 h2=15
+OI	0	20:27:46.139	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old
+NK	0	20:27:46.139	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=1 handle=11 owners=0 ack=1 reason=retire_old
+RF	0	20:27:46.139	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=1 handle=12 owners=0 ack=1 reason=retire_old
+JG	0	20:27:46.170	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=2 kind=43 count=17 offset=1
+HI	0	20:27:46.170	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=2 gen=3 handle=10 owners=1 reason=new_cand
+JG	0	20:27:46.280	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=2 kind=43 count=17 offset=1
+GI	0	20:27:46.280	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=2 gen=3 handle=11 owners=1 reason=new_cand
+OE	0	20:27:46.392	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=2 kind=43 count=17 offset=1
+EI	0	20:27:46.392	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=2 gen=3 handle=12 owners=1 reason=new_cand
+HD	0	20:27:46.500	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=3 p=2 h0=10 h1=11 h2=12
+EG	0	20:27:46.500	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+FQ	0	20:27:46.500	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+HP	0	20:27:46.500	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+DM	0	20:27:46.504	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=3 kind=43 count=17 offset=1
+JO	0	20:27:46.504	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=3 gen=4 handle=13 owners=1 reason=new_cand
+PM	0	20:27:46.607	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=3 kind=43 count=17 offset=1
+OO	0	20:27:46.607	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=3 gen=4 handle=14 owners=1 reason=new_cand
+NO	0	20:27:46.718	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=3 kind=43 count=17 offset=1
+HS	0	20:27:46.718	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=3 gen=4 handle=15 owners=1 reason=new_cand
+KN	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=4 p=3 h0=13 h1=14 h2=15
+MM	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=3 handle=10 owners=0 ack=1 reason=retire_old
+PO	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=3 handle=11 owners=0 ack=1 reason=retire_old
+LJ	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=3 handle=12 owners=0 ack=1 reason=retire_old
+PH	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=4 kind=23 count=4 offset=0
+QE	0	20:27:46.825	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=4 gen=5 handle=10 owners=1 reason=new_cand
+EH	0	20:27:46.934	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=4 kind=23 count=4 offset=0
+GE	0	20:27:46.934	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=4 gen=5 handle=11 owners=1 reason=new_cand
+QK	0	20:27:47.040	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=4 kind=23 count=4 offset=0
+HE	0	20:27:47.040	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=4 gen=5 handle=12 owners=1 reason=new_cand
+FH	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=5 p=4 h0=10 h1=11 h2=12
+EK	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=4 handle=13 owners=0 ack=1 reason=retire_old
+RJ	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=4 handle=14 owners=0 ack=1 reason=retire_old
+PG	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=4 handle=15 owners=0 ack=1 reason=retire_old
+PJ	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 1 978393540 978393600 1 0 1 4607182418800017408 4652016544738862694 1 1441 1 1
+HP	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 1 978393540 978393600 1 0 1 13830554455654793216 4656519924573858798 -1 1441 1 1
+EG	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 1 978393540 978393600 1 2 3 13796273032761950208 13830554455654793216 -1 1441 1 1
+IJ	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 1 978393540 978393600 1 2 3 13796966258978537472 13830554455654793216 -1 1441 1 1
+OM	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 1 978393540 978393600 1 0 1 4594480039447230976 4595536026827367971 -1 1441 1 1
+KP	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 5 978393300 978393600 1 0 1 4607182418800017408 4652016544738862694 1 289 1 1
+ED	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 5 978393300 978393600 1 0 1 13830554455654793216 4656519924573858798 -1 289 1 1
+JI	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 5 978393300 978393600 1 2 3 4596710726039347712 4607182418800017408 1 289 1 1
+NM	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 5 978393300 978393600 1 2 3 4596210026806056448 4607182418800017408 1 289 1 1
+CF	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 5 978393300 978393600 1 0 1 13813733935427962880 13822117704740684745 1 289 1 1
+RK	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 15 978392700 978393600 1 0 1 13830554455654793216 4652016544738862694 -1 97 1 1
+DO	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 15 978392700 978393600 1 0 1 4607182418800017408 4656519924573858798 1 97 1 1
+JQ	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 15 978392700 978393600 1 2 3 13826900997683471104 13830554455654793216 -1 97 1 1
+PE	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 15 978392700 978393600 1 2 3 13826621604371215616 13830554455654793216 -1 97 1 1
+FI	0	20:27:47.141	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 15 978392700 978393600 1 0 1 13812844424955354112 4583198181940106132 -1 97 1 1
+PQ	0	20:27:47.142	AR02SubjectGreen	FIX|WRITE first=1441 last=1500 count=60 error=0
+RG	0	20:27:47.143	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=0 kind=43 count=2 offset=1
+LH	0	20:27:47.143	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=0 gen=6 handle=13 owners=1 reason=new_cand
+NG	0	20:27:47.246	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=0 kind=43 count=2 offset=1
+II	0	20:27:47.246	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=0 gen=6 handle=14 owners=1 reason=new_cand
+CG	0	20:27:47.356	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=0 kind=43 count=2 offset=1
+QJ	0	20:27:47.356	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=0 gen=6 handle=15 owners=1 reason=new_cand
+FE	0	20:27:47.463	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=6 p=0 h0=13 h1=14 h2=15
+ID	0	20:27:47.463	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=5 handle=10 owners=0 ack=1 reason=retire_old
+DF	0	20:27:47.463	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=5 handle=11 owners=0 ack=1 reason=retire_old
+HS	0	20:27:47.463	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=5 handle=12 owners=0 ack=1 reason=retire_old
+HQ	0	20:27:47.464	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=1 kind=43 count=3 offset=1
+GN	0	20:27:47.464	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=1 gen=7 handle=10 owners=1 reason=new_cand
+NQ	0	20:27:47.574	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=1 kind=43 count=3 offset=1
+RN	0	20:27:47.574	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=1 gen=7 handle=11 owners=1 reason=new_cand
+JR	0	20:27:47.683	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=1 kind=43 count=3 offset=1
+QL	0	20:27:47.683	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=1 gen=7 handle=12 owners=1 reason=new_cand
+NO	0	20:27:47.790	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=7 p=1 h0=10 h1=11 h2=12
+RR	0	20:27:47.790	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=6 handle=13 owners=0 ack=1 reason=retire_old
+EM	0	20:27:47.790	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=6 handle=14 owners=0 ack=1 reason=retire_old
+CL	0	20:27:47.790	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=6 handle=15 owners=0 ack=1 reason=retire_old
+OI	0	20:27:47.799	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=2 kind=43 count=17 offset=1
+QD	0	20:27:47.799	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=2 gen=8 handle=13 owners=1 reason=new_cand
+KH	0	20:27:47.906	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=2 kind=43 count=17 offset=1
+PD	0	20:27:47.906	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=2 gen=8 handle=14 owners=1 reason=new_cand
+IK	0	20:27:48.016	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=2 kind=43 count=17 offset=1
+CF	0	20:27:48.016	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=2 gen=8 handle=15 owners=1 reason=new_cand
+II	0	20:27:48.122	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=8 p=2 h0=13 h1=14 h2=15
+OH	0	20:27:48.123	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=7 handle=10 owners=0 ack=1 reason=retire_old
+JK	0	20:27:48.123	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=7 handle=11 owners=0 ack=1 reason=retire_old
+JF	0	20:27:48.123	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=7 handle=12 owners=0 ack=1 reason=retire_old
+DG	0	20:27:48.127	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=3 kind=43 count=17 offset=1
+DJ	0	20:27:48.127	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=3 gen=9 handle=10 owners=1 reason=new_cand
+RF	0	20:27:48.240	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=3 kind=43 count=17 offset=1
+QJ	0	20:27:48.240	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=3 gen=9 handle=11 owners=1 reason=new_cand
+EE	0	20:27:48.345	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=3 kind=43 count=17 offset=1
+EH	0	20:27:48.345	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=3 gen=9 handle=12 owners=1 reason=new_cand
+IS	0	20:27:48.451	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=9 p=3 h0=10 h1=11 h2=12
+CF	0	20:27:48.451	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=8 handle=13 owners=0 ack=1 reason=retire_old
+PQ	0	20:27:48.451	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=8 handle=14 owners=0 ack=1 reason=retire_old
+RP	0	20:27:48.451	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=8 handle=15 owners=0 ack=1 reason=retire_old
+GN	0	20:27:48.452	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=4 kind=23 count=4 offset=0
+GL	0	20:27:48.452	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=4 gen=10 handle=13 owners=1 reason=new_cand
+OO	0	20:27:48.557	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=4 kind=23 count=4 offset=0
+NS	0	20:27:48.557	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=4 gen=10 handle=14 owners=1 reason=new_cand
+IL	0	20:27:48.664	AR02SubjectGreen	AR02SubGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=4 kind=23 count=4 offset=0
+QQ	0	20:27:48.664	AR02SubjectGreen	AR02SubGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=4 gen=10 handle=15 owners=1 reason=new_cand
+ON	0	20:27:48.765	AR02SubjectGreen	AR02SubGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=10 p=4 h0=13 h1=14 h2=15
+GL	0	20:27:48.765	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=9 handle=10 owners=0 ack=1 reason=retire_old
+FN	0	20:27:48.765	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=9 handle=11 owners=0 ack=1 reason=retire_old
+RJ	0	20:27:48.765	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=9 handle=12 owners=0 ack=1 reason=retire_old
+GD	0	20:27:48.767	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 1 978393540 978393600 61 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+RI	0	20:27:48.767	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 1 978394440 978394500 46 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+IM	0	20:27:48.767	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 1 978395340 978395400 31 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+PG	0	20:27:48.767	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 1 978396240 978396300 16 0 1 13830554455654793216 4652016544738862694 -1 1501 1 1
+DI	0	20:27:48.767	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 1 978397140 978397200 1 0 1 13830554455654793216 4652016544738862694 -1 1501 1 1
+EN	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 1 978393540 978393600 61 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+HQ	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 1 978394440 978394500 46 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+KD	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 1 978395340 978395400 31 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+RN	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 1 978396240 978396300 16 0 1 4607182418800017408 4656519924573858798 1 1501 1 1
+RQ	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 1 978397140 978397200 1 0 1 4607182418800017408 4656519924573858798 1 1501 1 1
+LD	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 1 978393540 978393600 61 2 3 13796273032761950208 13830554455654793216 -1 1501 1 1
+PK	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 1 978394440 978394500 46 2 3 4569190461816733696 4607182418800017408 1 1501 1 1
+LL	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 1 978395340 978395400 31 2 3 4581868313355280384 4607182418800017408 1 1501 1 1
+HP	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 1 978396240 978396300 16 2 3 4604558982368454144 4607182418800017408 1 1501 1 1
+NF	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 1 978397140 978397200 1 2 3 4593332291585937408 4607182418800017408 1 1501 1 1
+PK	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 1 978393540 978393600 61 2 3 13796966258978537472 13830554455654793216 -1 1501 1 1
+NR	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 1 978394440 978394500 46 2 3 4570488869671829504 4607182418800017408 1 1501 1 1
+LG	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 1 978395340 978395400 31 2 3 4582022573725065216 4607182418800017408 1 1501 1 1
+LK	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 1 978396240 978396300 16 2 3 4604656201240030976 4607182418800017408 1 1501 1 1
+PO	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 1 978397140 978397200 1 2 3 4593929527661741056 4607182418800017408 1 1501 1 1
+JR	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 1 978393540 978393600 61 0 1 4594480039447230976 4595536026827367971 -1 1501 1 1
+GG	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 1 978394440 978394500 46 0 1 4591802650184110080 4592626360401576233 -1 1501 1 1
+QI	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 1 978395340 978395400 31 0 1 4590821585641865216 4590510355623026872 1 1501 1 1
+RR	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 1 978396240 978396300 16 0 1 4601270655875653632 4601092959285536899 1 1501 1 1
+LG	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 1 978397140 978397200 1 0 1 4597422562162900480 4598861770315170549 -1 1501 1 1
+QH	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 5 978393300 978393600 13 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+DL	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 5 978394200 978394500 10 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+GS	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 5 978395100 978395400 7 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+JD	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 5 978396000 978396300 4 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+FH	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 5 978396900 978397200 1 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+CN	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 5 978393300 978393600 13 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+NS	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 5 978394200 978394500 10 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+ED	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 5 978395100 978395400 7 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+HO	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 5 978396000 978396300 4 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+PS	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 5 978396900 978397200 1 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+DD	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 5 978393300 978393600 13 2 3 4596710726039347712 4607182418800017408 1 301 1 1
+NH	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 5 978394200 978394500 10 2 3 4600280828765874432 4607182418800017408 1 301 1 1
+FL	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 5 978395100 978395400 7 2 3 4599683807139842560 4607182418800017408 1 301 1 1
+MP	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 5 978396000 978396300 4 2 3 4603916364334269440 4607182418800017408 1 301 1 1
+JD	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 5 978396900 978397200 1 2 3 4607853732366172480 4607182418800017408 1 301 1 1
+DK	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 5 978393300 978393600 13 2 3 4596210026806056448 4607182418800017408 1 301 1 1
+DN	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 5 978394200 978394500 10 2 3 4600303923097715712 4607182418800017408 1 301 1 1
+HQ	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 5 978395100 978395400 7 2 3 4599773834197778176 4607182418800017408 1 301 1 1
+JE	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 5 978396000 978396300 4 2 3 4603931545295561472 4607182418800017408 1 301 1 1
+PN	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 5 978396900 978397200 1 2 3 4607987157575008192 4607182418800017408 1 301 1 1
+QQ	0	20:27:48.774	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 5 978393300 978393600 13 0 1 13813733935427962880 13822117704740684745 1 301 1 1
+PG	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 5 978394200 978394500 10 0 1 4582168776071712768 13817436109583394536 1 301 1 1
+EH	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 5 978395100 978395400 7 0 1 4592020785467784192 13804817254950909760 1 301 1 1
+MO	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 5 978396000 978396300 4 0 1 4600842266073509120 4593747618386585823 1 301 1 1
+NP	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 5 978396900 978397200 1 0 1 4603038222122154240 4599069290052018202 1 301 1 1
+CF	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 15 978392700 978393600 5 0 1 13830554455654793216 4652016544738862694 -1 101 1 1
+PJ	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 15 978393600 978394500 4 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+RN	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 15 978394500 978395400 3 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+MR	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 15 978395400 978396300 2 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+RI	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 15 978396300 978397200 1 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+KM	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 15 978392700 978393600 5 0 1 4607182418800017408 4656519924573858798 1 101 1 1
+HP	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 15 978393600 978394500 4 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+JE	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 15 978394500 978395400 3 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+EJ	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 15 978395400 978396300 2 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+JN	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 15 978396300 978397200 1 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+GP	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 15 978392700 978393600 5 2 3 13826900997683471104 13830554455654793216 -1 101 1 1
+DK	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 15 978393600 978394500 4 2 3 13826447394954645376 13830554455654793216 -1 101 1 1
+MO	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 15 978394500 978395400 3 2 3 13825317493136030976 13830554455654793216 -1 101 1 1
+PR	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 15 978395400 978396300 2 2 3 13822693431049944320 13830554455654793216 -1 101 1 1
+CE	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 15 978396300 978397200 1 2 3 13813050926829004800 13830554455654793216 -1 101 1 1
+CH	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 15 978392700 978393600 5 2 3 13826621604371215616 13830554455654793216 -1 101 1 1
+KL	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 15 978393600 978394500 4 2 3 13826302537049411328 13830554455654793216 -1 101 1 1
+JG	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 15 978394500 978395400 3 2 3 13825288324259567616 13830554455654793216 -1 101 1 1
+RJ	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 15 978395400 978396300 2 2 3 13823053569530584064 13830554455654793216 -1 101 1 1
+RM	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 15 978396300 978397200 1 2 3 13817844323231455744 13830554455654793216 -1 101 1 1
+GR	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 15 978392700 978393600 5 0 1 13812844424955354112 4583198181940106132 -1 101 1 1
+QG	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 15 978393600 978394500 4 0 1 13808547891262052352 4581679060606707945 -1 101 1 1
+RO	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 15 978394500 978395400 3 0 1 4571459586341879808 4580675715732357580 -1 101 1 1
+JQ	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 15 978395400 978396300 2 0 1 4594095489046538240 4578839801357143618 1 101 1 1
+HD	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 15 978396300 978397200 1 0 1 4598222973832153344 4576246172976082498 1 101 1 1
+IE	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=10 handle=13 owners=0 ack=1 reason=drop
+LF	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=10 handle=14 owners=0 ack=1 reason=drop
+PD	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=10 handle=15 owners=0 ack=1 reason=drop
+HM	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|CHECK oracle90_capture_complete ok=1
+EK	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+HK	0	20:27:48.775	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+GE	0	20:27:48.876	AR02SubjectGreen	AR02SubGreen|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+QH	0	20:27:48.876	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+QE	0	20:27:48.981	AR02SubjectGreen	AR02SubGreen|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+HJ	0	20:27:48.981	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+FF	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+ES	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|CHECK setup_peer_macd ok=1
+OQ	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+HQ	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+FS	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+IL	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+EM	0	20:27:49.089	AR02SubjectGreen	AR02SubGreen|CHECK setup_active_macd ok=1
+GG	0	20:27:49.090	AR02SubjectGreen	AR02SubGreen|CHECK F01_pre_baseline_rejected ok=1
+FQ	0	20:27:49.090	AR02SubjectGreen	AR02SubGreen|CHECK F01_equal_baseline_rejected ok=1
+QE	0	20:27:49.090	AR02SubjectGreen	AR02SubGreen|CHECK F01_post_baseline_once ok=1
+MD	0	20:27:49.090	AR02SubjectGreen	AR02SubGreen|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+KE	0	20:27:49.091	AR02SubjectGreen	AR02SubGreen|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+KI	0	20:27:49.091	AR02SubjectGreen	AR02SubGreen|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+ED	0	20:27:49.091	AR02SubjectGreen	AR02SubGreen|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+LG	0	20:27:49.092	AR02SubjectGreen	AR02SubGreen|CHECK F01_restart_reinit_baseline ok=1
+HN	0	20:27:49.092	AR02SubjectGreen	AR02SubGreen|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+MN	0	20:27:49.092	AR02SubjectGreen	AR02SubGreen|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+QM	0	20:27:49.092	AR02SubjectGreen	AR02SubGreen|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+RP	0	20:27:49.098	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FL	0	20:27:49.098	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FP	0	20:27:49.199	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+HG	0	20:27:49.199	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MG	0	20:27:49.199	AR02SubjectGreen	AR02SubGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+MK	0	20:27:49.208	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+ID	0	20:27:49.208	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FH	0	20:27:49.315	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+KK	0	20:27:49.315	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+LH	0	20:27:49.421	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+HL	0	20:27:49.421	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QO	0	20:27:49.421	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+CN	0	20:27:49.422	AR02SubjectGreen	AR02SubGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+DS	0	20:27:49.425	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PL	0	20:27:49.425	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CP	0	20:27:49.530	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+NS	0	20:27:49.530	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+NR	0	20:27:49.639	AR02SubjectGreen	AR02SubGreen|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+FQ	0	20:27:49.639	AR02SubjectGreen	AR02SubGreen|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+CL	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+RD	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GD	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OD	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+OG	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+JD	0	20:27:49.746	AR02SubjectGreen	AR02SubGreen|CHECK F02_failed_replace_preserves ok=1
+RE	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=1
+QS	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+HP	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|CHECK F02_reconfirm_unready_blocks ok=1
+RG	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|CHECK F02_reconfirm_reprobe_restores ok=1
+JF	2	20:27:49.747	AR02SubjectGreen	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+DQ	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+PH	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_missing_provider ok=1
+JM	2	20:27:49.747	AR02SubjectGreen	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+JM	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+OF	0	20:27:49.747	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_oninit_builtin ok=1
+HQ	0	20:27:49.749	AR02SubjectGreen	AR02SubGreen|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+RP	0	20:27:49.749	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+KP	0	20:27:49.857	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+CM	0	20:27:49.857	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+LR	0	20:27:49.857	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_copybuffer_short ok=1
+EH	0	20:27:49.858	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+EO	0	20:27:49.858	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_wrong_closed_bar ok=1
+LM	0	20:27:49.859	AR02SubjectGreen	AR02SubGreen|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+ML	0	20:27:49.859	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+GM	0	20:27:49.967	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+PE	0	20:27:49.967	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_wrong_marker ok=1
+RF	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+OQ	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+EJ	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+FM	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|CHECK F03_genuine_bc_probe_logged ok=1
+IJ	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+FK	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+DO	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+MS	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+DG	0	20:27:49.973	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+NJ	0	20:27:49.984	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DQ	0	20:27:49.984	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HJ	0	20:27:50.091	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+LO	0	20:27:50.092	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QO	0	20:27:50.092	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+JR	0	20:27:50.098	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PI	0	20:27:50.098	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MS	0	20:27:50.206	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+RI	0	20:27:50.206	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+RQ	0	20:27:50.315	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JG	0	20:27:50.315	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MF	0	20:27:50.315	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+PD	0	20:27:50.315	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+MJ	0	20:27:50.321	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KF	0	20:27:50.321	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LE	0	20:27:50.421	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+NL	0	20:27:50.421	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MR	0	20:27:50.421	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+OP	0	20:27:50.426	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+ML	0	20:27:50.426	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FP	0	20:27:50.531	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+EL	0	20:27:50.531	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+GO	0	20:27:50.637	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+GK	0	20:27:50.637	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HJ	0	20:27:50.637	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+IH	0	20:27:50.637	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+IE	0	20:27:50.640	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CK	0	20:27:50.640	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OF	0	20:27:50.752	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PJ	0	20:27:50.752	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+FE	0	20:27:50.864	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+DI	0	20:27:50.864	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+LJ	0	20:27:50.965	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+QP	0	20:27:50.965	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NG	0	20:27:50.965	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+LE	0	20:27:50.965	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+RD	0	20:27:50.965	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+LI	0	20:27:50.971	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CF	0	20:27:50.972	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MF	0	20:27:51.073	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+GL	0	20:27:51.074	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CR	0	20:27:51.074	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+PO	0	20:27:51.079	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RM	0	20:27:51.079	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PO	0	20:27:51.196	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+CL	0	20:27:51.196	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IO	0	20:27:51.296	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+KJ	0	20:27:51.296	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+PI	0	20:27:51.296	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+NI	0	20:27:51.296	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+JD	0	20:27:51.303	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MK	0	20:27:51.304	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+EE	0	20:27:51.409	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JK	0	20:27:51.409	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+MF	0	20:27:51.514	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+KH	0	20:27:51.514	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+II	0	20:27:51.622	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+DG	0	20:27:51.622	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CF	0	20:27:51.622	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+IF	0	20:27:51.622	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+DE	0	20:27:51.622	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+JH	0	20:27:51.626	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DD	0	20:27:51.626	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HE	0	20:27:51.734	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+KR	0	20:27:51.735	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JS	0	20:27:51.735	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+PN	0	20:27:51.738	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MR	0	20:27:51.739	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+RN	0	20:27:51.842	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+QR	0	20:27:51.842	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QP	0	20:27:51.948	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+EI	0	20:27:51.948	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FH	0	20:27:51.948	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+IN	0	20:27:51.948	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+KS	0	20:27:51.951	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QI	0	20:27:51.951	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OD	0	20:27:52.064	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PH	0	20:27:52.064	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+NG	0	20:27:52.176	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+LK	0	20:27:52.176	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+MH	0	20:27:52.278	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+JE	0	20:27:52.278	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+ME	0	20:27:52.278	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+KG	0	20:27:52.278	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+KJ	0	20:27:52.278	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+KG	0	20:27:52.282	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+ME	0	20:27:52.282	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LI	0	20:27:52.390	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+KQ	0	20:27:52.390	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IQ	0	20:27:52.390	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+FM	0	20:27:52.393	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HS	0	20:27:52.393	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+NM	0	20:27:52.504	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+MS	0	20:27:52.504	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+EP	0	20:27:52.604	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+GO	0	20:27:52.604	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DN	0	20:27:52.604	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DL	0	20:27:52.604	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+MQ	0	20:27:52.608	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CN	0	20:27:52.608	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+ER	0	20:27:52.718	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JN	0	20:27:52.718	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+EQ	0	20:27:52.830	AR02SubjectGreen	AR02SubGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+CM	0	20:27:52.830	AR02SubjectGreen	AR02SubGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+QN	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+MK	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NJ	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+HI	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+GH	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+OJ	0	20:27:52.938	AR02SubjectGreen	AR02SubGreen|CHECK F03_injected_fault_matrix ok=1
+PG	0	20:27:52.939	AR02SubjectGreen	AR02SubGreen|CHECK F04_invalid_static_denies_fresh ok=1
+MN	0	20:27:52.942	AR02SubjectGreen	AR02SubGreen|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OL	0	20:27:52.942	AR02SubjectGreen	AR02SubGreen|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+GN	0	20:27:53.044	AR02SubjectGreen	AR02SubGreen|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+GJ	0	20:27:53.044	AR02SubjectGreen	AR02SubGreen|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JJ	0	20:27:53.044	AR02SubjectGreen	AR02SubGreen|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+MI	0	20:27:53.044	AR02SubjectGreen	AR02SubGreen|CHECK F04_commit_barrier_atomic ok=1
+KR	0	20:27:53.055	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GM	0	20:27:53.055	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MS	0	20:27:53.161	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DL	0	20:27:53.161	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+CS	0	20:27:53.269	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GO	0	20:27:53.269	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+PS	0	20:27:53.370	AR02SubjectGreen	AR02SubGreen|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+KN	0	20:27:53.370	AR02SubjectGreen	AR02SubGreen|KEEP run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+PN	0	20:27:53.370	AR02SubjectGreen	AR02SubGreen|KEEP run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+RM	0	20:27:53.370	AR02SubjectGreen	AR02SubGreen|KEEP run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+OP	0	20:27:53.370	AR02SubjectGreen	AR02SubGreen|CHECK F05_ownership_peer_reads ok=1
+PH	0	20:27:53.374	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+HK	0	20:27:53.374	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=16 owners=1 reason=new_cand
+CI	0	20:27:53.485	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+LJ	0	20:27:53.485	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=17 owners=1 reason=new_cand
+OE	0	20:27:53.598	AR02SubjectGreen	AR02SubGreen|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+OJ	0	20:27:53.598	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=18 owners=1 reason=new_cand
+KE	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=16 h1=17 h2=18
+KE	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+PD	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+RD	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+KD	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|CHECK F05_typed_change_j20_to_j205 ok=1
+KN	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=2 reason=reuse_cand
+LO	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=4 handle=11 owners=2 reason=reuse_cand
+JK	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=4 handle=12 owners=2 reason=reuse_cand
+IF	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|COMMIT run=f05 phase=1500 slot=1 gen=4 p=4 h0=10 h1=11 h2=12
+CS	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=16 owners=0 ack=1 reason=retire_old
+NE	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=3 handle=17 owners=0 ack=1 reason=retire_old
+JG	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=3 handle=18 owners=0 ack=1 reason=retire_old
+MD	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|CHECK F05_ledger_aba_no_renew ok=1
+IN	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|CHECK F05_ledger_dir_change_no_renew ok=1
+CQ	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|CHECK F05_ledger_slot_tf_independent ok=1
+QJ	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+JE	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+DG	0	20:27:53.699	AR02SubjectGreen	AR02SubGreen|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+GH	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+MD	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+FD	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+HF	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+NG	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+KD	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+KF	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+ED	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+HE	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|CHECK F05_ledger_capacity_fail_closed ok=1
+QN	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+DN	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+HM	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+NR	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=reg phase=1500 slot=1 tf=1 gen=4 handle=10 owners=1 reason=drop
+ER	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=reg phase=1500 slot=1 tf=5 gen=4 handle=11 owners=1 reason=drop
+GP	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|KEEP run=reg phase=1500 slot=1 tf=15 gen=4 handle=12 owners=1 reason=drop
+PM	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+ER	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+IQ	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+HL	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|CHECK logical_and_native_balance ok=1
+JE	0	20:27:53.700	AR02SubjectGreen	AR02SubGreen|END mode=GREEN rows=90 checks=26 failures=0 acquired=91 kept=15 released=76 acks=76 rejected_acks=0

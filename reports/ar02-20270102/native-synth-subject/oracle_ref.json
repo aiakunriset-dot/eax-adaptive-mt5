@@ -1,0 +1,13 @@
+{
+  "schema_version": "eax-ar02-oracle-pin-v1",
+  "pr15_commit": "a561d25bb12d735901325f83c2b282ac1b0b3810",
+  "pr15_branch": "docs/eax-ar02-xauusd-data-01-20270102",
+  "pr15_acceptance_comment": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/14#issuecomment-8307406230",
+  "oracle_seal_payload_sha256": "471171ca799a67d50e3796b44d737dbc45892df9909675c0f1e1e050b1d56264",
+  "oracle_seal_file_sha256": "ab2f63b55cc441898d955b33780492a9e81ca31c4a3cccc133a86d910ab594e3",
+  "comparator_file_sha256": "23a1dc8f743c3f147ccf749f3478ac9ac0c3f152aeaa603fd08725834f19584c",
+  "oracle_rows_file_sha256": "d07c0a3f29cd653a44b9b9a4880eb3be222ca60cfb96c16c6e16e210795280e5",
+  "oracle_manifest_file_sha256": "0341a0f943459d376b97cf2d5a7a5c97ce2e2f6e40f71521aae749dcceee52fa",
+  "tolerance_relaxation_allowed": false,
+  "pr15_modified": false
+}

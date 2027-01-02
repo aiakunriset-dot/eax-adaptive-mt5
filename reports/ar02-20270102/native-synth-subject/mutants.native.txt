@@ -1,0 +1,1348 @@
+DS	0	20:29:01.982	AR02SubMutBaseline	AR02SubMutBaseline|BEGIN mode=MUT_BASELINE symbol=EAX_SYN_AR02_70102 mutant=1 capture90=0
+CR	0	20:29:02.011	AR02SubMutBaseline	FIX|WRITE first=0 last=1440 count=1441 error=0
+QK	0	20:29:02.012	AR02SubMutBaseline	FIX|WRITE first=1441 last=1500 count=60 error=0
+GS	0	20:29:02.012	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+FL	0	20:29:02.012	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+NP	0	20:29:02.017	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+DM	0	20:29:02.017	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+JR	0	20:29:02.018	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+OM	0	20:29:02.018	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+DG	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+CS	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|CHECK setup_peer_macd ok=1
+QQ	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+JS	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+DN	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+GP	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+CQ	0	20:29:02.020	AR02SubMutBaseline	AR02SubMutBaseline|CHECK setup_active_macd ok=1
+QL	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F01_pre_baseline_rejected ok=0
+LH	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F01_equal_baseline_rejected ok=0
+HK	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F01_post_baseline_once ok=1
+DL	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+ER	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+ES	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+KJ	0	20:29:02.021	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+ED	0	20:29:02.022	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F01_restart_reinit_baseline ok=0
+RL	0	20:29:02.022	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+CL	0	20:29:02.022	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+GL	0	20:29:02.022	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+RS	0	20:29:02.055	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FO	0	20:29:02.055	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DE	0	20:29:02.156	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+JS	0	20:29:02.156	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KM	0	20:29:02.156	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+PP	0	20:29:02.158	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DM	0	20:29:02.158	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KQ	0	20:29:02.269	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FL	0	20:29:02.269	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+NS	0	20:29:02.370	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+JQ	0	20:29:02.370	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+OR	0	20:29:02.370	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DM	0	20:29:02.370	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+QP	0	20:29:02.379	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+EM	0	20:29:02.379	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KQ	0	20:29:02.483	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FL	0	20:29:02.483	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QQ	0	20:29:02.594	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+IL	0	20:29:02.594	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+EQ	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+PR	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IL	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+QN	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+QN	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+HL	0	20:29:02.701	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F02_failed_replace_preserves ok=1
+RN	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=1
+QG	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+HE	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F02_reconfirm_unready_blocks ok=1
+RI	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F02_reconfirm_reprobe_restores ok=1
+NR	2	20:29:02.702	AR02SubMutBaseline	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+HR	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+LI	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_missing_provider ok=1
+JO	2	20:29:02.702	AR02SubMutBaseline	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+RM	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+GE	0	20:29:02.702	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_oninit_builtin ok=1
+JE	0	20:29:02.735	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+PE	0	20:29:02.735	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+FD	0	20:29:02.844	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+NF	0	20:29:02.844	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+EL	0	20:29:02.844	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_copybuffer_short ok=1
+IQ	0	20:29:02.844	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+IQ	0	20:29:02.844	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_wrong_closed_bar ok=1
+LJ	0	20:29:02.863	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+MH	0	20:29:02.863	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+RH	0	20:29:02.965	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+II	0	20:29:02.965	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_wrong_marker ok=1
+HQ	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+IQ	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+KK	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+LS	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_genuine_bc_probe_logged ok=1
+OM	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+LO	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+NR	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+CM	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+NH	0	20:29:02.970	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+QR	0	20:29:02.988	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GH	0	20:29:02.988	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HR	0	20:29:02.988	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+MD	0	20:29:02.988	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+PK	0	20:29:02.988	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+EG	0	20:29:02.995	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KK	0	20:29:02.995	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+JD	0	20:29:03.108	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+EI	0	20:29:03.108	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QP	0	20:29:03.215	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+IG	0	20:29:03.215	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NE	0	20:29:03.215	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OJ	0	20:29:03.215	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+MG	0	20:29:03.220	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KJ	0	20:29:03.220	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KJ	0	20:29:03.327	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+MD	0	20:29:03.327	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GK	0	20:29:03.328	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+HF	0	20:29:03.339	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FK	0	20:29:03.339	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+GD	0	20:29:03.451	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+HI	0	20:29:03.451	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QM	0	20:29:03.558	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+RD	0	20:29:03.559	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QJ	0	20:29:03.559	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+PI	0	20:29:03.559	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+GE	0	20:29:03.563	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+EH	0	20:29:03.563	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LR	0	20:29:03.674	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+KO	0	20:29:03.674	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+FS	0	20:29:03.785	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+DN	0	20:29:03.785	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+HR	0	20:29:03.886	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+EI	0	20:29:03.886	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DO	0	20:29:03.891	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+FN	0	20:29:03.891	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+HR	0	20:29:03.891	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+EL	0	20:29:03.895	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KR	0	20:29:03.895	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LQ	0	20:29:03.996	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+CL	0	20:29:03.996	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GS	0	20:29:03.996	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+NO	0	20:29:03.999	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+LR	0	20:29:03.999	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HM	0	20:29:04.110	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+KQ	0	20:29:04.110	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IE	0	20:29:04.218	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+KM	0	20:29:04.218	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+PS	0	20:29:04.218	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+NP	0	20:29:04.218	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+CJ	0	20:29:04.221	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MP	0	20:29:04.221	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KK	0	20:29:04.331	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PF	0	20:29:04.331	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QJ	0	20:29:04.442	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+OG	0	20:29:04.442	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+GK	0	20:29:04.543	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+FF	0	20:29:04.543	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+ED	0	20:29:04.543	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+GI	0	20:29:04.543	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+FI	0	20:29:04.543	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+HE	0	20:29:04.547	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FH	0	20:29:04.547	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+GN	0	20:29:04.654	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+KJ	0	20:29:04.654	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JJ	0	20:29:04.654	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+OD	0	20:29:04.658	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MI	0	20:29:04.658	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+QR	0	20:29:04.768	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+RO	0	20:29:04.768	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+HL	0	20:29:04.877	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+LJ	0	20:29:04.877	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KH	0	20:29:04.877	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+PO	0	20:29:04.877	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+HS	0	20:29:04.879	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FN	0	20:29:04.879	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KP	0	20:29:04.982	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+LM	0	20:29:04.982	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IM	0	20:29:05.090	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GP	0	20:29:05.090	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+OP	0	20:29:05.197	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+DL	0	20:29:05.197	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FM	0	20:29:05.198	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DP	0	20:29:05.198	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+DP	0	20:29:05.198	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+CJ	0	20:29:05.206	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+EG	0	20:29:05.206	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OF	0	20:29:05.308	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+PS	0	20:29:05.308	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FP	0	20:29:05.308	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+KM	0	20:29:05.314	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QP	0	20:29:05.314	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KK	0	20:29:05.420	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+LF	0	20:29:05.420	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+GD	0	20:29:05.527	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+EP	0	20:29:05.527	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JF	0	20:29:05.527	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+JE	0	20:29:05.527	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+JI	0	20:29:05.531	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PE	0	20:29:05.531	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KF	0	20:29:05.642	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PK	0	20:29:05.642	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+PG	0	20:29:05.752	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+RJ	0	20:29:05.752	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+JN	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+FJ	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+EH	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OJ	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+PN	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+HO	0	20:29:05.861	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F03_injected_fault_matrix ok=1
+II	0	20:29:05.862	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F04_invalid_static_denies_fresh ok=1
+LI	0	20:29:05.866	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RD	0	20:29:05.866	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+IG	0	20:29:05.968	AR02SubMutBaseline	AR02SubMutBaseline|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+IR	0	20:29:05.968	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HQ	0	20:29:05.968	AR02SubMutBaseline	AR02SubMutBaseline|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+KS	0	20:29:05.968	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F04_commit_barrier_atomic ok=1
+HO	0	20:29:05.976	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+LS	0	20:29:05.976	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DP	0	20:29:06.083	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+MR	0	20:29:06.083	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+ER	0	20:29:06.191	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+IO	0	20:29:06.191	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+JP	0	20:29:06.293	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+EP	0	20:29:06.293	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+JS	0	20:29:06.293	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+HQ	0	20:29:06.293	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+DK	0	20:29:06.294	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_ownership_peer_reads ok=1
+LP	0	20:29:06.299	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+DR	0	20:29:06.299	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=16 owners=1 reason=new_cand
+MQ	0	20:29:06.410	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+FM	0	20:29:06.410	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=17 owners=1 reason=new_cand
+RQ	0	20:29:06.515	AR02SubMutBaseline	AR02SubMutBaseline|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+RO	0	20:29:06.515	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=18 owners=1 reason=new_cand
+QQ	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=16 h1=17 h2=18
+QR	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+ND	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+LE	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+QJ	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_typed_change_j20_to_j205 ok=1
+QI	0	20:29:06.622	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=2 reason=reuse_cand
+QK	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=4 handle=11 owners=2 reason=reuse_cand
+CF	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=4 handle=12 owners=2 reason=reuse_cand
+DH	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=f05 phase=1500 slot=1 gen=4 p=4 h0=10 h1=11 h2=12
+JH	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=16 owners=0 ack=1 reason=retire_old
+OK	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=3 handle=17 owners=0 ack=1 reason=retire_old
+CN	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=3 handle=18 owners=0 ack=1 reason=retire_old
+PL	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_ledger_aba_no_renew ok=1
+DE	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_ledger_dir_change_no_renew ok=1
+JK	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_ledger_slot_tf_independent ok=1
+LO	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+CI	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+IH	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+EJ	0	20:29:06.623	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+NE	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+EJ	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+GI	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+MK	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+LI	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+LL	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+FS	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+GM	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|CHECK F05_ledger_capacity_fail_closed ok=1
+RG	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+CF	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+GR	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+MN	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reg phase=1500 slot=1 tf=1 gen=4 handle=10 owners=1 reason=drop
+FO	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reg phase=1500 slot=1 tf=5 gen=4 handle=11 owners=1 reason=drop
+HL	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|KEEP run=reg phase=1500 slot=1 tf=15 gen=4 handle=12 owners=1 reason=drop
+ON	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+FL	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+JP	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+GL	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|CHECK logical_and_native_balance ok=1
+FL	0	20:29:06.624	AR02SubMutBaseline	AR02SubMutBaseline|END mode=MUT_BASELINE rows=0 checks=25 failures=3 acquired=61 kept=15 released=46 acks=46 rejected_acks=0
+HP	0	20:30:02.100	AR02SubMutReconfirm	AR02SubMutReconfirm|BEGIN mode=MUT_RECONFIRM symbol=EAX_SYN_AR02_70102 mutant=2 capture90=0
+RP	0	20:30:02.101	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+GN	0	20:30:02.101	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+PQ	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+NO	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+ID	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+DJ	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+FE	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+IE	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK setup_peer_macd ok=1
+GL	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+DN	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+FK	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+EE	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+ME	0	20:30:02.202	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK setup_active_macd ok=1
+DP	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F01_pre_baseline_rejected ok=1
+ML	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F01_equal_baseline_rejected ok=1
+NF	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F01_post_baseline_once ok=1
+NG	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+GD	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+CI	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+QG	0	20:30:02.203	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+PJ	0	20:30:02.204	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F01_restart_reinit_baseline ok=1
+PJ	0	20:30:02.204	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+IE	0	20:30:02.204	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+IG	0	20:30:02.204	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+PJ	0	20:30:02.208	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PG	0	20:30:02.208	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KJ	0	20:30:02.308	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+NJ	0	20:30:02.309	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KE	0	20:30:02.309	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+QH	0	20:30:02.311	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QE	0	20:30:02.311	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HJ	0	20:30:02.422	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+EG	0	20:30:02.422	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+PJ	0	20:30:02.529	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+PJ	0	20:30:02.529	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MD	0	20:30:02.529	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+FG	0	20:30:02.529	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+MJ	0	20:30:02.533	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MG	0	20:30:02.533	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+EL	0	20:30:02.643	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+HQ	0	20:30:02.643	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+ON	0	20:30:02.754	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+KS	0	20:30:02.754	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+CM	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+NF	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+OP	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+CQ	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+GM	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+FO	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F02_failed_replace_preserves ok=1
+NR	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F02_reconfirm_unready_blocks ok=0
+CF	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F02_reconfirm_reprobe_restores ok=1
+EH	2	20:30:02.855	AR02SubMutReconfirm	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+CQ	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+CD	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_missing_provider ok=1
+GD	2	20:30:02.855	AR02SubMutReconfirm	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+OQ	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JQ	0	20:30:02.855	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_oninit_builtin ok=1
+FI	0	20:30:02.856	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+LI	0	20:30:02.856	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+IH	0	20:30:02.964	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+EK	0	20:30:02.964	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+RG	0	20:30:02.964	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_copybuffer_short ok=1
+EJ	0	20:30:02.965	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+MO	0	20:30:02.965	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_wrong_closed_bar ok=1
+NM	0	20:30:02.966	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+KN	0	20:30:02.966	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+LR	0	20:30:03.074	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+LS	0	20:30:03.075	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_wrong_marker ok=1
+OJ	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+JJ	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+PD	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+CK	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_genuine_bc_probe_logged ok=1
+DE	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+GG	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+QK	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+DD	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+MG	0	20:30:03.080	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+CK	0	20:30:03.084	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+EF	0	20:30:03.084	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FH	0	20:30:03.185	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+GR	0	20:30:03.185	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FQ	0	20:30:03.185	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+DM	0	20:30:03.191	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NP	0	20:30:03.191	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PK	0	20:30:03.296	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+KF	0	20:30:03.296	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+DK	0	20:30:03.403	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+HS	0	20:30:03.403	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CQ	0	20:30:03.403	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+JF	0	20:30:03.403	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+LH	0	20:30:03.410	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NE	0	20:30:03.410	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PI	0	20:30:03.511	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+FQ	0	20:30:03.511	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MF	0	20:30:03.511	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+NH	0	20:30:03.515	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PE	0	20:30:03.515	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+QF	0	20:30:03.628	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+RK	0	20:30:03.628	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+FK	0	20:30:03.737	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+RG	0	20:30:03.737	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QE	0	20:30:03.737	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+HI	0	20:30:03.737	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+FD	0	20:30:03.742	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HI	0	20:30:03.742	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CS	0	20:30:03.846	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DN	0	20:30:03.846	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+GR	0	20:30:03.957	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+MO	0	20:30:03.957	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+LS	0	20:30:04.065	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+IO	0	20:30:04.065	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FM	0	20:30:04.065	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DP	0	20:30:04.065	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+NP	0	20:30:04.065	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+PJ	0	20:30:04.075	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JG	0	20:30:04.075	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+ND	0	20:30:04.184	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+MP	0	20:30:04.184	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QG	0	20:30:04.184	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+IJ	0	20:30:04.188	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OF	0	20:30:04.188	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+QI	0	20:30:04.302	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+ND	0	20:30:04.302	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+LH	0	20:30:04.402	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+NF	0	20:30:04.402	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QD	0	20:30:04.402	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+KK	0	20:30:04.402	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+DG	0	20:30:04.406	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FJ	0	20:30:04.406	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CE	0	20:30:04.517	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PO	0	20:30:04.517	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+ES	0	20:30:04.628	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GN	0	20:30:04.628	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+RR	0	20:30:04.737	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+CN	0	20:30:04.737	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DL	0	20:30:04.737	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+RQ	0	20:30:04.737	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+OQ	0	20:30:04.737	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+OM	0	20:30:04.739	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MP	0	20:30:04.739	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DG	0	20:30:04.844	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+OS	0	20:30:04.845	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NP	0	20:30:04.845	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+OJ	0	20:30:04.849	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MG	0	20:30:04.849	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CH	0	20:30:04.955	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DE	0	20:30:04.955	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+DI	0	20:30:05.065	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+LQ	0	20:30:05.065	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KG	0	20:30:05.065	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+HK	0	20:30:05.065	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+NF	0	20:30:05.069	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PK	0	20:30:05.069	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OE	0	20:30:05.176	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PH	0	20:30:05.176	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+JP	0	20:30:05.284	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+LM	0	20:30:05.284	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+HM	0	20:30:05.392	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+KI	0	20:30:05.392	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HO	0	20:30:05.392	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+JN	0	20:30:05.392	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+FR	0	20:30:05.392	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+GL	0	20:30:05.402	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IQ	0	20:30:05.402	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PD	0	20:30:05.509	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+CR	0	20:30:05.509	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IQ	0	20:30:05.509	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+CM	0	20:30:05.514	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IP	0	20:30:05.514	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+EK	0	20:30:05.626	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FF	0	20:30:05.626	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+MK	0	20:30:05.734	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+OQ	0	20:30:05.734	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+LG	0	20:30:05.734	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+LD	0	20:30:05.734	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+QF	0	20:30:05.738	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OK	0	20:30:05.738	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+ND	0	20:30:05.854	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+IH	0	20:30:05.854	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+NP	0	20:30:05.958	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+PM	0	20:30:05.958	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+PM	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+DI	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CO	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+IN	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+NQ	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+JS	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F03_injected_fault_matrix ok=1
+FM	0	20:30:06.059	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F04_invalid_static_denies_fresh ok=1
+PD	0	20:30:06.063	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NI	0	20:30:06.063	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+JR	0	20:30:06.171	AR02SubMutReconfirm	AR02SubMutReconfirm|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JE	0	20:30:06.171	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+OK	0	20:30:06.171	AR02SubMutReconfirm	AR02SubMutReconfirm|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+HI	0	20:30:06.171	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F04_commit_barrier_atomic ok=1
+QE	0	20:30:06.174	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QH	0	20:30:06.174	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OG	0	20:30:06.286	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+NJ	0	20:30:06.286	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+FK	0	20:30:06.390	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+JF	0	20:30:06.390	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+RH	0	20:30:06.497	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+IH	0	20:30:06.497	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+JK	0	20:30:06.497	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+LN	0	20:30:06.497	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+ER	0	20:30:06.497	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_ownership_peer_reads ok=1
+DI	0	20:30:06.501	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+HD	0	20:30:06.501	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=16 owners=1 reason=new_cand
+MJ	0	20:30:06.614	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+RG	0	20:30:06.614	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=17 owners=1 reason=new_cand
+GO	0	20:30:06.721	AR02SubMutReconfirm	AR02SubMutReconfirm|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+OR	0	20:30:06.721	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=18 owners=1 reason=new_cand
+GL	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=16 h1=17 h2=18
+CM	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+HO	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+RR	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+OF	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_typed_change_j20_to_j205 ok=1
+GM	0	20:30:06.828	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=2 reason=reuse_cand
+CO	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=4 handle=11 owners=2 reason=reuse_cand
+EJ	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=4 handle=12 owners=2 reason=reuse_cand
+FD	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=f05 phase=1500 slot=1 gen=4 p=4 h0=10 h1=11 h2=12
+LE	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=16 owners=0 ack=1 reason=retire_old
+EH	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=3 handle=17 owners=0 ack=1 reason=retire_old
+II	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=3 handle=18 owners=0 ack=1 reason=retire_old
+JN	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_ledger_aba_no_renew ok=1
+RG	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_ledger_dir_change_no_renew ok=1
+LI	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_ledger_slot_tf_independent ok=1
+RN	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+MH	0	20:30:06.829	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+CI	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+GK	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+IE	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+NE	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+DI	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+RK	0	20:30:06.830	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+HH	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+PM	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+FL	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+GL	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK F05_ledger_capacity_fail_closed ok=1
+FQ	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+GP	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+KS	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+ML	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reg phase=1500 slot=1 tf=1 gen=4 handle=10 owners=1 reason=drop
+JM	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reg phase=1500 slot=1 tf=5 gen=4 handle=11 owners=1 reason=drop
+PN	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|KEEP run=reg phase=1500 slot=1 tf=15 gen=4 handle=12 owners=1 reason=drop
+OS	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+FQ	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+RS	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+CH	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|CHECK logical_and_native_balance ok=1
+NM	0	20:30:06.831	AR02SubMutReconfirm	AR02SubMutReconfirm|END mode=MUT_RECONFIRM rows=0 checks=25 failures=1 acquired=61 kept=15 released=46 acks=46 rejected_acks=0
+CH	0	20:31:02.872	AR02SubMutAuth	AR02SubMutAuth|BEGIN mode=MUT_AUTH symbol=EAX_SYN_AR02_70102 mutant=3 capture90=0
+GF	0	20:31:02.873	AR02SubMutAuth	AR02SubMutAuth|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+RO	0	20:31:02.873	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+QQ	0	20:31:02.981	AR02SubMutAuth	AR02SubMutAuth|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+CN	0	20:31:02.981	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+KS	0	20:31:03.088	AR02SubMutAuth	AR02SubMutAuth|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+FN	0	20:31:03.088	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+DR	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+CO	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|CHECK setup_peer_macd ok=1
+QE	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+JE	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+DE	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+KH	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+GI	0	20:31:03.189	AR02SubMutAuth	AR02SubMutAuth|CHECK setup_active_macd ok=1
+MR	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|CHECK F01_pre_baseline_rejected ok=1
+HM	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|CHECK F01_equal_baseline_rejected ok=1
+KG	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|CHECK F01_post_baseline_once ok=1
+KP	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+RG	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+NE	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+DJ	0	20:31:03.190	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+OE	0	20:31:03.191	AR02SubMutAuth	AR02SubMutAuth|CHECK F01_restart_reinit_baseline ok=1
+CR	0	20:31:03.191	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+NR	0	20:31:03.191	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+FP	0	20:31:03.191	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+NN	0	20:31:03.200	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JP	0	20:31:03.200	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+QL	0	20:31:03.308	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+DK	0	20:31:03.309	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QJ	0	20:31:03.309	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+FG	0	20:31:03.330	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RH	0	20:31:03.330	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CF	0	20:31:03.337	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+NI	0	20:31:03.337	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+ED	0	20:31:03.438	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+QR	0	20:31:03.438	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HS	0	20:31:03.438	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+KR	0	20:31:03.438	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+NN	0	20:31:03.446	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JP	0	20:31:03.446	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KM	0	20:31:03.551	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FQ	0	20:31:03.551	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+QO	0	20:31:03.655	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+ME	0	20:31:03.655	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+DN	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+MJ	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DJ	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+LH	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+HJ	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+EH	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|CHECK F02_failed_replace_preserves ok=1
+RS	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=1
+IF	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+DD	0	20:31:03.762	AR02SubMutAuth	AR02SubMutAuth|CHECK F02_reconfirm_unready_blocks ok=1
+QI	0	20:31:03.763	AR02SubMutAuth	AR02SubMutAuth|CHECK F02_reconfirm_reprobe_restores ok=1
+PQ	2	20:31:03.763	AR02SubMutAuth	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+OD	0	20:31:03.763	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+GJ	0	20:31:03.763	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_missing_provider ok=1
+HR	2	20:31:03.763	AR02SubMutAuth	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+MH	0	20:31:03.763	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+HK	0	20:31:03.763	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_oninit_builtin ok=1
+DL	0	20:31:03.764	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+JM	0	20:31:03.764	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+JM	0	20:31:03.871	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+RI	0	20:31:03.871	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+IG	0	20:31:03.871	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_copybuffer_short ok=1
+IM	0	20:31:03.871	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+EM	0	20:31:03.871	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_wrong_closed_bar ok=1
+JH	0	20:31:03.872	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+KI	0	20:31:03.872	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+MH	0	20:31:03.980	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+RH	0	20:31:03.980	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_wrong_marker ok=1
+RR	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+KL	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+IO	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JO	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_genuine_bc_probe_logged ok=1
+EF	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+FI	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+HK	0	20:31:03.983	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+LE	0	20:31:03.984	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+QR	0	20:31:03.984	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+CO	0	20:31:03.988	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IS	0	20:31:03.988	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DN	0	20:31:04.095	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+MK	0	20:31:04.095	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DJ	0	20:31:04.095	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+CG	0	20:31:04.097	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IK	0	20:31:04.097	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+NG	0	20:31:04.207	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+MK	0	20:31:04.207	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+ID	0	20:31:04.314	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+QR	0	20:31:04.314	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+RS	0	20:31:04.314	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OQ	0	20:31:04.314	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+DL	0	20:31:04.319	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JR	0	20:31:04.319	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CP	0	20:31:04.420	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+MI	0	20:31:04.420	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+RO	0	20:31:04.420	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+NR	0	20:31:04.425	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DI	0	20:31:04.425	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+IE	0	20:31:04.530	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FI	0	20:31:04.530	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+CJ	0	20:31:04.637	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+CG	0	20:31:04.637	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HD	0	20:31:04.637	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+ED	0	20:31:04.637	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+CH	0	20:31:04.642	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MF	0	20:31:04.642	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LH	0	20:31:04.753	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+OF	0	20:31:04.753	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+JK	0	20:31:04.864	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+HE	0	20:31:04.864	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+PD	0	20:31:04.965	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+QR	0	20:31:04.965	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+RS	0	20:31:04.965	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DP	0	20:31:04.965	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+JQ	0	20:31:04.965	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+IL	0	20:31:04.967	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CR	0	20:31:04.967	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PP	0	20:31:05.074	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+DN	0	20:31:05.075	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DN	0	20:31:05.075	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+OR	0	20:31:05.078	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MH	0	20:31:05.078	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CR	0	20:31:05.193	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DH	0	20:31:05.193	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+GM	0	20:31:05.294	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+MD	0	20:31:05.294	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NE	0	20:31:05.294	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+DD	0	20:31:05.294	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+PI	0	20:31:05.299	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NE	0	20:31:05.299	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+RI	0	20:31:05.415	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+QE	0	20:31:05.415	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+RK	0	20:31:05.519	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+PE	0	20:31:05.519	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+MD	0	20:31:05.626	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+DS	0	20:31:05.626	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GP	0	20:31:05.626	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+IR	0	20:31:05.626	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+DG	0	20:31:05.626	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+OM	0	20:31:05.629	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IQ	0	20:31:05.629	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+HQ	0	20:31:05.730	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+HO	0	20:31:05.730	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IM	0	20:31:05.730	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+HS	0	20:31:05.734	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JO	0	20:31:05.734	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MS	0	20:31:05.843	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JO	0	20:31:05.843	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+EL	0	20:31:05.951	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+QE	0	20:31:05.951	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NJ	0	20:31:05.951	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+MJ	0	20:31:05.951	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+MF	0	20:31:05.957	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CD	0	20:31:05.957	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KF	0	20:31:06.064	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PD	0	20:31:06.064	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+OE	0	20:31:06.175	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+QG	0	20:31:06.175	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+MJ	0	20:31:06.283	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+NP	0	20:31:06.283	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MQ	0	20:31:06.283	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OE	0	20:31:06.283	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+OF	0	20:31:06.283	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+PJ	0	20:31:06.287	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NP	0	20:31:06.287	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+KD	0	20:31:06.388	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+LL	0	20:31:06.388	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+NL	0	20:31:06.388	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+DQ	0	20:31:06.395	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FM	0	20:31:06.395	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MQ	0	20:31:06.499	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JN	0	20:31:06.499	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+HM	0	20:31:06.607	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+JK	0	20:31:06.607	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IH	0	20:31:06.607	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+MI	0	20:31:06.607	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+MD	0	20:31:06.611	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OJ	0	20:31:06.611	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MD	0	20:31:06.723	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+NJ	0	20:31:06.723	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+OD	0	20:31:06.827	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+QH	0	20:31:06.827	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+NK	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+FF	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QG	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OG	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+PD	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+HG	0	20:31:06.935	AR02SubMutAuth	AR02SubMutAuth|CHECK F03_injected_fault_matrix ok=1
+JR	0	20:31:06.936	AR02SubMutAuth	AR02SubMutAuth|CHECK F04_invalid_static_denies_fresh ok=0
+ER	0	20:31:06.939	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KI	0	20:31:06.939	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FS	0	20:31:07.047	AR02SubMutAuth	AR02SubMutAuth|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JG	0	20:31:07.047	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CG	0	20:31:07.047	AR02SubMutAuth	AR02SubMutAuth|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+PE	0	20:31:07.047	AR02SubMutAuth	AR02SubMutAuth|CHECK F04_commit_barrier_atomic ok=1
+NO	0	20:31:07.052	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JS	0	20:31:07.052	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LN	0	20:31:07.155	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+EP	0	20:31:07.155	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+MN	0	20:31:07.267	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+ER	0	20:31:07.267	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+PO	0	20:31:07.374	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+KK	0	20:31:07.374	AR02SubMutAuth	AR02SubMutAuth|KEEP run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+PK	0	20:31:07.374	AR02SubMutAuth	AR02SubMutAuth|KEEP run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+RH	0	20:31:07.374	AR02SubMutAuth	AR02SubMutAuth|KEEP run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+DE	0	20:31:07.375	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_ownership_peer_reads ok=1
+EE	0	20:31:07.380	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+MI	0	20:31:07.380	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=16 owners=1 reason=new_cand
+JD	0	20:31:07.486	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+QN	0	20:31:07.486	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=17 owners=1 reason=new_cand
+LP	0	20:31:07.599	AR02SubMutAuth	AR02SubMutAuth|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+PL	0	20:31:07.599	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=18 owners=1 reason=new_cand
+OP	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=16 h1=17 h2=18
+OP	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+PQ	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+NQ	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+OF	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_typed_change_j20_to_j205 ok=1
+KR	0	20:31:07.699	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=2 reason=reuse_cand
+CR	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=4 handle=11 owners=2 reason=reuse_cand
+IN	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=4 handle=12 owners=2 reason=reuse_cand
+FS	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=f05 phase=1500 slot=1 gen=4 p=4 h0=10 h1=11 h2=12
+HO	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=16 owners=0 ack=1 reason=retire_old
+EP	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=3 handle=17 owners=0 ack=1 reason=retire_old
+ER	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=3 handle=18 owners=0 ack=1 reason=retire_old
+RQ	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_ledger_aba_no_renew ok=1
+FR	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_ledger_dir_change_no_renew ok=1
+DD	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_ledger_slot_tf_independent ok=1
+NH	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+EH	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+GJ	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+OE	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+MF	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+NQ	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+HS	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+RQ	0	20:31:07.700	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+LP	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+PD	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+JI	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+GP	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|CHECK F05_ledger_capacity_fail_closed ok=1
+RR	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+GS	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+OP	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+ML	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reg phase=1500 slot=1 tf=1 gen=4 handle=10 owners=1 reason=drop
+NO	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reg phase=1500 slot=1 tf=5 gen=4 handle=11 owners=1 reason=drop
+HM	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|KEEP run=reg phase=1500 slot=1 tf=15 gen=4 handle=12 owners=1 reason=drop
+KO	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+NO	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+FL	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+CP	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|CHECK logical_and_native_balance ok=1
+EH	0	20:31:07.701	AR02SubMutAuth	AR02SubMutAuth|END mode=MUT_AUTH rows=0 checks=25 failures=1 acquired=61 kept=15 released=46 acks=46 rejected_acks=0
+EH	0	20:32:05.075	AR02SubMutReadiness	AR02SubMutReadiness|BEGIN mode=MUT_READINESS symbol=EAX_SYN_AR02_70102 mutant=4 capture90=0
+II	0	20:32:05.075	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+DG	0	20:32:05.075	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+JN	0	20:32:05.184	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+PP	0	20:32:05.184	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+RO	0	20:32:05.291	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+CR	0	20:32:05.291	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+RL	0	20:32:05.391	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+MN	0	20:32:05.391	AR02SubMutReadiness	AR02SubMutReadiness|CHECK setup_peer_macd ok=1
+KE	0	20:32:05.391	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+QG	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+OR	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+LL	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+DN	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|CHECK setup_active_macd ok=1
+NI	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F01_pre_baseline_rejected ok=1
+CE	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F01_equal_baseline_rejected ok=1
+LN	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F01_post_baseline_once ok=1
+HN	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+IL	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+QR	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+CH	0	20:32:05.392	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+DE	0	20:32:05.393	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F01_restart_reinit_baseline ok=1
+LM	0	20:32:05.393	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+QL	0	20:32:05.393	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+ML	0	20:32:05.393	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+KS	0	20:32:05.396	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CO	0	20:32:05.396	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+ME	0	20:32:05.496	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=0
+PO	0	20:32:05.500	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+ER	0	20:32:05.500	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+GR	0	20:32:05.612	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GO	0	20:32:05.612	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+CP	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f02 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+LP	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f02 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+CR	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f02 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+IF	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f02 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+CD	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=0
+PR	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=0
+ES	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F02_failed_replace_preserves ok=0
+CE	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=1 p=4 gen=3 handle=10 owners=2 reason=reuse_cand
+HG	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=5 p=4 gen=3 handle=11 owners=2 reason=reuse_cand
+JM	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=0
+JI	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f02 phase=1500 slot=1 tf=15 p=4 gen=3 handle=12 owners=2 reason=reuse_cand
+EK	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f02 phase=1500 slot=1 gen=3 p=4 h0=10 h1=11 h2=12
+NH	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+EK	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+GN	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+PP	0	20:32:05.720	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F02_reconfirm_unready_blocks ok=0
+MS	0	20:32:05.721	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F02_reconfirm_reprobe_restores ok=0
+CG	2	20:32:05.721	AR02SubMutReadiness	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+RL	0	20:32:05.721	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+NS	0	20:32:05.721	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_missing_provider ok=1
+IK	2	20:32:05.721	AR02SubMutReadiness	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+NG	0	20:32:05.721	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+ON	0	20:32:05.721	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_oninit_builtin ok=1
+ON	0	20:32:05.722	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+EL	0	20:32:05.722	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+PM	0	20:32:05.829	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+LN	0	20:32:05.829	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+GD	0	20:32:05.829	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_copybuffer_short ok=1
+OI	0	20:32:05.829	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+KH	0	20:32:05.829	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_wrong_closed_bar ok=1
+QR	0	20:32:05.830	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+DQ	0	20:32:05.830	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+QQ	0	20:32:05.939	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=0
+NN	0	20:32:05.939	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_wrong_marker ok=0
+LO	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+QO	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+GQ	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+LH	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_genuine_bc_probe_logged ok=1
+CF	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+DH	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+JI	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+CQ	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+PD	0	20:32:05.946	AR02SubMutReadiness	AR02SubMutReadiness|ABORT run=f03inj phase=1500 slot=1 gen=3 tf_index=0 fault=1 class=INJECTED
+EF	0	20:32:05.954	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+EK	0	20:32:05.954	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=4 handle=13 owners=1 reason=new_cand
+KE	0	20:32:06.064	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+DQ	0	20:32:06.064	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=abort
+MF	0	20:32:06.064	AR02SubMutReadiness	AR02SubMutReadiness|ABORT run=f03inj phase=1500 slot=1 gen=3 tf_index=1 fault=1 class=INJECTED
+NH	0	20:32:06.071	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NE	0	20:32:06.071	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=4 handle=13 owners=1 reason=new_cand
+GF	0	20:32:06.177	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FK	0	20:32:06.177	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=4 handle=14 owners=1 reason=new_cand
+DF	0	20:32:06.277	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JF	0	20:32:06.277	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=abort
+ID	0	20:32:06.277	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=3 handle=14 owners=0 ack=1 reason=abort
+HK	0	20:32:06.277	AR02SubMutReadiness	AR02SubMutReadiness|ABORT run=f03inj phase=1500 slot=1 gen=3 tf_index=2 fault=1 class=INJECTED
+CG	0	20:32:06.283	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CJ	0	20:32:06.283	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=4 handle=13 owners=1 reason=new_cand
+GJ	0	20:32:06.392	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=0
+NH	0	20:32:06.398	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+OE	0	20:32:06.398	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=4 handle=14 owners=1 reason=new_cand
+EE	0	20:32:06.503	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+EH	0	20:32:06.503	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=4 handle=15 owners=1 reason=new_cand
+JG	0	20:32:06.612	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f03inj phase=1500 slot=1 gen=4 p=2 h0=13 h1=14 h2=15
+OE	0	20:32:06.612	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f03inj phase=1500 slot=1 tf=1 gen=3 handle=10 owners=1 reason=retire_old
+RS	0	20:32:06.612	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f03inj phase=1500 slot=1 tf=5 gen=3 handle=11 owners=1 reason=retire_old
+JQ	0	20:32:06.612	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f03inj phase=1500 slot=1 tf=15 gen=3 handle=12 owners=1 reason=retire_old
+LN	0	20:32:06.612	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=0
+HH	0	20:32:06.613	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=0
+HG	0	20:32:06.613	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=0
+QP	0	20:32:06.613	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=0
+HN	0	20:32:06.613	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=0
+JJ	0	20:32:06.614	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=0
+RR	0	20:32:06.614	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=0
+KL	0	20:32:06.614	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=0
+KJ	0	20:32:06.614	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=0
+LE	0	20:32:06.614	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=0
+CS	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=0
+QL	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F03_injected_fault_matrix ok=0
+GD	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f04 phase=1500 slot=1 tf=1 p=4 gen=5 handle=10 owners=2 reason=reuse_cand
+DF	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f04 phase=1500 slot=1 tf=5 p=4 gen=5 handle=11 owners=2 reason=reuse_cand
+FS	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f04 phase=1500 slot=1 tf=15 p=4 gen=5 handle=12 owners=2 reason=reuse_cand
+IM	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f04 phase=1500 slot=1 gen=5 p=4 h0=10 h1=11 h2=12
+RN	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f04 phase=1500 slot=1 tf=1 gen=4 handle=13 owners=0 ack=1 reason=retire_old
+IQ	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f04 phase=1500 slot=1 tf=5 gen=4 handle=14 owners=0 ack=1 reason=retire_old
+CP	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f04 phase=1500 slot=1 tf=15 gen=4 handle=15 owners=0 ack=1 reason=retire_old
+PF	0	20:32:06.615	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F04_invalid_static_denies_fresh ok=1
+OM	0	20:32:06.620	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MP	0	20:32:06.620	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=6 handle=13 owners=1 reason=new_cand
+HK	0	20:32:06.720	AR02SubMutReadiness	AR02SubMutReadiness|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+PM	0	20:32:06.720	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=5 handle=13 owners=0 ack=1 reason=abort
+MR	0	20:32:06.720	AR02SubMutReadiness	AR02SubMutReadiness|ABORT run=f04bar phase=1500 slot=1 gen=5 tf_index=1 fault=1 class=INJECTED
+JP	0	20:32:06.720	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F04_commit_barrier_atomic ok=1
+PL	0	20:32:06.724	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+LQ	0	20:32:06.724	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=6 handle=13 owners=1 reason=new_cand
+EN	0	20:32:06.828	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DS	0	20:32:06.828	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=6 handle=14 owners=1 reason=new_cand
+GL	0	20:32:06.940	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+CQ	0	20:32:06.940	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=6 handle=15 owners=1 reason=new_cand
+OS	0	20:32:07.048	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f05 phase=1500 slot=1 gen=6 p=2 h0=13 h1=14 h2=15
+HQ	0	20:32:07.048	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f05 phase=1500 slot=1 tf=1 gen=5 handle=10 owners=1 reason=retire_old
+GP	0	20:32:07.048	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f05 phase=1500 slot=1 tf=5 gen=5 handle=11 owners=1 reason=retire_old
+MQ	0	20:32:07.048	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=f05 phase=1500 slot=1 tf=15 gen=5 handle=12 owners=1 reason=retire_old
+KK	0	20:32:07.049	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_ownership_peer_reads ok=1
+EP	0	20:32:07.053	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+EM	0	20:32:07.053	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=7 handle=16 owners=1 reason=new_cand
+QQ	0	20:32:07.161	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+RL	0	20:32:07.161	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=7 handle=17 owners=1 reason=new_cand
+EP	0	20:32:07.267	AR02SubMutReadiness	AR02SubMutReadiness|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+MM	0	20:32:07.267	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=7 handle=18 owners=1 reason=new_cand
+EG	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f05 phase=1500 slot=1 gen=7 p=3 h0=16 h1=17 h2=18
+ID	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=6 handle=13 owners=0 ack=1 reason=retire_old
+RF	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=6 handle=14 owners=0 ack=1 reason=retire_old
+LK	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=6 handle=15 owners=0 ack=1 reason=retire_old
+QI	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_typed_change_j20_to_j205 ok=1
+QJ	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=8 handle=10 owners=2 reason=reuse_cand
+ND	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=8 handle=11 owners=2 reason=reuse_cand
+LE	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=8 handle=12 owners=2 reason=reuse_cand
+OO	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=f05 phase=1500 slot=1 gen=8 p=4 h0=10 h1=11 h2=12
+QL	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=7 handle=16 owners=0 ack=1 reason=retire_old
+DO	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=7 handle=17 owners=0 ack=1 reason=retire_old
+DR	0	20:32:07.375	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=7 handle=18 owners=0 ack=1 reason=retire_old
+JG	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_ledger_aba_no_renew ok=1
+RP	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_ledger_dir_change_no_renew ok=1
+HP	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_ledger_slot_tf_independent ok=1
+RE	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+MG	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+KR	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+KL	0	20:32:07.376	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+NL	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+IL	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+ON	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+IL	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+LQ	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+HD	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+NK	0	20:32:07.377	AR02SubMutReadiness	AR02SubMutReadiness|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+RE	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|CHECK F05_ledger_capacity_fail_closed ok=1
+CN	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+FI	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+FK	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+PD	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reg phase=1500 slot=1 tf=1 gen=8 handle=10 owners=1 reason=drop
+CD	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reg phase=1500 slot=1 tf=5 gen=8 handle=11 owners=1 reason=drop
+MF	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|KEEP run=reg phase=1500 slot=1 tf=15 gen=8 handle=12 owners=1 reason=drop
+ND	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+CJ	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+KJ	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+JQ	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|CHECK logical_and_native_balance ok=1
+QE	0	20:32:07.378	AR02SubMutReadiness	AR02SubMutReadiness|END mode=MUT_READINESS rows=0 checks=25 failures=5 acquired=43 kept=21 released=22 acks=22 rejected_acks=0
+KR	0	20:33:06.200	AR02SubMutCommit	AR02SubMutCommit|BEGIN mode=MUT_COMMIT symbol=EAX_SYN_AR02_70102 mutant=5 capture90=0
+QN	0	20:33:06.200	AR02SubMutCommit	AR02SubMutCommit|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+LG	0	20:33:06.200	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+GN	0	20:33:06.309	AR02SubMutCommit	AR02SubMutCommit|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+IG	0	20:33:06.309	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+QM	0	20:33:06.416	AR02SubMutCommit	AR02SubMutCommit|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+PD	0	20:33:06.416	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+FO	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+EJ	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|CHECK setup_peer_macd ok=1
+GH	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+PJ	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+NH	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+IK	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+EG	0	20:33:06.517	AR02SubMutCommit	AR02SubMutCommit|CHECK setup_active_macd ok=1
+FQ	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|CHECK F01_pre_baseline_rejected ok=1
+GL	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|CHECK F01_equal_baseline_rejected ok=1
+DG	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|CHECK F01_post_baseline_once ok=1
+HQ	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+IG	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+QF	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+GK	0	20:33:06.518	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+PG	0	20:33:06.519	AR02SubMutCommit	AR02SubMutCommit|CHECK F01_restart_reinit_baseline ok=1
+LO	0	20:33:06.519	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+QO	0	20:33:06.519	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+ML	0	20:33:06.519	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+LR	0	20:33:06.522	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PL	0	20:33:06.522	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+JS	0	20:33:06.623	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+DP	0	20:33:06.623	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+IP	0	20:33:06.623	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+FM	0	20:33:06.625	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JQ	0	20:33:06.625	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MM	0	20:33:06.738	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+LQ	0	20:33:06.738	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IL	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+MK	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+LD	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OD	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+FD	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+FG	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|CHECK F02_failed_replace_preserves ok=0
+PI	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f02 phase=1500 slot=1 tf=1 p=4 gen=2 handle=10 owners=3 reason=reuse_cand
+OH	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f02 phase=1500 slot=1 tf=5 p=4 gen=2 handle=11 owners=3 reason=reuse_cand
+FF	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=1
+EL	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f02 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=2 reason=abort
+DL	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f02 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=2 reason=abort
+IL	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+HO	0	20:33:06.846	AR02SubMutCommit	AR02SubMutCommit|CHECK F02_reconfirm_unready_blocks ok=1
+IS	0	20:33:06.847	AR02SubMutCommit	AR02SubMutCommit|CHECK F02_reconfirm_reprobe_restores ok=1
+CI	2	20:33:06.847	AR02SubMutCommit	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+CO	0	20:33:06.847	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+GE	0	20:33:06.847	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_missing_provider ok=1
+CK	2	20:33:06.847	AR02SubMutCommit	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+IP	0	20:33:06.847	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+HR	0	20:33:06.847	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_oninit_builtin ok=1
+HK	0	20:33:06.848	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+JG	0	20:33:06.848	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+IK	0	20:33:06.956	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+IG	0	20:33:06.956	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+JL	0	20:33:06.956	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_copybuffer_short ok=1
+NQ	0	20:33:06.956	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+FQ	0	20:33:06.956	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_wrong_closed_bar ok=1
+CK	0	20:33:06.957	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+NF	0	20:33:06.957	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+NJ	0	20:33:07.066	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+MJ	0	20:33:07.066	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_wrong_marker ok=1
+ML	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+DM	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+JO	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+QO	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_genuine_bc_probe_logged ok=1
+FF	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+QH	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+GH	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+JS	0	20:33:07.069	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+OG	0	20:33:07.070	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+HJ	0	20:33:07.073	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JP	0	20:33:07.073	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LJ	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+QO	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+DL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+CL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+FL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+FL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+FL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+EL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+EL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+EL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+HL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+HL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+HL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+GL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+GL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+GL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+JN	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|CHECK F03_injected_fault_matrix ok=0
+RG	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04 phase=1500 slot=1 tf=1 p=4 gen=2 handle=10 owners=3 reason=reuse_cand
+IF	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04 phase=1500 slot=1 tf=5 p=4 gen=2 handle=11 owners=3 reason=reuse_cand
+CR	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04 phase=1500 slot=1 tf=15 p=4 gen=2 handle=12 owners=3 reason=reuse_cand
+KL	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=f04 phase=1500 slot=1 gen=2 p=4 h0=10 h1=11 h2=12
+DM	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=2 reason=retire_old
+OM	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=2 reason=retire_old
+IO	0	20:33:07.175	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=2 reason=retire_old
+DM	0	20:33:07.176	AR02SubMutCommit	AR02SubMutCommit|CHECK F04_invalid_static_denies_fresh ok=1
+NE	0	20:33:07.180	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KK	0	20:33:07.180	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=3 handle=13 owners=1 reason=new_cand
+LE	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+IP	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=abort
+LF	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|ABORT run=f04bar phase=1500 slot=1 gen=2 tf_index=1 fault=1 class=INJECTED
+QD	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|CHECK F04_commit_barrier_atomic ok=0
+RM	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=4 gen=3 handle=10 owners=3 reason=reuse_cand
+CS	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04bar phase=1500 slot=1 tf=5 p=4 gen=3 handle=11 owners=3 reason=reuse_cand
+GR	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f04bar phase=1500 slot=1 tf=15 p=4 gen=3 handle=12 owners=3 reason=reuse_cand
+QI	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=f04bar phase=1500 slot=1 gen=3 p=4 h0=10 h1=11 h2=12
+NM	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04bar phase=1500 slot=1 tf=1 gen=2 handle=10 owners=2 reason=retire_old
+OJ	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04bar phase=1500 slot=1 tf=5 gen=2 handle=11 owners=2 reason=retire_old
+KH	0	20:33:07.281	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f04bar phase=1500 slot=1 tf=15 gen=2 handle=12 owners=2 reason=retire_old
+PF	0	20:33:07.296	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RH	0	20:33:07.296	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=4 handle=13 owners=1 reason=new_cand
+KF	0	20:33:07.408	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PH	0	20:33:07.408	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=4 handle=14 owners=1 reason=new_cand
+IE	0	20:33:07.517	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GK	0	20:33:07.517	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=4 handle=15 owners=1 reason=new_cand
+OD	0	20:33:07.627	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=f05 phase=1500 slot=1 gen=4 p=2 h0=13 h1=14 h2=15
+KD	0	20:33:07.627	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old
+IG	0	20:33:07.627	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f05 phase=1500 slot=1 tf=5 gen=3 handle=11 owners=1 reason=retire_old
+OD	0	20:33:07.627	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f05 phase=1500 slot=1 tf=15 gen=3 handle=12 owners=1 reason=retire_old
+KH	0	20:33:07.627	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_ownership_peer_reads ok=0
+RR	0	20:33:07.631	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+OL	0	20:33:07.631	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=5 handle=13 owners=1 reason=new_cand
+PR	0	20:33:07.736	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+NL	0	20:33:07.736	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=5 handle=16 owners=1 reason=new_cand
+HQ	0	20:33:07.847	AR02SubMutCommit	AR02SubMutCommit|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+CO	0	20:33:07.847	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=5 handle=17 owners=1 reason=new_cand
+PP	0	20:33:07.954	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=f05 phase=1500 slot=1 gen=5 p=3 h0=13 h1=16 h2=17
+QQ	0	20:33:07.954	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=4 handle=13 owners=0 ack=1 reason=retire_old
+JR	0	20:33:07.954	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=4 handle=14 owners=0 ack=1 reason=retire_old
+LG	0	20:33:07.954	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=4 handle=15 owners=0 ack=1 reason=retire_old
+DD	0	20:33:07.954	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_typed_change_j20_to_j205 ok=0
+QL	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=6 handle=10 owners=3 reason=reuse_cand
+QO	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=6 handle=11 owners=2 reason=reuse_cand
+CJ	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=6 handle=12 owners=2 reason=reuse_cand
+PG	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=f05 phase=1500 slot=1 gen=6 p=4 h0=10 h1=11 h2=12
+GR	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=f05 phase=1500 slot=1 tf=1 gen=5 handle=10 owners=2 reason=retire_old
+ND	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=5 handle=16 owners=0 ack=1 reason=retire_old
+DF	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=5 handle=17 owners=0 ack=1 reason=retire_old
+HD	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_ledger_aba_no_renew ok=1
+DM	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_ledger_dir_change_no_renew ok=1
+RR	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_ledger_slot_tf_independent ok=1
+DF	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+KG	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+QS	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+EM	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+ON	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+HN	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+FM	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+PH	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+QN	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+IO	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+OL	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+NL	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|CHECK F05_ledger_capacity_fail_closed ok=1
+KF	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+RF	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+NE	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+JN	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reg phase=1500 slot=1 tf=1 gen=6 handle=10 owners=1 reason=drop
+QI	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reg phase=1500 slot=1 tf=5 gen=6 handle=11 owners=1 reason=drop
+KJ	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|KEEP run=reg phase=1500 slot=1 tf=15 gen=6 handle=12 owners=1 reason=drop
+FH	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+GO	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+CM	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+NS	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|CHECK logical_and_native_balance ok=1
+QH	0	20:33:07.955	AR02SubMutCommit	AR02SubMutCommit|END mode=MUT_COMMIT rows=0 checks=25 failures=5 acquired=40 kept=23 released=17 acks=17 rejected_acks=0
+QO	0	20:34:07.018	AR02SubMutOwner	AR02SubMutOwner|BEGIN mode=MUT_OWNERSHIP symbol=EAX_SYN_AR02_70102 mutant=6 capture90=0
+IN	0	20:34:07.019	AR02SubMutOwner	AR02SubMutOwner|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+PG	0	20:34:07.019	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+LI	0	20:34:07.126	AR02SubMutOwner	AR02SubMutOwner|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+RF	0	20:34:07.126	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+FJ	0	20:34:07.235	AR02SubMutOwner	AR02SubMutOwner|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+GE	0	20:34:07.235	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+JI	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+EH	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|CHECK setup_peer_macd ok=1
+CN	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+HO	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+JK	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+IF	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+QS	0	20:34:07.342	AR02SubMutOwner	AR02SubMutOwner|CHECK setup_active_macd ok=1
+HM	0	20:34:07.343	AR02SubMutOwner	AR02SubMutOwner|CHECK F01_pre_baseline_rejected ok=1
+QH	0	20:34:07.343	AR02SubMutOwner	AR02SubMutOwner|CHECK F01_equal_baseline_rejected ok=1
+RK	0	20:34:07.343	AR02SubMutOwner	AR02SubMutOwner|CHECK F01_post_baseline_once ok=1
+RM	0	20:34:07.343	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+JS	0	20:34:07.344	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+FQ	0	20:34:07.344	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+PN	0	20:34:07.344	AR02SubMutOwner	AR02SubMutOwner|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+KP	0	20:34:07.345	AR02SubMutOwner	AR02SubMutOwner|CHECK F01_restart_reinit_baseline ok=1
+RP	0	20:34:07.345	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 ack=1 reason=drop
+MQ	0	20:34:07.345	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 ack=1 reason=drop
+KQ	0	20:34:07.345	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 ack=1 reason=drop
+RO	0	20:34:07.351	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GS	0	20:34:07.351	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+ON	0	20:34:07.452	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=10 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+QE	0	20:34:07.452	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+ID	0	20:34:07.452	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+RI	0	20:34:07.458	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OE	0	20:34:07.458	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+NH	0	20:34:07.562	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+LJ	0	20:34:07.562	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+OI	0	20:34:07.670	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+MN	0	20:34:07.670	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+NO	0	20:34:07.670	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+JN	0	20:34:07.670	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+HS	0	20:34:07.674	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QL	0	20:34:07.674	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+JR	0	20:34:07.784	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+PL	0	20:34:07.784	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+JQ	0	20:34:07.893	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+CO	0	20:34:07.893	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+JS	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=12 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+GP	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+HQ	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+NR	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=abort
+OS	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+QQ	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|CHECK F02_failed_replace_preserves ok=0
+ED	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+CG	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|CHECK F02_reconfirm_unready_blocks ok=1
+GI	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=0 class=INJECTED
+LL	0	20:34:08.000	AR02SubMutOwner	AR02SubMutOwner|CHECK F02_reconfirm_reprobe_restores ok=0
+FQ	2	20:34:08.001	AR02SubMutOwner	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+PF	0	20:34:08.001	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+LL	0	20:34:08.001	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_missing_provider ok=1
+PN	2	20:34:08.001	AR02SubMutOwner	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+LK	0	20:34:08.001	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+IL	0	20:34:08.001	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_oninit_builtin ok=1
+IM	0	20:34:08.002	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+FM	0	20:34:08.002	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_f03_a
+CN	0	20:34:08.112	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=10 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+GH	0	20:34:08.112	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=10 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+MG	0	20:34:08.112	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_copybuffer_short ok=1
+DM	0	20:34:08.112	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=10 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+QM	0	20:34:08.112	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_wrong_closed_bar ok=1
+DO	0	20:34:08.113	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+NJ	0	20:34:08.113	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=11 owners=1 reason=new_f03_b
+QI	0	20:34:08.220	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=11 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+II	0	20:34:08.220	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_wrong_marker ok=1
+LQ	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+DR	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=12 owners=1 reason=new_f03_j
+NM	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=12 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+DM	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_genuine_bc_probe_logged ok=1
+FH	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=10 owners=0 ack=1 reason=f03_done
+OJ	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=11 owners=0 ack=1 reason=f03_done
+KN	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=12 owners=0 ack=1 reason=f03_done
+CR	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JF	0	20:34:08.224	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+GK	0	20:34:08.230	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DG	0	20:34:08.230	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+RJ	0	20:34:08.331	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JO	0	20:34:08.331	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+JM	0	20:34:08.331	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+DP	0	20:34:08.338	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GN	0	20:34:08.338	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+QP	0	20:34:08.447	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+MN	0	20:34:08.447	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+QS	0	20:34:08.548	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+DE	0	20:34:08.548	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+IJ	0	20:34:08.548	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+KJ	0	20:34:08.548	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+IG	0	20:34:08.553	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+FK	0	20:34:08.553	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+PH	0	20:34:08.654	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=10 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+FQ	0	20:34:08.654	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+HG	0	20:34:08.654	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+OJ	0	20:34:08.658	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HP	0	20:34:08.658	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+IJ	0	20:34:08.768	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+IP	0	20:34:08.768	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+CE	0	20:34:08.877	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+ML	0	20:34:08.877	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+DR	0	20:34:08.877	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+FR	0	20:34:08.877	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+QN	0	20:34:08.881	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JS	0	20:34:08.881	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+EO	0	20:34:08.984	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+ES	0	20:34:08.984	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+OL	0	20:34:09.096	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+HP	0	20:34:09.096	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+CS	0	20:34:09.204	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=12 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+RN	0	20:34:09.204	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+KO	0	20:34:09.204	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+GO	0	20:34:09.204	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=abort
+DL	0	20:34:09.204	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+NQ	0	20:34:09.210	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QM	0	20:34:09.210	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+LM	0	20:34:09.311	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=10 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+OH	0	20:34:09.311	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+RH	0	20:34:09.311	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+HE	0	20:34:09.317	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+CI	0	20:34:09.317	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+JE	0	20:34:09.430	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FI	0	20:34:09.430	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+MJ	0	20:34:09.531	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=11 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+IG	0	20:34:09.531	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+DD	0	20:34:09.531	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+QK	0	20:34:09.531	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+EI	0	20:34:09.538	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JE	0	20:34:09.538	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+HF	0	20:34:09.643	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DD	0	20:34:09.643	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+IE	0	20:34:09.755	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+RG	0	20:34:09.755	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+RJ	0	20:34:09.856	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=12 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+CQ	0	20:34:09.856	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+NF	0	20:34:09.856	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+ND	0	20:34:09.856	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=abort
+RE	0	20:34:09.856	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+QH	0	20:34:09.859	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RF	0	20:34:09.859	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+LD	0	20:34:09.967	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=10 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+DS	0	20:34:09.967	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+DQ	0	20:34:09.967	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+PL	0	20:34:09.971	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OR	0	20:34:09.971	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+JL	0	20:34:10.085	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+RR	0	20:34:10.085	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+LS	0	20:34:10.185	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=11 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+GN	0	20:34:10.186	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+RL	0	20:34:10.186	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+NL	0	20:34:10.186	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+QP	0	20:34:10.190	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JM	0	20:34:10.190	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+OQ	0	20:34:10.301	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+OM	0	20:34:10.301	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+RR	0	20:34:10.411	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+IN	0	20:34:10.411	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+GM	0	20:34:10.518	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=12 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+DH	0	20:34:10.518	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+II	0	20:34:10.518	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+EM	0	20:34:10.518	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=abort
+LM	0	20:34:10.518	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+CS	0	20:34:10.523	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HO	0	20:34:10.523	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+NN	0	20:34:10.623	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=10 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+QJ	0	20:34:10.623	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+RJ	0	20:34:10.623	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+RG	0	20:34:10.629	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QK	0	20:34:10.629	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+RG	0	20:34:10.739	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JJ	0	20:34:10.739	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+JI	0	20:34:10.846	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=11 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+FF	0	20:34:10.846	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+GG	0	20:34:10.846	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+PD	0	20:34:10.846	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+CH	0	20:34:10.848	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HF	0	20:34:10.848	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+GI	0	20:34:10.954	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+CE	0	20:34:10.954	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+LJ	0	20:34:11.067	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+CF	0	20:34:11.067	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+DE	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=12 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+PP	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+QQ	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=abort
+QE	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=abort
+GE	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+LD	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|CHECK F03_injected_fault_matrix ok=0
+HM	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f04 phase=1500 slot=1 gen=1 tf_index=0 fault=0 class=INJECTED
+RM	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f04 phase=1500 slot=1 gen=1 tf_index=0 fault=0 class=INJECTED
+LL	0	20:34:11.175	AR02SubMutOwner	AR02SubMutOwner|CHECK F04_invalid_static_denies_fresh ok=0
+OD	0	20:34:11.181	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HH	0	20:34:11.181	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+RD	0	20:34:11.281	AR02SubMutOwner	AR02SubMutOwner|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+KP	0	20:34:11.281	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=abort
+OF	0	20:34:11.281	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+PD	0	20:34:11.281	AR02SubMutOwner	AR02SubMutOwner|CHECK F04_commit_barrier_atomic ok=1
+KM	0	20:34:11.281	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=0 fault=0 class=INJECTED
+NO	0	20:34:11.294	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KS	0	20:34:11.294	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand
+HN	0	20:34:11.409	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+JP	0	20:34:11.409	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=11 owners=1 reason=new_cand
+EM	0	20:34:11.524	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+HS	0	20:34:11.524	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=12 owners=1 reason=new_cand
+PL	0	20:34:11.625	AR02SubMutOwner	AR02SubMutOwner|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=10 h1=11 h2=12
+FL	0	20:34:11.625	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old
+OM	0	20:34:11.625	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=retire_old
+KM	0	20:34:11.625	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=retire_old
+MO	0	20:34:11.625	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_ownership_peer_reads ok=0
+MK	0	20:34:11.629	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+KG	0	20:34:11.629	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=10 owners=1 reason=new_cand
+LJ	0	20:34:11.741	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+MD	0	20:34:11.741	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=11 owners=1 reason=new_cand
+MI	0	20:34:11.844	AR02SubMutOwner	AR02SubMutOwner|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+KG	0	20:34:11.844	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=12 owners=1 reason=new_cand
+FH	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=10 h1=11 h2=12
+QH	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=10 owners=0 ack=1 reason=retire_old
+PI	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=11 owners=0 ack=1 reason=retire_old
+HI	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=12 owners=0 ack=1 reason=retire_old
+CN	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_typed_change_j20_to_j205 ok=0
+KJ	0	20:34:11.951	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=3 reason=reuse_cand
+MD	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=10 owners=2 ack=0 reason=abort
+FD	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|ABORT run=f05 phase=1500 slot=1 gen=3 tf_index=0 fault=0 class=INJECTED
+HK	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_ledger_aba_no_renew ok=0
+HL	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_ledger_dir_change_no_renew ok=0
+FS	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_ledger_slot_tf_independent ok=0
+OF	0	20:34:11.952	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+MF	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=cap phase=1500 slot=4 tf=1 gen=0 handle=10 owners=2 ack=0 reason=abort
+NP	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|ABORT run=cap phase=1500 slot=4 gen=0 tf_index=0 fault=0 class=INJECTED
+NH	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+IO	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=caprec phase=1500 slot=4 tf=1 gen=0 handle=10 owners=2 ack=0 reason=abort
+DM	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|ABORT run=caprec phase=1500 slot=4 gen=0 tf_index=0 fault=0 class=INJECTED
+IM	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|CHECK F05_ledger_capacity_fail_closed ok=0
+OJ	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=1 tf=1 gen=3 handle=10 owners=1 ack=0 reason=drop
+RI	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=1 tf=5 gen=3 handle=11 owners=1 ack=0 reason=drop
+JK	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=1 tf=15 gen=3 handle=12 owners=1 ack=0 reason=drop
+OH	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=0 reason=drop
+RO	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=0 reason=drop
+JM	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=0 reason=drop
+CP	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|CHECK logical_and_native_balance ok=0
+LE	0	20:34:11.953	AR02SubMutOwner	AR02SubMutOwner|END mode=MUT_OWNERSHIP rows=0 checks=25 failures=11 acquired=55 kept=0 released=55 acks=46 rejected_acks=9
