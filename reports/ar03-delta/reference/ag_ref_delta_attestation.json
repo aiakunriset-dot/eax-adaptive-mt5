@@ -1,0 +1,130 @@
+{
+  "schema_version": "eax-ar03-p01-delta-ag-ref-attestation-v2",
+  "task_id": "EAX-AR03-F4-A0-P01-DELTA-01",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "attested_at_wib": "2027-01-03T00:57:08+07:00",
+  "owner_authorization": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8312821640",
+  "architecture_desk_mandate": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8312787544",
+  "prior_ag_p01_handoff_comment": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8311458654",
+  "prior_ag_ack_comment": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8311222919",
+  "canonical_main_commit": "aac2856e5a58d298e43b1045c10fdd3bcccfe8aa",
+  "pr16_baseline_commit": "2c6fab5f8aaef6ab3e64852f00f7bc64fece57d6",
+  "pr14_accepted_ar02_commit": "d5636e8ac7209301e9dbaed72f0a0294d67ece87",
+  "pr15_immutable_oracle_commit": "a561d25bb12d735901325f83c2b282ac1b0b3810",
+  "preserved_baseline_artifacts": {
+    "prior_handoff_dir": "reports/eax-ar03-p01-ag-ref-handoff/ (untouched)",
+    "AR03RefObserverRed.mq5_sha256": "a2e688c379f0f8da25b31211e94a6579f5b7396148877dc8ad21438575efd475",
+    "a0_schema_v1.json_sha256": "299e24a068e176517c86370ffd5da368fcab0b9663922e950ec9274a5065403c"
+  },
+  "sop_ack": "SOP-EAX-20270101-01 explicitly read and applied; ACK confirms SOP compliance only, not new authorization. Zero concurrent writes to Codex PR #16 branch or PR #15 immutable oracle.",
+  "findings_remediated_by_ag": {
+    "F-02": "Raw 128 rapid + spaced common-host GetTickCount64() brackets; CERT_QUANT_US=UNBOUNDED (no 16ms fallback certification); actual consecutive poll bracket spacing (PREV_POLL_HB_MS/HA_MS -> POLL_GAP_LOW_MS/HIGH_MS) with UNAVAILABLE_NO_PREDECESSOR (-1/-1) on first observation; SLOT ACTUAL_END_MS preserves full (hb, ha) bracket across QUIET/AMBIGUOUS_REPEAT; fail-closed on backward regression or +1h discontinuity (REASON=CLOCK_INVALID).",
+    "F-04": "Checked FileWriteArray byte count + ResetLastError/GetLastError + checked FileFlush across HDR, BRK, REF, SLOT, and SEAL on both private R master and transfer stream; prospective missed-slot rule (LATE_MS >= CADENCE_MS -> STATUS=MISSED, REF_SEQ=0, no invented tick); exact SEAL slot partition (OK+QUIET+MISSED+AMBIG+HARD_STOP == SLOT_COUNT); REASON=COMPLETE forbidden after any fault.",
+    "F-05": "Exclusive per-run channel creation (R_EXCLUSIVE_CREATE=true) + optional start-gate handshake wait (R_START_GATE_FILE); staged partial-append + remainder completion (AR03RefSplitAppendV2); cooperative stop mid-partial-append leaving incomplete tail without SEAL (AR03RefPartialStopV2); negative fixture emitter for mutated consumed prefix breaking MASTER_CRC, trailing garbage after SEAL, and 13.9s late slot falsely OK (AR03RefNegPrefixV2).",
+    "F-06": "Cooperative reference HARD_STOP verification (AR03RefHardStopV2): zero REF emitted at/after HARD_END_MS; SEAL explicitly separates admission cutoff HARD_END_MS from actual scheduler wake/cleanup STOP_HOST_MS.",
+    "F-08": "Exact canonical portable check (TERMINAL_DATA_PATH == TERMINAL_PATH), exact \\eax-ar03-p01-disposable\\<ROLE> suffix, exact private\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common match (aligned with Codex Guard.mqh), plus !TERMINAL_CONNECTED && !TRADE && !DLL before any I/O; explicit RED provenance, shared synthetic tuple, and same-principal operational custody disclosures."
+  },
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+  "compiled_reference_services": {
+    "AR03RefObserverV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 3251 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf",
+      "ex5_bytes": 22054,
+      "ex5_sha256": "78c174face3ce6550d4da80666043be841daf598f182b88aa136bb18e48bc6ed",
+      "raw_log_sha256": "4b5ed908e677a7f74863d0a9a79124ec12d957440e76456e087d07340b0c2d2e",
+      "redacted_log_sha256": "1b6a0e0db1fdf15583a6196c54843edc5e04b44814dae4382dac11778a109f65"
+    },
+    "AR03RefSplitAppendV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4115 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "0d28c274b72edbf28ae01b9c7e9b8c4c4934d7c665837fe41d021914181b319d",
+      "ex5_bytes": 23202,
+      "ex5_sha256": "3bf878ed814b124882fc7e5a4d46f65484238a1b760bb975d57f9b9fbd7f55d5",
+      "raw_log_sha256": "e22f33b7b0b871aabcfdc41764b305499fbc9493fa00e35ecb4f5adc49f7aec1",
+      "redacted_log_sha256": "a7700dc01b9369b9501461d0d36545c07b604c5fbb2c92d1202a48e475a0d568"
+    },
+    "AR03RefHardStopV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4165 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "e713fec9464152ab92edc84d7d22d8b19e2913088dd39d83d6ddaf8016094314",
+      "ex5_bytes": 21832,
+      "ex5_sha256": "557b3320856316afa380788e4a2225cacb7e1c0617793f7fda6f312aeaf36d9d",
+      "raw_log_sha256": "547c760c4f208f4bda164f210a3d3c9c3bb04e01ba5cbb096e148faccd3afd18",
+      "redacted_log_sha256": "6eb2d3d16517d2d537fb759aefd1251bae99dac4f82e951313e47d2f09637080"
+    },
+    "AR03RefPartialStopV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4198 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "3e9b967b9c9376b88fe3d9243da465734a954ae1467b19957a91cbf4a274d5ee",
+      "ex5_bytes": 23260,
+      "ex5_sha256": "67e1d860ff4f3ea7d0e9d6f2cee1c528f575a72fc5b48a48d09452ee5cdce4b8",
+      "raw_log_sha256": "33010147a8f53eeda5d380aee809f29f466fb59019fe1136b7259eb9931d908c",
+      "redacted_log_sha256": "51f160abaa275fb5e6eb58ca86897ffb1fe04623bad4dc98694762b9031d40d4"
+    },
+    "AR03RefMissedSlotV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4471 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "999bfb657e38d469f326f63eb29bfaad6feb6f67356cccdbf36903ec65e88027",
+      "ex5_bytes": 22210,
+      "ex5_sha256": "c0b857f641610ccda644c97bbe78777d5bdb9c285b51f280ae2aa22a37e9e368",
+      "raw_log_sha256": "d278b8971fe05dfbdc1e06a837a4bd50009e2932814ee0b3cbf13585e531901e",
+      "redacted_log_sha256": "dee29a5e780ba2b93a955e324db831d709e6bd997adf06fb73da70fa85edf16f"
+    },
+    "AR03RefWriteFailV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4641 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "cc960dd5ef0f488c170bcebda6cca50139b8981ab0c9703eefd73bcd01fff065",
+      "ex5_bytes": 21960,
+      "ex5_sha256": "5f4faeb5ad0f14fc6c33ed84a3e34252b1a85bcdab8ca1ca00d6760bf40798b7",
+      "raw_log_sha256": "4a6636331f11d673a4e1400cf88628881d19dd7edda2faed5b4ae7dffe56ea40",
+      "redacted_log_sha256": "cb9b6c459ad4d4a5fc790016ca6d8b388b9206792af313a9bccb2df856689e56"
+    },
+    "AR03RefClockFaultV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4588 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "3ecb9d175c65d0e0d4f5b80b50acad6a212c02a9cc974df21b4d01b654d7a51e",
+      "ex5_bytes": 21734,
+      "ex5_sha256": "589aee081c7f796067be5ebfbc662817af670e69442a9eb807d10e488d400107",
+      "raw_log_sha256": "7cd37ef81bf5c8ad3c584d792761748f8bcd72905f82523c072047821967f063",
+      "redacted_log_sha256": "7380de0ce08732317801f991b080ecea6a711cad4c959e29137671ce4e2a6319"
+    },
+    "AR03RefNegPrefixV2": {
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4097 ms elapsed, cpu='X64 Regular'",
+      "source_sha256": "3101c4c647f85963f7360a4c173964ff591c9fb9e4259a9b958437487fe4077a",
+      "ex5_bytes": 18500,
+      "ex5_sha256": "7092987dacb4ef5c4dd3200777f99c2d69361c9ac68532faa7ee0a7065aad0ba",
+      "raw_log_sha256": "75cb4d4224d7ac2abd2f0cf9fdff3969742dad9c6427e9ff2a172dbd4bcfc3b4",
+      "redacted_log_sha256": "61faa0659f5fed9e3ee8ddd2d33879326ffad16c9abf0a7c7866c116ad5e53bd"
+    }
+  },
+  "codex_native_integration_matrix": {
+    "AR03RefObserverV2": "Normal GREEN (P01D_GREEN_01, epoch=1, 12 probes, cadence=100ms, OK=10, AMBIG=1, QUIET=1, MISSED=0, HS=0, REASON=COMPLETE)",
+    "AR03RefSplitAppendV2": "F-05 staged partial-append + remainder completion (P01D_SPLIT_01, epoch=2, cadence=250ms, split probe=3 held 180ms; S must NOT prematurely credit partial line, must accept once remainder commits, REASON=COMPLETE)",
+    "AR03RefHardStopV2": "F-06 cooperative HARD_STOP (P01D_HARDSTOP_01, epoch=3, max_probes=3600, hard_stop_ms=350; zero REF with HOST_A_MS >= HARD_END_MS, HARD_STOP_SLOTS=1, REASON=HARD_STOP, STOP_HOST_MS >= HARD_END_MS)",
+    "AR03RefPartialStopV2": "F-05/F-06 stop mid-partial-stream (P01D_PARTSTOP_01, epoch=4, hard_stop_ms=220, split probe=2 delay=400ms; exits mid-frame without remainder or SEAL; S must reject uncommitted REF(2) and unsealed stream)",
+    "AR03RefMissedSlotV2": "F-04/F-02 injected late slot (P01D_MISSED_01, epoch=5, probe 6 sleeps 135ms >= 100ms cadence -> STATUS=MISSED, REF_SEQ=0, OK=9, QUIET=1, MISSED=1, AMBIG=1, probe 7 POLL_GAP reflects real gap across missed slot)",
+    "AR03RefWriteFailV2": "F-04 injected SEAL write failure (P01D_WRITEFAIL_01, epoch=6, FAULT_CLASS=INJECTED err=99001 on SEAL; stream closed unsealed, never REASON=COMPLETE)",
+    "AR03RefClockFaultV2": "F-02 injected +1h clock discontinuity on BRK1 (P01D_CLKFAULT_01, epoch=7, CLOCK_OK=0, REASON=CLOCK_INVALID; strict comparator rejects by default)",
+    "AR03RefNegPrefixV2": "F-05/F-04 negative fixture generator (neg_v2_faults.frm, neg_v2_prefix_and_trailing.frm, neg_v2_late_ok.frm covering dup/gap/stale-epoch/wrong-role/bad-CRC/partial, mutated consumed prefix + trailing garbage, and Claude 13.9s late-as-OK)"
+  },
+  "honest_non_claims_and_limitations": {
+    "operational_clock_bound": "NOT_VERIFIED (CERT_QUANT_US=UNBOUNDED; 16ms is assumption/sensitivity only, never certified; synthetic interval-arithmetic PASS is distinct from operational calibration).",
+    "poll_gap_meaning": "POLL_GAP_LOW_MS/HIGH_MS measures actual consecutive poll detection opportunity window, NOT upstream event age.",
+    "fileflush_durability": "FileFlush flushes MQL5 buffers to OS cache only; NOT crash-durability proof.",
+    "hard_stop_scope": "Cooperative loop cutoff only; NO claim of bounded blocking OS I/O, forced kill, or crash recovery.",
+    "same_principal_custody": "Operational separation under a shared Windows principal only; NOT adversarial OS DACL enforcement. CRC32 is corruption detection only, NOT cryptographic authentication.",
+    "synthetic_fixture_scope": "Shared deterministic synthetic tuples; NOT independent live broker feeds.",
+    "native_runtime_boundary": "Antigravity did NOT launch terminal64.exe or claim native RED/GREEN execution. Codex must witness relevant original baseline RED behavior before corrected dispatch and execute native GREEN/negative controls inside already-verified CodexSandboxOffline."
+  },
+  "runtime_boundary_honored": {
+    "ag_launched_terminal64": false,
+    "broker_login": false,
+    "market_data_access": false,
+    "firewall_or_account_changes": false,
+    "active_terminal_pid_6956_touched": false,
+    "ex5_committed_to_git": false,
+    "production_code_or_g7_touched": false
+  }
+}

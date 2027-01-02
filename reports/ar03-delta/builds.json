@@ -1,0 +1,434 @@
+[
+  {
+    "id": 0,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 594904123,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "9fa213002c6041edc2fa1511145733bfeac5c6a97f8a54d3bc07453aa6bf077d",
+        "S_binding.mqh": "31cdf65805363d9b90c0bc61107a26e734f11857b5f259d2875e507b2fc89c81"
+      },
+      "run": "P01D_67C8DFD120E30403FE2C0CCE9DD72EA5",
+      "scenario": "Observer"
+    },
+    "include": "#define S_RUN_ID \"P01D_67C8DFD120E30403FE2C0CCE9DD72EA5\"\n#define S_EPOCH_ID 594904123\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_67C8DFD120E30403FE2C0CCE9DD72EA5_start.frm\"\n#define S_CADENCE 100\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "98fa23d2e1e306e50014aa5ac8560a5a0dd5658defb8e010129eddbccf4d9b94",
+    "ex5_sha256": "a1e723286667e6d09d5a773adcc52689383876112a0dbfe95c8dbcb1cf955791",
+    "raw_log_sha256": "859f492f2d875b6d695e57e03fb2284b4b2aaf5f8ceb51d2f8319e2cff325cff",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "superseded",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n<BUILD>\\AR03A0FrameV2.mqh(92,60) : warning 62: declaration of 'offset' hides global variable\n<BUILD>\\SubjectDelta.mq5 : information: info    see previous declaration of 'offset'\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 1 warnings, 6489 ms elapsed, cpu='X64 Regular'\n",
+    "source_from_final_diff": "--- final\n+++ superseded\n@@ -13,7 +13,7 @@\n uint traceCRC=0xFFFFFFFF,chain=0xFFFFFFFF;\n string tag,stream,sid,rid,cache,tail;\n long began,gate,limit,rstart,cutoff,prevB,prevA,lastSlot,lastLocal=-1,mid;\n-long seenHost,seenLocal=-1,subjectOffset,snapshotHost,lastB,lastA;\n+long seenHost,seenLocal=-1,offset,snapshotHost,lastB,lastA;\n bool published[11],decided[11],pending=false,sealed=false,splitSeen=false;\n int closedRefs=0;\n \n@@ -26,9 +26,9 @@\n }\n bool ValidClock(long b,long l,long a)\n {\n-   if(seenLocal<0) subjectOffset=b*1000-l;\n+   if(seenLocal<0) offset=b*1000-l;\n    if(b<seenHost || a<b || l<=seenLocal || a>=limit ||\n-      MathAbs(b*1000-l-subjectOffset)>5000000 || MathAbs(a*1000-l-subjectOffset)>5000000) return false;\n+      MathAbs(b*1000-l-offset)>5000000 || MathAbs(a*1000-l-offset)>5000000) return false;\n    seenHost=a; seenLocal=l;\n    return true;\n }\n@@ -114,11 +114,10 @@\n    string f[];\n    if(StringSplit(body,'|',f)!=13 || !Number(f[10],\"START_HOST_MS\",rstart)\n       || !Number(f[11],\"HARD_END_MS\",cutoff) || rstart<=gate || rstart>snapshotHost ||\n-      cutoff!=rstart+S_HARD_STOP_MS) return false;\n+      cutoff!=rstart+15000) return false;\n    lastSlot=rstart;\n-   string expect=\"TYPE=HDR|SCHEMA=A0V2|ROLE=R|MODE=SYNTH\"+StringSubstr(rid,7)+\n-      \"|SYM=EAX_SYN_A0_70102|CADENCE_MS=\"+(string)S_CADENCE_MS+\"|MAX_PROBES=\"+(string)S_MAX_PROBES+\n-      \"|HARD_STOP_MS=\"+(string)S_HARD_STOP_MS+\n+   string expect=\"TYPE=HDR|SCHEMA=A0V2|ROLE=R|MODE=SYNTH|RUN=\"+S_RUN_ID+\"|EPOCH=\"+(string)S_EPOCH_ID+\n+      \"|SYM=EAX_SYN_A0_70102|CADENCE_MS=\"+(string)S_CADENCE+\"|MAX_PROBES=12|HARD_STOP_MS=15000\"+\n       \"|START_HOST_MS=\"+(string)rstart+\"|HARD_END_MS=\"+(string)cutoff+\"|COMMON_ISO=\"+tag;\n    return body==expect && Fresh();\n }\n@@ -144,7 +143,7 @@\n    string f[];\n    long b,l,a;\n    if(StringSplit(body,'|',f)!=22 || !Number(f[7],\"HOST_B_MS\",b) || !Number(f[8],\"LOC_US\",l)\n-      || !Number(f[9],\"HOST_A_MS\",a) || b<lastSlot || b<due || b-due>=S_CADENCE_MS ||\n+      || !Number(f[9],\"HOST_A_MS\",a) || b<lastSlot || b<due || b-due>=S_CADENCE ||\n       a<b || a>snapshotHost || a>=cutoff || l<=lastLocal ||\n       MathAbs(b*1000-l-mid)>5000000 || MathAbs(a*1000-l-mid)>5000000) return false;\n    string expect=\"TYPE=REF\"+rid+\"|SEQ=\"+(string)(refs+1)+\"|SRC=SYNTH_POLL|OBS_KIND=FIRST_OBSERVED_POLL\"+\n@@ -154,11 +153,7 @@\n    if(body!=expect || !Publish(refs+1)) return false;\n    lastB=b; lastA=a; lastLocal=l;\n    refs++; pending=true;\n-   if(S_FAULT==S_RENEW)\n-   {\n-      if(Publish(refs)) return false;\n-      PrintFormat(\"S|RENEW_REJECTED seq=%d\",refs);\n-   }\n+   if(S_FAULT==S_RENEW && Publish(refs)) return false;\n    return true;\n }\n \n@@ -168,7 +163,7 @@\n    long b,a;\n    if(StringSplit(body,'|',f)!=11 || !Number(f[6],\"ACTUAL_MS\",b) || !Number(f[7],\"ACTUAL_END_MS\",a)\n       || b<lastSlot || b<due || a<b || a>snapshotHost || a>=cutoff ||\n-      (b-due>=S_CADENCE_MS)!=(status==\"MISSED\") || (pending && (b!=lastB || a!=lastA))) return false;\n+      (b-due>=S_CADENCE)!=(status==\"MISSED\") || (pending && (b!=lastB || a!=lastA))) return false;\n    string expect=\"TYPE=SLOT\"+rid+\n       StringFormat(\"|PROBE=%d|SCHED_MS=%I64d|ACTUAL_MS=%I64d|ACTUAL_END_MS=%I64d|LATE_MS=%I64d|STATUS=%s|REF_SEQ=%d\",\n          p,due,b,a,b-due,status,pending?refs:0);\n@@ -181,9 +176,9 @@\n {\n    string f[];\n    long finish;\n-   if(S_MAX_PROBES!=12 || StringSplit(body,'|',f)!=17 || !Number(f[15],\"STOP_HOST_MS\",finish) || finish<lastSlot\n+   if(StringSplit(body,'|',f)!=17 || !Number(f[15],\"STOP_HOST_MS\",finish) || finish<lastSlot\n       || finish>snapshotHost || finish>=cutoff || pending || refs!=10-S_MISS || closedRefs!=refs ||\n-      (S_CADENCE_MS==250 && !splitSeen)) return false;\n+      (S_CADENCE==250 && !splitSeen)) return false;\n    return body==\"TYPE=SEAL\"+rid+StringFormat(\"|REASON=COMPLETE|FIRST_SEQ=1|LAST_SEQ=%d|REF_COUNT=%d|SLOT_COUNT=12|OK_SLOTS=%d|QUIET_SLOTS=1|MISSED_SLOTS=%d\",\n        refs,refs,refs,S_MISS)+StringFormat(\"|AMBIG_REPEATS=1|HARD_STOP_SLOTS=0|BRK_COUNT=2|HARD_END_MS=%I64d|STOP_HOST_MS=%I64d|MASTER_CRC=%08X\",\n        cutoff,finish,chain^(uint)0xFFFFFFFF);\n@@ -202,10 +197,10 @@\n    {\n       if(!Bracket(body,1)) return false;\n    }\n-   else if(slots<S_MAX_PROBES && slots<12)\n+   else if(slots<12)\n    {\n       int p=slots+1;\n-      long due=rstart+(p-1)*S_CADENCE_MS;\n+      long due=rstart+(p-1)*S_CADENCE;\n       string status=p==5?\"AMBIGUOUS_REPEAT\":p==8?\"QUIET\":(S_MISS==1 && p==6)?\"MISSED\":\"OK\";\n       if(status==\"OK\" && !pending)\n       {\n@@ -283,14 +278,13 @@\n void OnStart()\n {\n    if(!A0V2VerifyExactIsolation(\"S\",tag)) return;\n-   if(S_START_GATE_FILE!=\"EAX_AR03_A0_R2S\\\\\"+S_RUN_ID+\"_start.frm\") return;\n    if(S_EPOCH_ID<=0 || StringLen(S_RUN_ID)!=37 || StringFind(S_RUN_ID,\"P01D_\")!=0) return;\n    for(int i=5;i<37;i++) if(StringFind(\"0123456789ABCDEF\",StringSubstr(S_RUN_ID,i,1))<0) return;\n    string run=S_RUN_ID;\n    int epoch=S_EPOCH_ID;\n    if(S_FAULT==S_STALE) epoch--;\n    if(S_FAULT==S_WRONG) run+=\"X\";\n-   sid=\"|ROLE=S|RUN=\"+S_RUN_ID+\"|EPOCH=\"+(string)S_EPOCH_ID;\n+   sid=\"|ROLE=S|RUN=\"+run+\"|EPOCH=\"+(string)epoch;\n    rid=\"|ROLE=R|RUN=\"+run+\"|EPOCH=\"+(string)epoch;\n    stream=\"EAX_AR03_A0_R2S\\\\\"+S_RUN_ID+\"_ref.frm\";\n    string logname=S_RUN_ID+\"_subject.frm\";\n"
+  },
+  {
+    "id": 1,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1107530400,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "983114e227f3b9250a2040d7c2441e0ad5ded26baf6719c342101d10459bb7d0",
+        "S_binding.mqh": "0052f868e5d1fa0dfaa36782ee4735cf8c92ec98d203aeab83964c6d65e73af3"
+      },
+      "run": "P01D_AE3D11C6289D27AD9299638FD4DB61EC",
+      "scenario": "Observer"
+    },
+    "include": "#define S_RUN_ID \"P01D_AE3D11C6289D27AD9299638FD4DB61EC\"\n#define S_EPOCH_ID 1107530400\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_AE3D11C6289D27AD9299638FD4DB61EC_start.frm\"\n#define S_CADENCE 100\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "f9ad2beb79bb1e970519430ed423c5a1e1a9b56984d3c150b3a47b812300c597",
+    "ex5_sha256": "c5e16b46f57de8f90e36c55b540fd151365b504e25d9d4a70eb92cacf6b30ea9",
+    "raw_log_sha256": "ae7ae59f49258316caa6909988650a652ebc51a75e73ffca4e57ee906d7294c6",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "superseded",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 2343 ms elapsed, cpu='X64 Regular'\n",
+    "source_from_final_diff": "--- final\n+++ superseded\n@@ -114,11 +114,10 @@\n    string f[];\n    if(StringSplit(body,'|',f)!=13 || !Number(f[10],\"START_HOST_MS\",rstart)\n       || !Number(f[11],\"HARD_END_MS\",cutoff) || rstart<=gate || rstart>snapshotHost ||\n-      cutoff!=rstart+S_HARD_STOP_MS) return false;\n+      cutoff!=rstart+15000) return false;\n    lastSlot=rstart;\n    string expect=\"TYPE=HDR|SCHEMA=A0V2|ROLE=R|MODE=SYNTH\"+StringSubstr(rid,7)+\n-      \"|SYM=EAX_SYN_A0_70102|CADENCE_MS=\"+(string)S_CADENCE_MS+\"|MAX_PROBES=\"+(string)S_MAX_PROBES+\n-      \"|HARD_STOP_MS=\"+(string)S_HARD_STOP_MS+\n+      \"|SYM=EAX_SYN_A0_70102|CADENCE_MS=\"+(string)S_CADENCE+\"|MAX_PROBES=12|HARD_STOP_MS=15000\"+\n       \"|START_HOST_MS=\"+(string)rstart+\"|HARD_END_MS=\"+(string)cutoff+\"|COMMON_ISO=\"+tag;\n    return body==expect && Fresh();\n }\n@@ -144,7 +143,7 @@\n    string f[];\n    long b,l,a;\n    if(StringSplit(body,'|',f)!=22 || !Number(f[7],\"HOST_B_MS\",b) || !Number(f[8],\"LOC_US\",l)\n-      || !Number(f[9],\"HOST_A_MS\",a) || b<lastSlot || b<due || b-due>=S_CADENCE_MS ||\n+      || !Number(f[9],\"HOST_A_MS\",a) || b<lastSlot || b<due || b-due>=S_CADENCE ||\n       a<b || a>snapshotHost || a>=cutoff || l<=lastLocal ||\n       MathAbs(b*1000-l-mid)>5000000 || MathAbs(a*1000-l-mid)>5000000) return false;\n    string expect=\"TYPE=REF\"+rid+\"|SEQ=\"+(string)(refs+1)+\"|SRC=SYNTH_POLL|OBS_KIND=FIRST_OBSERVED_POLL\"+\n@@ -168,7 +167,7 @@\n    long b,a;\n    if(StringSplit(body,'|',f)!=11 || !Number(f[6],\"ACTUAL_MS\",b) || !Number(f[7],\"ACTUAL_END_MS\",a)\n       || b<lastSlot || b<due || a<b || a>snapshotHost || a>=cutoff ||\n-      (b-due>=S_CADENCE_MS)!=(status==\"MISSED\") || (pending && (b!=lastB || a!=lastA))) return false;\n+      (b-due>=S_CADENCE)!=(status==\"MISSED\") || (pending && (b!=lastB || a!=lastA))) return false;\n    string expect=\"TYPE=SLOT\"+rid+\n       StringFormat(\"|PROBE=%d|SCHED_MS=%I64d|ACTUAL_MS=%I64d|ACTUAL_END_MS=%I64d|LATE_MS=%I64d|STATUS=%s|REF_SEQ=%d\",\n          p,due,b,a,b-due,status,pending?refs:0);\n@@ -181,9 +180,9 @@\n {\n    string f[];\n    long finish;\n-   if(S_MAX_PROBES!=12 || StringSplit(body,'|',f)!=17 || !Number(f[15],\"STOP_HOST_MS\",finish) || finish<lastSlot\n+   if(StringSplit(body,'|',f)!=17 || !Number(f[15],\"STOP_HOST_MS\",finish) || finish<lastSlot\n       || finish>snapshotHost || finish>=cutoff || pending || refs!=10-S_MISS || closedRefs!=refs ||\n-      (S_CADENCE_MS==250 && !splitSeen)) return false;\n+      (S_CADENCE==250 && !splitSeen)) return false;\n    return body==\"TYPE=SEAL\"+rid+StringFormat(\"|REASON=COMPLETE|FIRST_SEQ=1|LAST_SEQ=%d|REF_COUNT=%d|SLOT_COUNT=12|OK_SLOTS=%d|QUIET_SLOTS=1|MISSED_SLOTS=%d\",\n        refs,refs,refs,S_MISS)+StringFormat(\"|AMBIG_REPEATS=1|HARD_STOP_SLOTS=0|BRK_COUNT=2|HARD_END_MS=%I64d|STOP_HOST_MS=%I64d|MASTER_CRC=%08X\",\n        cutoff,finish,chain^(uint)0xFFFFFFFF);\n@@ -202,10 +201,10 @@\n    {\n       if(!Bracket(body,1)) return false;\n    }\n-   else if(slots<S_MAX_PROBES && slots<12)\n+   else if(slots<12)\n    {\n       int p=slots+1;\n-      long due=rstart+(p-1)*S_CADENCE_MS;\n+      long due=rstart+(p-1)*S_CADENCE;\n       string status=p==5?\"AMBIGUOUS_REPEAT\":p==8?\"QUIET\":(S_MISS==1 && p==6)?\"MISSED\":\"OK\";\n       if(status==\"OK\" && !pending)\n       {\n@@ -283,7 +282,7 @@\n void OnStart()\n {\n    if(!A0V2VerifyExactIsolation(\"S\",tag)) return;\n-   if(S_START_GATE_FILE!=\"EAX_AR03_A0_R2S\\\\\"+S_RUN_ID+\"_start.frm\") return;\n+   if(S_START_GATE_FILE!=\"EAX_AR03_A0_R2S\\\\\\\\\"+S_RUN_ID+\"_start.frm\") return;\n    if(S_EPOCH_ID<=0 || StringLen(S_RUN_ID)!=37 || StringFind(S_RUN_ID,\"P01D_\")!=0) return;\n    for(int i=5;i<37;i++) if(StringFind(\"0123456789ABCDEF\",StringSubstr(S_RUN_ID,i,1))<0) return;\n    string run=S_RUN_ID;\n"
+  },
+  {
+    "id": 2,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1510005098,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "de228def9899797ae4dc13b915e060aa415e3c195de52ad8249dbe0c48b6b648",
+        "S_binding.mqh": "1a8748dec711f17e0c229137dd293b8f693132c20a5d9e6d1dcb747dd98b60a2"
+      },
+      "run": "P01D_C6F5FC37D4DBDE41BFBDDF93292D7D13",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_C6F5FC37D4DBDE41BFBDDF93292D7D13\"\n#define S_EPOCH_ID 1510005098\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_C6F5FC37D4DBDE41BFBDDF93292D7D13_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "0c6c6fc5cde42d2319c1ac5243723d4040cecc1b4fbf0bdc86651064e82f6d4f",
+    "raw_log_sha256": "4bbcd8b3d470bf8fde234dd21c6aa410ffeb75d31a4f11ec47bc44584a1b006b",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 6275 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 3,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 216303923,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "12c72983385c28d2e3b9b0ac7b15fa8ac1aa933846233ec30e3f162f06191442",
+        "S_binding.mqh": "65995ed77fdd0b5534a0d82282715708ed67f3a71071ddbbfa4e870af1ce2114"
+      },
+      "run": "P01D_3E2B861B8E0191042F82C89818EF3116",
+      "scenario": "SplitAppend",
+      "wrapper_sha256": "0d28c274b72edbf28ae01b9c7e9b8c4c4934d7c665837fe41d021914181b319d"
+    },
+    "include": "#define S_RUN_ID \"P01D_3E2B861B8E0191042F82C89818EF3116\"\n#define S_EPOCH_ID 216303923\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_3E2B861B8E0191042F82C89818EF3116_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 250\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "df44f33fe7c77d311e5ff4e94d61876a921fd8c2c1980b1f0517e65a18eb98a2",
+    "raw_log_sha256": "d851e873786c7591602dff9f90544ab50b48960a053a48883225e59b85ff6774",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 7524 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 4,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 572358834,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "dfa3ec198aebd0cdeff1028c65f2012cdccb47819214d1663d0bdbf43c319828",
+        "S_binding.mqh": "6f1ac54ac7c5390023f3358359cb97a4943aad8ed099f9ad19e3d2684b8840ee"
+      },
+      "run": "P01D_F3E384E9EC6C0356748BED00F7B6A76C",
+      "scenario": "HardStop",
+      "wrapper_sha256": "e713fec9464152ab92edc84d7d22d8b19e2913088dd39d83d6ddaf8016094314"
+    },
+    "include": "#define S_RUN_ID \"P01D_F3E384E9EC6C0356748BED00F7B6A76C\"\n#define S_EPOCH_ID 572358834\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_F3E384E9EC6C0356748BED00F7B6A76C_start.frm\"\n#define S_MAX_PROBES 3600\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 350\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "e45c732aab0835ec34ce90ac67060b4d3f7a5be8c36f9c4793efd3e028c4b673",
+    "raw_log_sha256": "ec6a3f89e7eaffb01b5bc2a87ed460dd7e4f01065c6e6937f9688e24426bf807",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5534 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 5,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 558452725,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "c5b1eda28e5db0714c50012ab8a275416c8078d0209e0fe95f930bab2a7c9e98",
+        "S_binding.mqh": "da3b794f3989d2cf462475b8de9999ab695c7648c621704835931f6572e0b5c7"
+      },
+      "run": "P01D_AA25A6D0370EFD7EEDF2C9E54913F5AC",
+      "scenario": "PartialStop",
+      "wrapper_sha256": "3e9b967b9c9376b88fe3d9243da465734a954ae1467b19957a91cbf4a274d5ee"
+    },
+    "include": "#define S_RUN_ID \"P01D_AA25A6D0370EFD7EEDF2C9E54913F5AC\"\n#define S_EPOCH_ID 558452725\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_AA25A6D0370EFD7EEDF2C9E54913F5AC_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 220\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "ce25085b925b1f48692c4d974b5816208189c398375800d2d5522c27947971bb",
+    "raw_log_sha256": "1397883ba3c4f1077f84e674090a9d0dfa611f8914655ca744d260cc0f3356f2",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 8739 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 6,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 752271057,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "64f429b47eab1f413915ed96a776a69d7d069db1b9c888a4d8b15bd1c57f3208",
+        "S_binding.mqh": "05664c8df4748e7cd20f7e5e6d74566df7ca9e19c494a281de454c3459eab285"
+      },
+      "run": "P01D_5BD7CBA4D421962786987151E94992AE",
+      "scenario": "MissedSlot",
+      "wrapper_sha256": "999bfb657e38d469f326f63eb29bfaad6feb6f67356cccdbf36903ec65e88027"
+    },
+    "include": "#define S_RUN_ID \"P01D_5BD7CBA4D421962786987151E94992AE\"\n#define S_EPOCH_ID 752271057\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_5BD7CBA4D421962786987151E94992AE_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 1\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "944449a61834b05fe8ed7b669ef7d29566f5f1e56c00822adb14bbaece7a43b4",
+    "raw_log_sha256": "ce5d3c0dc3ac51e12c40b88a8a3fb9d45f3c3a423ac40b1fe55f0e325fb3665b",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5599 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 7,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 396037331,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "dcd46ae7be4f3117b47359e01e77f948eef542c3adb038345e4d7ecd7df32c52",
+        "S_binding.mqh": "83c243ec57b6324d9586aaca8e4b9b3561e8d900ababe8e82bb52823e7b30a08"
+      },
+      "run": "P01D_638BFC700BF52DB0AC2407CD596EBD2B",
+      "scenario": "WriteFail",
+      "wrapper_sha256": "cc960dd5ef0f488c170bcebda6cca50139b8981ab0c9703eefd73bcd01fff065"
+    },
+    "include": "#define S_RUN_ID \"P01D_638BFC700BF52DB0AC2407CD596EBD2B\"\n#define S_EPOCH_ID 396037331\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_638BFC700BF52DB0AC2407CD596EBD2B_start.frm\"\n#define S_MAX_PROBES 4\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "2401da177a7cac23d44db6ea1501955cee34f778b729dafaee415949a7e2789b",
+    "raw_log_sha256": "f14d3cea13759111234a6dc92c17cf1440172675ef796450922fa167035ea4f8",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 6043 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 8,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1561564979,
+      "fault": "S_NONE",
+      "hashes": {
+        "R_request.txt": "f964b2c6fdaf9d4b3a7b8328b71190d5afd679a670c08c39f4c1e118c6402131",
+        "S_binding.mqh": "9a067f0415e27dccb486ceaa049ee9dda14de39d502f5300141b5d505227e4d1"
+      },
+      "run": "P01D_3A12475C4E10296778BB6A8E7DFEC19B",
+      "scenario": "ClockFault",
+      "wrapper_sha256": "3ecb9d175c65d0e0d4f5b80b50acad6a212c02a9cc974df21b4d01b654d7a51e"
+    },
+    "include": "#define S_RUN_ID \"P01D_3A12475C4E10296778BB6A8E7DFEC19B\"\n#define S_EPOCH_ID 1561564979\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_3A12475C4E10296778BB6A8E7DFEC19B_start.frm\"\n#define S_MAX_PROBES 4\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_NONE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "dbb098e2fb5b4d3d792fc0b23e41fb3ce5f4a1a05b9dadc75f382b0176bb59a6",
+    "raw_log_sha256": "ded1ac0e665a74cd3a73717a1c0bdfa6fddd9939b850731e3acbd9623021882f",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5610 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 9,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 74150843,
+      "fault": "S_FAIL_E",
+      "hashes": {
+        "R_request.txt": "007bb777f6aeaf5b7cc632a5ddd9ad8db98f7b8468da940d842c1d371cc61629",
+        "S_binding.mqh": "fad8af820721981a57361417928a9e69b784595ef35304a5a70fa574091ac5fe"
+      },
+      "run": "P01D_883F54FACFE7717C8E6137BBAC4C11CD",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_883F54FACFE7717C8E6137BBAC4C11CD\"\n#define S_EPOCH_ID 74150843\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_883F54FACFE7717C8E6137BBAC4C11CD_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_FAIL_E\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "09f07f01582c091048631e05dfcab1ca7fdfb1fd07e96601fc77893e1c4c5cf0",
+    "raw_log_sha256": "6ca9b4d4daea6bff19e82ac631dcb44195abbfb475f349b2fa8f371869340255",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 7636 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 10,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1858962056,
+      "fault": "S_SHORT_E",
+      "hashes": {
+        "R_request.txt": "271c181de02e852b3ecb8a65a162ea39b60d47b115603f6428ca9d92d57325b5",
+        "S_binding.mqh": "302fe1820afe429f6ef26d75785e61a9f714e7a179b8864a7c8d71bce228f8fa"
+      },
+      "run": "P01D_CB8F1A1DCBFA629DAEE85F16076B568C",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_CB8F1A1DCBFA629DAEE85F16076B568C\"\n#define S_EPOCH_ID 1858962056\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_CB8F1A1DCBFA629DAEE85F16076B568C_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_SHORT_E\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "7658d094b216edc43dc8e6bc3f8a03cd365460bd9c8bde1c7c9d5b2f8094acea",
+    "raw_log_sha256": "1388c9c4b0dea1afd1595cae53bacb1731c51e111a4d2b5d7309970d2b7b6b23",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 8048 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 11,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 2066624884,
+      "fault": "S_FAIL_POLL",
+      "hashes": {
+        "R_request.txt": "2507ed5342aabc43ee9f1143800ae8793da6dea1d9cd8f0ead6a243d99d04d85",
+        "S_binding.mqh": "a9c763f94f56357ca82ae55f4a4e2d840245036f4564c4fca25cf58f2ca227d9"
+      },
+      "run": "P01D_36C61541A3E4C09FB5D572AC1B63C72E",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_36C61541A3E4C09FB5D572AC1B63C72E\"\n#define S_EPOCH_ID 2066624884\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_36C61541A3E4C09FB5D572AC1B63C72E_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_FAIL_POLL\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "2c7ba98a12e0e5fe339675f6bc35b6161c3a8eb7202c48e08d7fac267c359575",
+    "raw_log_sha256": "cf30fe33f59bd92d1bf4e5fc6e61071a0723805d900d3238d722705d8cf1b3cb",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 10901 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 12,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1147260468,
+      "fault": "S_FAIL_END",
+      "hashes": {
+        "R_request.txt": "446d00fa1000427efce2293fbeb697d87134d80016d55424adf32528d9c3f06d",
+        "S_binding.mqh": "52a7e3b81ab812c11ade29d68a07e627f47e760327e1cc7b5d6d792cf55bc0f1"
+      },
+      "run": "P01D_65DF0832A3133B58481A382086B5D561",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_65DF0832A3133B58481A382086B5D561\"\n#define S_EPOCH_ID 1147260468\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_65DF0832A3133B58481A382086B5D561_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_FAIL_END\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "78612935c7c47e780c277bdfac14673502e41b8845df9f2aac5819f8cf26c023",
+    "raw_log_sha256": "88b7dbffd737c3ade71720c18d2edad5df99fa915543643b93ea6adea0d2ae0b",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5550 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 13,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1434518978,
+      "fault": "S_RENEW",
+      "hashes": {
+        "R_request.txt": "5150d1ac88bc68be3b75a6bb731e8bc860a2e2e2a1fd94c16d85df44cdcade3d",
+        "S_binding.mqh": "6bce98b34fcc300b6c110119ec1a4764ac775d76c07f426eeea16498630c6c16"
+      },
+      "run": "P01D_009E1D838C76D2BCFBDDE39EDBB9B36E",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_009E1D838C76D2BCFBDDE39EDBB9B36E\"\n#define S_EPOCH_ID 1434518978\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_009E1D838C76D2BCFBDDE39EDBB9B36E_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_RENEW\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "c6248258ee3de0c182abe196622727503ad15826556a84cedc5663ebb05301ee",
+    "raw_log_sha256": "8c34bf2d3e1661b3a06a7ecca0b9e18683d1c68139ecbd7c2ba672fb95ea22fb",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 11000 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 14,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 1793380657,
+      "fault": "S_CLOCK_RESET",
+      "hashes": {
+        "R_request.txt": "6ba01d18f5b616689fc1d616d9afae7e4f0710c6544770e1262eed70b96c3eb2",
+        "S_binding.mqh": "40742032e9a3b0b68ed8fdb2a8628c3328cf6c3cb493fa7a2304b47fefb0e43e"
+      },
+      "run": "P01D_7B821346DD58D2B72E156A3D78ABFF84",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_7B821346DD58D2B72E156A3D78ABFF84\"\n#define S_EPOCH_ID 1793380657\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_7B821346DD58D2B72E156A3D78ABFF84_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_CLOCK_RESET\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "13601f10b58643e0dc9bcd1054f6f03bd016c42f21f2c939d5d86920ab5e5d09",
+    "raw_log_sha256": "5069153f69fb551f69b0d359d318dcf6166c0adc07cbaccfaf7648433eccd3ae",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5053 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 15,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 515210936,
+      "fault": "S_CLOCK_JUMP",
+      "hashes": {
+        "R_request.txt": "8a6d3f5a27656e07a21943c46a1bdc0f3171b06c7d0d1f5bd185eebf4219c9e6",
+        "S_binding.mqh": "55268e0acb995b6abf872af6f533cbf9df207c5fc0273b30fe90e67339eb9fad"
+      },
+      "run": "P01D_7DC5831FFA0D37916E4A3528B5CF4A8E",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_7DC5831FFA0D37916E4A3528B5CF4A8E\"\n#define S_EPOCH_ID 515210936\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_7DC5831FFA0D37916E4A3528B5CF4A8E_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_CLOCK_JUMP\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "a1f5f9f82f813119a37dbb62b797649bffbaa7dec767edc3ed13feff2d4619f2",
+    "raw_log_sha256": "476320d8ca5b9ad658d40b2f938402c1fc9cb8377ce81f896f2c649f7baf91dc",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5743 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 16,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 201548337,
+      "fault": "S_STALE",
+      "hashes": {
+        "R_request.txt": "dcfb4467377ca4e57cec6b19f95be2e931b5c26d8ced405480ceef31878de02a",
+        "S_binding.mqh": "5d318f61edd22e4f39b00dbae368759d927f4f40fe8a5793c4247be299a53485"
+      },
+      "run": "P01D_5FCA936C9EC96F5C63075019EAED1DDA",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_5FCA936C9EC96F5C63075019EAED1DDA\"\n#define S_EPOCH_ID 201548337\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_5FCA936C9EC96F5C63075019EAED1DDA_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_STALE\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "739b0ae53d2810b8dd223e65241a1822f04efa66aafc5171d46165fc9b94d6e3",
+    "raw_log_sha256": "d0c02dd3f0ba1f426cf14866e4b409409cc8b1999faba8ac7cc62149da502c15",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5975 ms elapsed, cpu='X64 Regular'\n"
+  },
+  {
+    "id": 17,
+    "binding": {
+      "dispatch": "BLOCKED",
+      "epoch": 332614502,
+      "fault": "S_WRONG",
+      "hashes": {
+        "R_request.txt": "acfc3b524baeae819f06ae9e88ddede884127df4f650c4254fe0bbf178f4fa82",
+        "S_binding.mqh": "f5c75224f7180ea03ed7bfc774fd80eb80020550f1855f612bdd975419a3f81d"
+      },
+      "run": "P01D_2303BB8DE07C47F3C7D5EAE95F0E1F37",
+      "scenario": "Observer",
+      "wrapper_sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "include": "#define S_RUN_ID \"P01D_2303BB8DE07C47F3C7D5EAE95F0E1F37\"\n#define S_EPOCH_ID 332614502\n#define S_START_GATE_FILE \"EAX_AR03_A0_R2S\\\\P01D_2303BB8DE07C47F3C7D5EAE95F0E1F37_start.frm\"\n#define S_MAX_PROBES 12\n#define S_CADENCE_MS 100\n#define S_HARD_STOP_MS 15000\n#define S_MISS 0\n#define S_FAULT S_WRONG\n",
+    "source_sha256": "76db9cb9c24cbeaa616e1ef48b0adddc8d92b4350a8619a2e6941877f0074bcb",
+    "ex5_sha256": "44293a113153451b13d5da1601ca0216c26704e5ad737439ee7f55aaf42887a0",
+    "raw_log_sha256": "8465b4ef0427006e9a1307a2516ccf50378fd421ca175efb6a94921120bc7770",
+    "header_sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+    "status": "compile_only",
+    "compiler_exit": 1,
+    "log": "\n\n<BUILD>\\SubjectDelta.mq5 : information: compiling <BUILD>\\SubjectDelta.mq5\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\S_binding.mqh\n<BUILD>\\SubjectDelta.mq5 : information: including <BUILD>\\AR03A0FrameV2.mqh\n : information: generating code\n : information: generating code 3%\n : information: generating code 6%\n : information: generating code 9%\n : information: generating code 12%\n : information: generating code 15%\n : information: generating code 18%\n : information: generating code 21%\n : information: generating code 24%\n : information: generating code 27%\n : information: generating code 30%\n : information: generating code 33%\n : information: generating code 36%\n : information: generating code 39%\n : information: generating code 42%\n : information: generating code 45%\n : information: generating code 48%\n : information: generating code 51%\n : information: generating code 54%\n : information: generating code 57%\n : information: generating code 60%\n : information: generating code 63%\n : information: generating code 66%\n : information: generating code 69%\n : information: generating code 72%\n : information: generating code 75%\n : information: generating code 78%\n : information: generating code 81%\n : information: generating code 84%\n : information: generating code 87%\n : information: generating code 90%\n : information: generating code 93%\n : information: generating code 95%\n : information: generating code 100%\n : information: code generated\nResult: 0 errors, 0 warnings, 5609 ms elapsed, cpu='X64 Regular'\n"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "schema_version": "eax-ar03-p01-delta-ag-ref-manifest-v2",
+  "note": "Exact LF byte counts and SHA-256 digests of Antigravity P-01-DELTA-01 independent reference handoff artifacts. Zero EX5 binaries in Git.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "a0_schema_v2.json": {
+      "bytes": 4813,
+      "sha256": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095"
+    },
+    "ag_ref_delta_attestation.json": {
+      "bytes": 11178,
+      "sha256": "ac1acd52395d4e7d15fb76c037578c274f4abf3b3770d6a1a8b45dce1560a9e2"
+    },
+    "AR03A0FrameV2.mqh": {
+      "bytes": 10602,
+      "sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb"
+    },
+    "AR03RefClockFaultV2.compile.txt": {
+      "bytes": 1569,
+      "sha256": "7380de0ce08732317801f991b080ecea6a711cad4c959e29137671ce4e2a6319"
+    },
+    "AR03RefClockFaultV2.mq5": {
+      "bytes": 278,
+      "sha256": "3ecb9d175c65d0e0d4f5b80b50acad6a212c02a9cc974df21b4d01b654d7a51e"
+    },
+    "AR03RefHardStopV2.compile.txt": {
+      "bytes": 1563,
+      "sha256": "6eb2d3d16517d2d537fb759aefd1251bae99dac4f82e951313e47d2f09637080"
+    },
+    "AR03RefHardStopV2.mq5": {
+      "bytes": 255,
+      "sha256": "e713fec9464152ab92edc84d7d22d8b19e2913088dd39d83d6ddaf8016094314"
+    },
+    "AR03RefKernelV2.mqh": {
+      "bytes": 17648,
+      "sha256": "04ffca6b207409c3ef9b5d2fd1928b47a96ffe1cc566af458ac2ed0af1ed3f9b"
+    },
+    "AR03RefMissedSlotV2.compile.txt": {
+      "bytes": 1569,
+      "sha256": "dee29a5e780ba2b93a955e324db831d709e6bd997adf06fb73da70fa85edf16f"
+    },
+    "AR03RefMissedSlotV2.mq5": {
+      "bytes": 278,
+      "sha256": "999bfb657e38d469f326f63eb29bfaad6feb6f67356cccdbf36903ec65e88027"
+    },
+    "AR03RefNegPrefixV2.compile.txt": {
+      "bytes": 1485,
+      "sha256": "61faa0659f5fed9e3ee8ddd2d33879326ffad16c9abf0a7c7866c116ad5e53bd"
+    },
+    "AR03RefNegPrefixV2.mq5": {
+      "bytes": 9826,
+      "sha256": "3101c4c647f85963f7360a4c173964ff591c9fb9e4259a9b958437487fe4077a"
+    },
+    "AR03RefObserverV2.compile.txt": {
+      "bytes": 1563,
+      "sha256": "1b6a0e0db1fdf15583a6196c54843edc5e04b44814dae4382dac11778a109f65"
+    },
+    "AR03RefObserverV2.mq5": {
+      "bytes": 248,
+      "sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf"
+    },
+    "AR03RefPartialStopV2.compile.txt": {
+      "bytes": 1572,
+      "sha256": "51f160abaa275fb5e6eb58ca86897ffb1fe04623bad4dc98694762b9031d40d4"
+    },
+    "AR03RefPartialStopV2.mq5": {
+      "bytes": 325,
+      "sha256": "3e9b967b9c9376b88fe3d9243da465734a954ae1467b19957a91cbf4a274d5ee"
+    },
+    "AR03RefSplitAppendV2.compile.txt": {
+      "bytes": 1572,
+      "sha256": "a7700dc01b9369b9501461d0d36545c07b604c5fbb2c92d1202a48e475a0d568"
+    },
+    "AR03RefSplitAppendV2.mq5": {
+      "bytes": 321,
+      "sha256": "0d28c274b72edbf28ae01b9c7e9b8c4c4934d7c665837fe41d021914181b319d"
+    },
+    "AR03RefWriteFailV2.compile.txt": {
+      "bytes": 1566,
+      "sha256": "cb9b6c459ad4d4a5fc790016ca6d8b388b9206792af313a9bccb2df856689e56"
+    },
+    "AR03RefWriteFailV2.mq5": {
+      "bytes": 281,
+      "sha256": "cc960dd5ef0f488c170bcebda6cca50139b8981ab0c9703eefd73bcd01fff065"
+    },
+    "baseline_to_delta_frame.diff": {
+      "bytes": 15140,
+      "sha256": "59ca6c042bb43b176015bac63c3b63600ec8dc757e7dae5121907134b1d16474"
+    },
+    "baseline_to_delta_observer.diff": {
+      "bytes": 26737,
+      "sha256": "367207fdc5445374d17fa11803f93c9ff8d40bcc8a5fd4f18d3d3121753be322"
+    },
+    "baseline_to_delta_schema.diff": {
+      "bytes": 8945,
+      "sha256": "bd8ccbf2d77f2cb6147aacbcb9b450a8aef16450f5fe910540e82b7b5a8c3cf7"
+    },
+    "schema_delta_v1_to_v2.md": {
+      "bytes": 2170,
+      "sha256": "a8dffffc7a36930f081d105a74f37af021761b3fbd2dbbe6ce440ba6a4f35ba2"
+    },
+    "verify_reference_delta_v2.py": {
+      "bytes": 34665,
+      "sha256": "69d0765900575805f622a387228cb13313f5c4c2f14b3b72495d991caebe9cb8"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "task_id": "EAX-AR03-F4-A0-P01-DELTA-01-AG-REFERENCE",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "findings_addressed": [
+    "F-02",
+    "F-04",
+    "F-05",
+    "F-06",
+    "F-08"
+  ],
+  "schema_version": "A0V2",
+  "schema_sha256": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095",
+  "static_dependency_audit": {
+    "AR03A0FrameV2.mqh": {
+      "bytes": 10602,
+      "sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+      "prohibited_hits": 0
+    },
+    "AR03RefKernelV2.mqh": {
+      "bytes": 17648,
+      "sha256": "04ffca6b207409c3ef9b5d2fd1928b47a96ffe1cc566af458ac2ed0af1ed3f9b",
+      "prohibited_hits": 0
+    },
+    "AR03RefObserverV2.mq5": {
+      "bytes": 248,
+      "sha256": "9adb590c6faac3c918d7245681b2d51ae88d699dfb2c14cf9889e5a28a7f17bf",
+      "prohibited_hits": 0
+    },
+    "AR03RefSplitAppendV2.mq5": {
+      "bytes": 321,
+      "sha256": "0d28c274b72edbf28ae01b9c7e9b8c4c4934d7c665837fe41d021914181b319d",
+      "prohibited_hits": 0
+    },
+    "AR03RefHardStopV2.mq5": {
+      "bytes": 255,
+      "sha256": "e713fec9464152ab92edc84d7d22d8b19e2913088dd39d83d6ddaf8016094314",
+      "prohibited_hits": 0
+    },
+    "AR03RefPartialStopV2.mq5": {
+      "bytes": 325,
+      "sha256": "3e9b967b9c9376b88fe3d9243da465734a954ae1467b19957a91cbf4a274d5ee",
+      "prohibited_hits": 0
+    },
+    "AR03RefMissedSlotV2.mq5": {
+      "bytes": 278,
+      "sha256": "999bfb657e38d469f326f63eb29bfaad6feb6f67356cccdbf36903ec65e88027",
+      "prohibited_hits": 0
+    },
+    "AR03RefWriteFailV2.mq5": {
+      "bytes": 281,
+      "sha256": "cc960dd5ef0f488c170bcebda6cca50139b8981ab0c9703eefd73bcd01fff065",
+      "prohibited_hits": 0
+    },
+    "AR03RefClockFaultV2.mq5": {
+      "bytes": 278,
+      "sha256": "3ecb9d175c65d0e0d4f5b80b50acad6a212c02a9cc974df21b4d01b654d7a51e",
+      "prohibited_hits": 0
+    },
+    "AR03RefNegPrefixV2.mq5": {
+      "bytes": 9826,
+      "sha256": "3101c4c647f85963f7360a4c173964ff591c9fb9e4259a9b958437487fe4077a",
+      "prohibited_hits": 0
+    }
+  },
+  "compile_audit": {
+    "AR03RefObserverV2.compile.txt": {
+      "bytes": 1563,
+      "sha256": "1b6a0e0db1fdf15583a6196c54843edc5e04b44814dae4382dac11778a109f65",
+      "clean": true
+    },
+    "AR03RefSplitAppendV2.compile.txt": {
+      "bytes": 1572,
+      "sha256": "a7700dc01b9369b9501461d0d36545c07b604c5fbb2c92d1202a48e475a0d568",
+      "clean": true
+    },
+    "AR03RefHardStopV2.compile.txt": {
+      "bytes": 1563,
+      "sha256": "6eb2d3d16517d2d537fb759aefd1251bae99dac4f82e951313e47d2f09637080",
+      "clean": true
+    },
+    "AR03RefPartialStopV2.compile.txt": {
+      "bytes": 1572,
+      "sha256": "51f160abaa275fb5e6eb58ca86897ffb1fe04623bad4dc98694762b9031d40d4",
+      "clean": true
+    },
+    "AR03RefMissedSlotV2.compile.txt": {
+      "bytes": 1569,
+      "sha256": "dee29a5e780ba2b93a955e324db831d709e6bd997adf06fb73da70fa85edf16f",
+      "clean": true
+    },
+    "AR03RefWriteFailV2.compile.txt": {
+      "bytes": 1566,
+      "sha256": "cb9b6c459ad4d4a5fc790016ca6d8b388b9206792af313a9bccb2df856689e56",
+      "clean": true
+    },
+    "AR03RefClockFaultV2.compile.txt": {
+      "bytes": 1569,
+      "sha256": "7380de0ce08732317801f991b080ecea6a711cad4c959e29137671ce4e2a6319",
+      "clean": true
+    },
+    "AR03RefNegPrefixV2.compile.txt": {
+      "bytes": 1485,
+      "sha256": "61faa0659f5fed9e3ee8ddd2d33879326ffad16c9abf0a7c7866c116ad5e53bd",
+      "clean": true
+    }
+  },
+  "archived_2c6fab5_red_verification": {
+    "checked": true,
+    "archived_sha256": "3a453169b7ec7b30e084310178c456c192967a2f6e2bd1220b7efc371e744bba",
+    "rejected_by_strict_a0v2_code": "old_schema_v1",
+    "confirmed_archived_f02_defects": [
+      "QUANT_US=16000_fallback_on_MIN_STEP_MS=0",
+      "nominal_POLL_UNC_US=100000_on_SEQ=1"
+    ]
+  },
+  "v2_red_green_cases_passed": [
+    "01_valid_complete_a0v2_and_prospective_E_before_D",
+    "02_reject_truncated_frame",
+    "03_reject_corrupted_crc",
+    "04_reject_unknown_schema_or_type",
+    "05_reject_wrong_role",
+    "06_reject_duplicate_seq",
+    "07_reject_seq_gap",
+    "08_reject_stale_epoch",
+    "09_block_ref_unavailable_at_D",
+    "10_block_ref_arriving_after_D",
+    "11_reject_backdated_E_before_R",
+    "12_reject_cache_reread_timestamp_renewal",
+    "13_reject_inverted_clock_bracket",
+    "14_reject_max_probes_exceeded",
+    "15_reject_claude_13_9s_late_slot_falsely_ok",
+    "16_reject_claude_1h_clock_drift",
+    "17_reject_fabricated_16ms_certified_quant",
+    "18_reject_first_obs_nominal_poll_gap",
+    "19_reject_understated_poll_gap",
+    "20_reject_complete_after_clock_fault",
+    "21_reject_seal_slot_partition_mismatch",
+    "22_reject_trailing_bytes_after_seal",
+    "23_reject_changed_consumed_prefix_via_master_crc",
+    "24_accept_valid_missed_slot_and_cooperative_hard_stop",
+    "25_reject_clock_invalid_by_default_and_audit_when_allowed",
+    "26_propagate_nonzero_quiet_slot_bracket_to_next_ref"
+  ],
+  "v2_red_green_case_count": 26,
+  "manifest_verified": true,
+  "operational_clock_bound": "NOT_VERIFIED (CERT_QUANT_US=UNBOUNDED; no 16ms certification)",
+  "native_offline_runtime_by_ag": "NOT_EXECUTED_BY_AG (handed off to Codex for CodexSandboxOffline native execution)",
+  "live_broker_capture": "BLOCKED"
+}
