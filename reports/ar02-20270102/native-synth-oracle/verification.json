@@ -1,0 +1,64 @@
+{
+  "task_id": "EAX-AR02-NATIVE-SYNTH-ORACLE-01",
+  "runs": [
+    "NSR1",
+    "NSR2"
+  ],
+  "total_reference_rows": 180,
+  "unique_rows_per_run": 90,
+  "total_acquire_release_pairs": 60,
+  "total_param_records": 60,
+  "custom_indicator_loads_per_run": 24,
+  "custom_indicator_removals_per_run": 24,
+  "nsr1_nsr2_bitwise_identical": true,
+  "prefix_vs_extension_stable_pairs": 15,
+  "j20_vs_j20_5_distinct_pairs": 18,
+  "independent_macd_max_main_err": 2.842170943040401e-14,
+  "independent_macd_max_sig_err": 2.3092638912203256e-14,
+  "provider_dir_summary": {
+    "0": {
+      "pos": 14,
+      "neg": 4,
+      "zero": 0
+    },
+    "1": {
+      "pos": 4,
+      "neg": 14,
+      "zero": 0
+    },
+    "2": {
+      "pos": 10,
+      "neg": 8,
+      "zero": 0
+    },
+    "3": {
+      "pos": 10,
+      "neg": 8,
+      "zero": 0
+    },
+    "4": {
+      "pos": 10,
+      "neg": 8,
+      "zero": 0
+    }
+  },
+  "negative_controls_passed": [
+    "wrong_tf",
+    "adjacent_bar",
+    "swapped_buffers",
+    "mutated_ieee754_bit",
+    "mutated_direction",
+    "truncated_row_count",
+    "duplicate_row_key",
+    "failed_release_ack",
+    "wrong_param_signature",
+    "prefix_stability_drift"
+  ],
+  "negative_controls_count": 10,
+  "firewall_cleanup_verified": true,
+  "seal_verified": true,
+  "manifest_verified": true,
+  "independent_oracle_status": "SEALED",
+  "subject_execution": "BLOCKED_PENDING_ARCHITECTURE_DESK_SEAL_ACCEPTANCE",
+  "full_afterprime_B3_B4": "BLOCKED"
+}

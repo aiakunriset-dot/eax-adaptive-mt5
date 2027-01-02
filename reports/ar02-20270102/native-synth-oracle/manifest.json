@@ -1,0 +1,46 @@
+{
+  "schema_version": "eax-ar02-native-synth-oracle-manifest-v1",
+  "note": "Exact LF byte counts and SHA-256 digests of all immutable sealed artifacts. Run `python -B -I verify_oracle.py` to reproduce verification.json.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "comparator.json": {
+      "bytes": 4293,
+      "sha256": "23a1dc8f743c3f147ccf749f3478ac9ac0c3f152aeaa603fd08725834f19584c"
+    },
+    "nsr1.native.txt": {
+      "bytes": 20826,
+      "sha256": "0b99de3cf87e919ee34d49e7e0d059dad929dd941a4d9a5c42a78037c944080d"
+    },
+    "nsr1.terminal.txt": {
+      "bytes": 5509,
+      "sha256": "f7a43f236214462cf22a1eac32b1afe0691db96a80dbcac75c6bf251ac25ef2b"
+    },
+    "nsr2.native.txt": {
+      "bytes": 20826,
+      "sha256": "39db135b805f2c5f93087171beedd8278808b0a06a4aa5594e6cd0c48e56a0af"
+    },
+    "nsr2.terminal.txt": {
+      "bytes": 5554,
+      "sha256": "00cc53128c5fc6ba3358a22421e0a66e07a59a14066a210fcccf90970b21217e"
+    },
+    "oracle_rows.json": {
+      "bytes": 39570,
+      "sha256": "d07c0a3f29cd653a44b9b9a4880eb3be222ca60cfb96c16c6e16e210795280e5"
+    },
+    "provenance.json": {
+      "bytes": 6582,
+      "sha256": "765d0f109d98e85fcb820a45140dee374f8000a6df051dc2ca4cfd6dc12f3b1d"
+    },
+    "verify_oracle.py": {
+      "bytes": 20976,
+      "sha256": "df6f7b31ad870f9b0b237172bada1a7dfb586c242e378cbe9cdb4e9f6432bcb9"
+    },
+    "oracle_seal.json": {
+      "bytes": 3821,
+      "sha256": "ab2f63b55cc441898d955b33780492a9e81ca31c4a3cccc133a86d910ab594e3"
+    }
+  }
+}
