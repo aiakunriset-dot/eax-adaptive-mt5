@@ -1,0 +1,118 @@
+JR	0	02:54:50.269	Terminal	MetaTrader 5 x64 build 6410 started for MetaQuotes Ltd.
+CF	3	02:54:50.417	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+RS	3	02:54:50.418	Compiler	Please update your MetaEditor to the latest version
+HD	2	02:54:51.445	MQL5.community	authorization failed
+GM	2	02:55:22.232	MQL5.community	authorization failed
+JE	0	02:58:48.892	Services	service 'P01Path' started
+QJ	0	02:58:48.978	Services	service 'P01Path' stopped
+KQ	2	03:00:22.822	MQL5.community	authorization failed
+KF	0	03:02:26.803	Services	service 'DR01' started
+HP	0	03:02:28.349	Services	service 'DR01' stopped
+FE	2	03:05:22.356	MQL5.community	authorization failed
+FS	0	03:10:09.412	Services	service 'DR02' started
+OL	0	03:10:12.572	Services	service 'DR02' stopped
+NJ	2	03:10:22.273	MQL5.community	authorization failed
+RO	0	03:12:01.003	Services	service 'DR17' started
+CI	0	03:12:02.540	Services	service 'DR17' stopped
+LR	0	03:12:05.961	Services	service 'DR05' started
+IL	0	03:12:07.476	Services	service 'DR05' stopped
+JE	0	03:12:13.137	Services	service 'DR03' started
+FO	0	03:12:13.960	Services	service 'DR03' stopped
+LI	0	03:12:18.946	Services	service 'DR04' started
+CR	0	03:12:19.432	Services	service 'DR04' stopped
+DL	0	03:12:26.778	Services	service 'DR06' started
+MF	0	03:12:27.509	Services	service 'DR06' stopped
+MO	0	03:12:33.864	Services	service 'DR07' started
+OI	0	03:12:34.591	Services	service 'DR07' stopped
+JR	0	03:13:12.934	Services	service 'DR08' started
+GL	0	03:13:13.301	Services	service 'DR08' stopped
+FF	0	03:14:36.413	Services	service 'DR09' started
+JO	0	03:14:36.747	Services	service 'DR09' stopped
+CI	0	03:14:43.931	Services	service 'DR10' started
+MS	0	03:14:44.686	Services	service 'DR10' stopped
+LL	0	03:14:52.179	Services	service 'DR11' started
+FF	0	03:14:52.883	Services	service 'DR11' stopped
+PO	0	03:14:55.920	Services	service 'DR12' started
+NI	0	03:14:56.000	Services	service 'DR12' stopped
+QS	0	03:14:59.933	Services	service 'DR13' started
+NL	0	03:15:01.464	Services	service 'DR13' stopped
+CF	0	03:15:08.247	Services	service 'DR14' started
+EP	0	03:15:09.792	Services	service 'DR14' stopped
+KI	0	03:15:16.579	Services	service 'DR15' started
+MS	0	03:15:18.098	Services	service 'DR15' stopped
+GP	2	03:15:22.879	MQL5.community	authorization failed
+GF	0	03:15:25.718	Services	service 'DR16' started
+KO	0	03:15:27.277	Services	service 'DR16' stopped
+FI	0	03:15:34.267	Services	service 'DR18' started
+RR	0	03:15:35.840	Services	service 'DR18' stopped
+LL	0	03:15:41.622	Services	service 'DR19' started
+CF	0	03:15:43.168	Services	service 'DR19' stopped
+OO	0	03:15:48.501	Services	service 'DR20' started
+DI	0	03:15:50.057	Services	service 'DR20' stopped
+RS	0	03:15:56.410	Services	service 'DR21' started
+NL	0	03:15:57.929	Services	service 'DR21' stopped
+IF	0	03:19:13.233	Services	service 'BR31' started
+PO	0	03:19:14.792	Services	service 'BR31' stopped
+OI	0	03:19:53.377	Services	service 'BR32' started
+IS	0	03:19:56.943	Services	service 'BR32' stopped
+KL	0	03:19:59.998	Services	service 'BR33' started
+NF	0	03:20:01.493	Services	service 'BR33' stopped
+LP	0	03:20:05.247	Services	service 'BR34' started
+MI	0	03:20:06.726	Services	service 'BR34' stopped
+GO	2	03:20:22.309	MQL5.community	authorization failed
+DP	2	03:25:22.329	MQL5.community	authorization failed
+HI	2	03:30:22.372	MQL5.community	authorization failed
+HR	2	03:35:23.000	MQL5.community	authorization failed
+RK	2	03:40:22.960	MQL5.community	authorization failed
+JP	0	03:43:01.174	Services	service 'BR36' started
+HJ	0	03:43:02.739	Services	service 'BR36' stopped
+GD	0	03:44:11.917	Services	service 'BR23' started
+HM	0	03:44:13.468	Services	service 'BR23' stopped
+RG	0	03:44:18.792	Services	service 'BR26' started
+PQ	0	03:44:21.956	Services	service 'BR26' stopped
+QJ	0	03:44:26.637	Services	service 'BR28' started
+PD	0	03:44:28.238	Services	service 'BR28' stopped
+RM	0	03:44:33.453	Services	service 'BR29' started
+PG	0	03:44:35.019	Services	service 'BR29' stopped
+NQ	0	03:44:40.542	Services	service 'BR35' started
+CJ	0	03:44:40.916	Services	service 'BR35' stopped
+QD	0	03:45:03.958	Services	service 'DR22' started
+EN	0	03:45:05.505	Services	service 'DR22' stopped
+MK	2	03:45:22.966	MQL5.community	authorization failed
+QQ	0	03:48:19.146	Services	service 'P01Path' disabled
+LF	0	03:48:21.701	Services	service 'DR01' disabled
+PL	0	03:48:24.369	Services	service 'DR02' disabled
+OS	0	03:48:27.156	Services	service 'DR17' disabled
+GI	0	03:48:30.272	Services	service 'DR05' disabled
+PP	0	03:48:33.030	Services	service 'DR03' disabled
+NF	0	03:48:35.804	Services	service 'DR04' disabled
+JM	0	03:48:39.071	Services	service 'DR06' disabled
+PS	0	03:48:43.585	Services	service 'DR07' disabled
+IJ	0	03:48:47.365	Services	service 'DR08' disabled
+RP	0	03:48:50.701	Services	service 'DR09' disabled
+MG	0	03:48:53.891	Services	service 'DR10' disabled
+HM	0	03:48:57.013	Services	service 'DR11' disabled
+MD	0	03:49:01.730	Services	service 'DR12' disabled
+HJ	0	03:49:04.869	Services	service 'DR13' disabled
+JQ	0	03:49:07.999	Services	service 'DR14' disabled
+OG	0	03:49:10.805	Services	service 'DR15' disabled
+MN	0	03:49:14.127	Services	service 'DR16' disabled
+ND	0	03:49:17.055	Services	service 'DR18' disabled
+CK	0	03:49:20.107	Services	service 'DR19' disabled
+GQ	0	03:49:22.929	Services	service 'DR20' disabled
+EH	0	03:49:25.857	Services	service 'DR21' disabled
+LN	0	03:49:30.831	Services	service 'BR31' disabled
+HE	0	03:49:38.410	Services	service 'BR32' disabled
+LK	0	03:49:42.940	Services	service 'BR33' disabled
+KR	0	03:49:46.315	Services	service 'BR34' disabled
+PH	0	03:49:49.667	Services	service 'BR36' disabled
+OO	0	03:49:53.908	Services	service 'BR23' disabled
+RE	0	03:49:59.140	Services	service 'BR26' disabled
+LL	0	03:50:03.882	Services	service 'BR28' disabled
+IR	0	03:50:07.202	Services	service 'BR29' disabled
+CI	0	03:50:11.051	Services	service 'BR35' disabled
+MO	0	03:50:15.727	Services	service 'DR22' disabled
+FE	2	03:50:22.990	MQL5.community	authorization failed
+CR	0	03:50:47.979	Terminal	exit with code 0
+PP	0	03:50:48.513	Terminal	stopped with 0
+KK	0	03:50:48.577	Terminal	shutdown with 0

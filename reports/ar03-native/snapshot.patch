@@ -1,0 +1,12 @@
+--- ../ar03-delta/SubjectDelta.mq5
++++ first_fix.mq5
+@@ -13,3 +13,3 @@
+ uint traceCRC=0xFFFFFFFF,chain=0xFFFFFFFF;
+-string tag,stream,sid,rid,cache,tail;
++string tag,stream,sid,rid,cache="",tail="";
+ long began,gate,limit,rstart,cutoff,prevB,prevA,lastSlot,lastLocal=-1,mid;
+@@ -242,3 +242,3 @@
+    snapshot=size==0?"":CharArrayToString(buf,0,(int)size,CP_UTF8);
+-   return StringLen(snapshot)==(int)size && StringSubstr(snapshot,0,StringLen(cache))==cache;
++   return StringLen(snapshot)==(int)size && (StringLen(cache)==0 || StringSubstr(snapshot,0,StringLen(cache))==cache);
+ }

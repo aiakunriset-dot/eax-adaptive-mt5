@@ -1,0 +1,67 @@
+created EAX_O1_P01D_44aaa51927c54af58fe1695d2a905ec6_S_Outbound_Any
+New-NetFirewallRule : An unspecified, multicast, broadcast, or loopback IPv6 address was specified.
+removed EAX_O1_P01D_44aaa51927c54af58fe1695d2a905ec6_S_Outbound_Any
+POLICY_RECONCILED 128CED6B4CCA23A5D4E445006E5B6C0B0F9F6E72118118078BA182926A66E644 CODEX_UNCHANGED ACTIVE_UNCHANGED
+{
+    "prefix":  "EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb",
+    "policy":  {
+                   "profiles":  [
+                                    {
+                                        "Name":  "Domain",
+                                        "Enabled":  1,
+                                        "AllowLocalFirewallRules":  1,
+                                        "DefaultInboundAction":  4,
+                                        "DefaultOutboundAction":  2
+                                    },
+                                    {
+                                        "Name":  "Private",
+                                        "Enabled":  1,
+                                        "AllowLocalFirewallRules":  1,
+                                        "DefaultInboundAction":  4,
+                                        "DefaultOutboundAction":  2
+                                    },
+                                    {
+                                        "Name":  "Public",
+                                        "Enabled":  1,
+                                        "AllowLocalFirewallRules":  1,
+                                        "DefaultInboundAction":  4,
+                                        "DefaultOutboundAction":  2
+                                    }
+                                ],
+                   "inventory":  "128CED6B4CCA23A5D4E445006E5B6C0B0F9F6E72118118078BA182926A66E644",
+                   "count":  314
+               },
+    "active":  [
+                   "6956@639343637630453380",
+                   "9824@639343638032584300"
+               ]
+}
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_Any
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_TCP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_UDP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_Any
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_TCP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_UDP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_Any
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_TCP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_UDP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_Any
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_TCP
+created EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_UDP
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_Any ProfileInactive,Enforced,Enforced,Enforced local=Any remote=Any ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_TCP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=1-65535 user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Outbound_UDP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_Any ProfileInactive,Enforced,Enforced,Enforced local=Any remote=Any ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_TCP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=1-65535 user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_S_Inbound_UDP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_Any ProfileInactive,Enforced,Enforced,Enforced local=Any remote=Any ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_TCP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=1-65535 user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Outbound_UDP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_Any ProfileInactive,Enforced,Enforced,Enforced local=Any remote=Any ports=Any user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_TCP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=1-65535 user=Any
+EAX_O1_P01D_6a6096bbb73743f19a40c3f8b52b1ecb_R_Inbound_UDP ProfileInactive,Enforced,Enforced,Enforced local=Any remote=127.0.0.0/255.0.0.0 ::/127 ports=Any user=Any
+{"S": [{"layer": "CONNECT_V4", "id": 80400, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 137438953472, "overriding_permits": 0}, {"layer": "CONNECT_V6", "id": 80401, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 68719476736, "overriding_permits": 0}, {"layer": "RECV_ACCEPT_V4", "id": 80402, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 549755813888, "overriding_permits": 0}, {"layer": "RECV_ACCEPT_V6", "id": 80403, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 137438953472, "overriding_permits": 0}], "R": [{"layer": "CONNECT_V4", "id": 80404, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 137438953472, "overriding_permits": 0}, {"layer": "CONNECT_V6", "id": 80405, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 68719476736, "overriding_permits": 0}, {"layer": "RECV_ACCEPT_V4", "id": 80406, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 549755813888, "overriding_permits": 0}, {"layer": "RECV_ACCEPT_V6", "id": 80407, "exact_app_only": true, "action": "BLOCK", "sublayer": "UNIVERSAL", "weight": 137438953472, "overriding_permits": 0}]}
+Documents 0 True
+Roaming 0 True
+Local 0 True
+2027-01-03T02:52:34.4250898+07:00

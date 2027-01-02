@@ -1,0 +1,7 @@
+--- first_fix.mq5
++++ SubjectDelta.mq5
+@@ -183,3 +183,3 @@
+    long finish;
+-   if(S_MAX_PROBES!=12 || StringSplit(body,'|',f)!=17 || !Number(f[15],"STOP_HOST_MS",finish) || finish<lastSlot
++   if(S_MAX_PROBES!=12 || StringSplit(body,'|',f)!=18 || !Number(f[16],"STOP_HOST_MS",finish) || finish<lastSlot
+       || finish>snapshotHost || finish>=cutoff || pending || refs!=10-S_MISS || closedRefs!=refs ||

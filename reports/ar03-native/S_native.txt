@@ -1,0 +1,125 @@
+MS	0	02:58:46.660	P01Path	P01|GUARD role=S path=1 offline=1
+JM	0	03:00:00.694	ReplayWhole	P01|GUARD role=S path=1 offline=1
+DG	0	03:00:00.705	ReplayWhole	P01|END start=558595953 limit=558610953 end=558595953 tests=33 failed=0 frames=26 refs=10 slots=12 fragments=152 eligible=0
+DQ	0	03:00:32.825	ReplaySplit	P01|GUARD role=S path=1 offline=1
+MK	0	03:00:34.710	ReplaySplit	P01|END start=558628078 limit=558643078 end=558629968 tests=34 failed=0 frames=26 refs=10 slots=12 fragments=151 eligible=0
+JE	0	03:02:23.652	DS01	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+JD	0	03:02:26.948	DS01	S|result=BLOCK run=P01D_CCD869985BF8A874FE55BAAE133E6D7B fault=0 D_count=0 eligible=0
+FK	0	03:06:26.091	SnapshotProbe2	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+DF	0	03:06:26.093	SnapshotProbe2	S_DIAG|whole ok=0 len=8034 cache=0 sublen=0 err=0
+MM	0	03:06:26.093	SnapshotProbe2	S_DIAG|valid_prefix ok=1
+QE	0	03:06:26.094	SnapshotProbe2	S_DIAG|changed_prefix ok=0
+CS	0	03:06:26.094	SnapshotProbe2	S_DIAG|empty ok=1 len=0 err=5035
+KI	0	03:08:46.688	SnapshotProbe3	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+CD	0	03:08:46.690	SnapshotProbe3	S_DIAG|whole ok=1 len=8034 cache=0 sublen=0 err=0
+NH	0	03:08:46.691	SnapshotProbe3	S_DIAG|valid_prefix ok=1
+CR	0	03:08:46.691	SnapshotProbe3	S_DIAG|changed_prefix ok=0
+IG	0	03:08:46.692	SnapshotProbe3	S_DIAG|empty ok=1 len=0 err=0
+IR	0	03:10:06.846	AS02	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+KQ	0	03:10:12.683	AS02	S|result=BLOCK run=P01D_3E33B58273B30B9216036733265EBD39 fault=0 D_count=10 eligible=0
+KE	0	03:11:59.311	AS17	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+KI	0	03:12:01.345	AS17	S|RENEW_REJECTED seq=1
+MS	0	03:12:01.405	AS17	S|RENEW_REJECTED seq=2
+LE	0	03:12:01.500	AS17	S|RENEW_REJECTED seq=3
+KO	0	03:12:01.607	AS17	S|RENEW_REJECTED seq=4
+QR	0	03:12:01.796	AS17	S|RENEW_REJECTED seq=5
+QD	0	03:12:01.900	AS17	S|RENEW_REJECTED seq=6
+DN	0	03:12:02.112	AS17	S|RENEW_REJECTED seq=7
+PP	0	03:12:02.201	AS17	S|RENEW_REJECTED seq=8
+PJ	0	03:12:02.297	AS17	S|RENEW_REJECTED seq=9
+MO	0	03:12:02.405	AS17	S|RENEW_REJECTED seq=10
+JH	0	03:12:02.572	AS17	S|result=BLOCK run=P01D_A3A5C0D6DAAD84E505828ABED3F266A8 fault=5 D_count=10 eligible=0
+IL	0	03:12:04.469	AS05	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+NS	0	03:12:07.548	AS05	S|result=BLOCK run=P01D_D9496A5FF8190560EB05DC56E3C2DAFE fault=0 D_count=9 eligible=0
+EO	0	03:12:10.305	AS03	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+EQ	0	03:12:14.181	AS03	S|result=BLOCK run=P01D_F17B38351C384DD99A43B4B4BD9B4FCE fault=0 D_count=0 eligible=0
+JR	0	03:12:17.252	AS04	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+CS	0	03:12:19.448	AS04	S|result=BLOCK run=P01D_AE24B91F33B79A08021E4F15EA490F39 fault=0 D_count=1 eligible=0
+RD	0	03:12:24.162	AS06	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+QE	0	03:12:31.579	AS07	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+ID	0	03:12:34.677	AS07	S|result=BLOCK run=P01D_8DD95E39035B1B8013057299BDD6DB8C fault=0 D_count=4 eligible=0
+JF	0	03:12:39.153	AS06	S|result=BLOCK run=P01D_F3603A234EC817CA776B14E7242DB5B7 fault=0 D_count=4 eligible=0
+CI	0	03:13:11.421	AS08	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+OJ	0	03:13:17.143	AS09	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+HK	0	03:13:26.426	AS08	S|result=BLOCK run=P01D_98834644B1E519164C5D4D173EA9BE66 fault=0 D_count=2 eligible=0
+PR	0	03:13:32.140	AS09	S|result=BLOCK run=P01D_433F8F23F461887051109FCFE13E77AA fault=0 D_count=0 eligible=0
+GO	0	03:14:41.217	AS10	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+EO	0	03:14:49.562	AS11	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+OQ	0	03:14:56.233	AS10	S|result=BLOCK run=P01D_A7C0A380885F52C36B6FF846F6911D21 fault=0 D_count=4 eligible=0
+FR	0	03:14:58.019	AS13	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+PL	0	03:15:00.275	AS13	S|WRITE_FAIL kind=E class=INJECTED err=99001
+OG	0	03:15:00.276	AS13	S|result=BLOCK run=P01D_2D7348AF08866B757A62DD0E366CC612 fault=1 D_count=0 eligible=0
+LR	0	03:15:04.561	AS11	S|result=BLOCK run=P01D_7C67533D99F6578D12971EDB1A879BD6 fault=0 D_count=4 eligible=0
+PN	0	03:15:05.194	AS14	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+DS	0	03:15:08.647	AS14	S|SHORT_E class=INJECTED actual=68 expected=137 err=0
+MK	0	03:15:08.647	AS14	S|result=BLOCK run=P01D_584DB724FCFF6CEF26B25019BC45B9B7 fault=2 D_count=0 eligible=0
+OG	0	03:15:13.292	AS15	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+FD	0	03:15:16.689	AS15	S|WRITE_FAIL kind=POLL class=INJECTED err=99001
+RO	0	03:15:16.691	AS15	S|result=BLOCK run=P01D_3D0B123623DB2C5EC6FC97BDD14D9A7F fault=3 D_count=0 eligible=0
+NP	0	03:15:21.886	AS16	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+PL	0	03:15:27.400	AS16	S|result=BLOCK run=P01D_275615E8E9DEB23FC73F47C4D5BC20EE fault=4 D_count=10 eligible=0
+GS	0	03:15:30.719	AS18	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+KM	0	03:15:34.612	AS18	S|result=BLOCK run=P01D_6CF0377A8A211073B874A1B236435B98 fault=6 D_count=0 eligible=0
+EF	0	03:15:38.363	AS19	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+MH	0	03:15:41.951	AS19	S|result=BLOCK run=P01D_7F02DF78D4A6DD93A5F1010CB3039C83 fault=7 D_count=0 eligible=0
+MH	0	03:15:45.756	AS20	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+CH	0	03:15:48.845	AS20	S|result=BLOCK run=P01D_46A3EE1EC0B06BD449918A805B365D56 fault=8 D_count=0 eligible=0
+EK	0	03:15:53.127	AS21	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+MG	0	03:15:56.680	AS21	S|result=BLOCK run=P01D_88991A07761B7CD15C4A11620278339BX fault=9 D_count=0 eligible=0
+GM	0	03:19:11.121	BS31	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+OQ	0	03:19:14.945	BS31	S|result=SEALED run=P01D_DA47D1AE46EED311FDBBE6955B79A0CB fault=0 D_count=10 eligible=0
+PP	0	03:19:51.435	BS32	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+NP	0	03:19:56.973	BS32	S|result=SEALED run=P01D_F16B03F1B3ECB8F2750CD03DBAB142CB fault=0 D_count=10 eligible=0
+MR	0	03:19:57.877	BS33	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+FN	0	03:20:01.531	BS33	S|result=SEALED run=P01D_9CDD6A6AF29BF0F1675275B419E0DA99 fault=0 D_count=9 eligible=0
+RE	0	03:20:03.678	BS34	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+LI	0	03:20:05.486	BS34	S|RENEW_REJECTED seq=1
+HS	0	03:20:05.597	BS34	S|RENEW_REJECTED seq=2
+DE	0	03:20:05.682	BS34	S|RENEW_REJECTED seq=3
+FO	0	03:20:05.791	BS34	S|RENEW_REJECTED seq=4
+NQ	0	03:20:05.985	BS34	S|RENEW_REJECTED seq=5
+FD	0	03:20:06.156	BS34	S|RENEW_REJECTED seq=6
+JN	0	03:20:06.423	BS34	S|RENEW_REJECTED seq=7
+GP	0	03:20:06.429	BS34	S|RENEW_REJECTED seq=8
+RJ	0	03:20:06.698	BS34	S|RENEW_REJECTED seq=9
+LO	0	03:20:06.698	BS34	S|RENEW_REJECTED seq=10
+OJ	0	03:20:06.816	BS34	S|result=SEALED run=P01D_F7AE06747FAEB095D16076736B445C49 fault=5 D_count=10 eligible=0
+QL	0	03:20:48.638	BS41	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+LR	0	03:20:49.395	BS41	S|result=BLOCK run=P01D_7BD200C684C103B39865E88FF6474FC6 fault=0 D_count=0 eligible=0
+EO	0	03:20:51.541	BS42	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+RQ	0	03:20:52.643	BS42	S|result=BLOCK run=P01D_0F1ED5C5F6EF6E359D5B333B6A410B3C fault=0 D_count=0 eligible=0
+NQ	0	03:20:54.636	BS43	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+NL	0	03:20:55.793	BS43	S|result=BLOCK run=P01D_38675811AF2012FEF2DBD3C09F840FE8 fault=0 D_count=0 eligible=0
+GD	0	03:21:00.735	BS44	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+FE	0	03:21:03.627	BS44	S|result=BLOCK run=P01D_E2003B36C729AF6C6EF82D6673C1F444 fault=0 D_count=0 eligible=0
+QG	0	03:21:07.139	BS45	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+OK	0	03:21:07.140	BS45	S|BLOCK preexisting channel
+HP	0	03:42:49.714	BS46	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+JP	0	03:42:50.516	BS46	S|result=BLOCK run=P01D_7EF861451477E178D53BBA423CBC28A6 fault=0 D_count=0 eligible=0
+JS	0	03:42:52.814	BS47	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+ON	0	03:42:54.433	BS47	S|result=BLOCK run=P01D_757022AF3D95AD0A59BAB11D15E9B1DE fault=0 D_count=10 eligible=0
+LF	0	03:42:58.601	BS36	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+HH	0	03:43:02.854	BS36	S|WRITE_FAIL kind=END class=INJECTED err=99001
+NO	0	03:43:02.855	BS36	S|result=BLOCK run=P01D_FCDD632BD02D25AF6C5B3120CC307117 fault=4 D_count=10 eligible=0
+NO	0	03:44:09.854	BS23	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+JO	0	03:44:13.591	BS23	S|result=SEALED run=P01D_5F7C655459C880FD493D4A76B7D1B34E fault=0 D_count=10 eligible=0
+OR	0	03:44:15.693	BS26	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+OR	0	03:44:22.019	BS26	S|result=SEALED run=P01D_AC5C990371AD49A4F5C693C62C9DFEF5 fault=0 D_count=10 eligible=0
+LD	0	03:44:24.311	BS28	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+RH	0	03:44:28.414	BS28	S|result=SEALED run=P01D_EA5DE554BD1544D19455494D8E7F8F04 fault=0 D_count=9 eligible=0
+FF	0	03:44:31.422	BS29	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+IK	0	03:44:33.837	BS29	S|RENEW_REJECTED seq=1
+LM	0	03:44:33.882	BS29	S|RENEW_REJECTED seq=2
+DG	0	03:44:33.984	BS29	S|RENEW_REJECTED seq=3
+QI	0	03:44:34.109	BS29	S|RENEW_REJECTED seq=4
+LS	0	03:44:34.293	BS29	S|RENEW_REJECTED seq=5
+QE	0	03:44:34.385	BS29	S|RENEW_REJECTED seq=6
+NH	0	03:44:34.620	BS29	S|RENEW_REJECTED seq=7
+GR	0	03:44:34.710	BS29	S|RENEW_REJECTED seq=8
+ND	0	03:44:34.824	BS29	S|RENEW_REJECTED seq=9
+QM	0	03:44:34.991	BS29	S|RENEW_REJECTED seq=10
+OL	0	03:44:35.151	BS29	S|result=SEALED run=P01D_FCF995BC3A7F7FBE01945031CBBEC8E9 fault=5 D_count=10 eligible=0
+LN	0	03:44:38.355	CS35	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+QO	0	03:44:53.383	CS35	S|result=BLOCK run=P01D_E11B99503A5349EB66A7CA958940D414 fault=0 D_count=2 eligible=0
+JQ	0	03:45:01.968	BS22	A0V2|GUARD role=S portable=1 suffix=1 common_exact=1 offline=1 nontrade=1 nodll=1 tag=EXACT_3CD2B4B4
+CN	0	03:45:05.632	BS22	S|result=SEALED run=P01D_1D36F35A63D2F05462F441832AC357C5 fault=0 D_count=10 eligible=0

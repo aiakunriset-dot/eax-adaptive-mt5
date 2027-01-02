@@ -1,0 +1,174 @@
+{
+  "schema_version": "eax-ar03-p01-delta-r2-ag-ref-manifest-v1",
+  "note": "Exact LF byte counts and SHA-256 digests of public Antigravity P-01-DELTA-01 R2 completion handoff artifacts. Zero EX5 binaries and zero unpublished plaintext run IDs included.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "a0_schema_v2.json": {
+      "bytes": 4813,
+      "sha256": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095"
+    },
+    "ag_ref_delta_r2_attestation.json": {
+      "bytes": 23217,
+      "sha256": "ac87c751200ead5cdcc08d06e9ea976c6bfe6acedf2bb7c7bcbd295919d695f2"
+    },
+    "AR03A0FrameV2.mqh": {
+      "bytes": 10602,
+      "sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb"
+    },
+    "AR03RefClockFaultV2.mq5": {
+      "bytes": 246,
+      "sha256": "ed8fb2b71ba6be2613e4f1e16b04b8320c0036777be672cfadeb33fc20725572"
+    },
+    "AR03RefHardStopV2.mq5": {
+      "bytes": 221,
+      "sha256": "98daeea59f89692fc9889684d1be16a3fe66d2866477973e643c05f9db006457"
+    },
+    "AR03RefKernelV2.mqh": {
+      "bytes": 30836,
+      "sha256": "5b25416b85a5eb6ad2583ed151faecc51828fb459d470776b1bf5fdaa84a2d5d"
+    },
+    "AR03RefMissedSlotV2.mq5": {
+      "bytes": 248,
+      "sha256": "aedad24f31270b646e6d13fb793258fb958959c279add98a75326b3e4ca5bcec"
+    },
+    "AR03RefNegPrefixV2.mq5": {
+      "bytes": 10819,
+      "sha256": "78a31cb9e9e9bd084dfb26f81f189c3992071bc7482a3e711f82a85aa81c308e"
+    },
+    "AR03RefObserverV2.mq5": {
+      "bytes": 217,
+      "sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38"
+    },
+    "AR03RefPartialStopV2.mq5": {
+      "bytes": 279,
+      "sha256": "b33ea4b757ce2d02da6c68016a3cb30b73387d7f38151d463cb0aef485d69253"
+    },
+    "AR03RefSealDest2FailV2.mq5": {
+      "bytes": 249,
+      "sha256": "8376a9d1d0f01f8b82d6a94fd27ca8234e2d87baa793664e8096debcb0659202"
+    },
+    "AR03RefSealShortV2.mq5": {
+      "bytes": 252,
+      "sha256": "9040ec540dce52dc7a488e91410f6fa0231877694cceaa26a9820265c337710d"
+    },
+    "AR03RefSlotFailV2.mq5": {
+      "bytes": 251,
+      "sha256": "bbaeab136a84385261b288ac42a672f27d741a487898a439e7e6d8fd5d5d7fd3"
+    },
+    "AR03RefSlotShortV2.mq5": {
+      "bytes": 252,
+      "sha256": "34cd30577bb124feb564f589a191599e2c0bb0c7b7315e8b2d4c556f157d57ba"
+    },
+    "AR03RefSplitAppendV2.mq5": {
+      "bytes": 278,
+      "sha256": "3b8dd3f7d8b25d325c386c163828e9ac1bec238eb763fe5ccf7f796ef26a7772"
+    },
+    "AR03RefWriteFailV2.mq5": {
+      "bytes": 248,
+      "sha256": "9ac19a2bd7e1f23da2302e6a8ae81647d9c25dd79c759d8968d327cb846bb7df"
+    },
+    "compile_logs/01_normal_green.compile.txt": {
+      "bytes": 1640,
+      "sha256": "f11190c8038090191a5b03d7dfe3781fe7e8756ab137e7ffe69420cd0ce2998d"
+    },
+    "compile_logs/02_split_append.compile.txt": {
+      "bytes": 1652,
+      "sha256": "29fd60225c0b3cc8f122b7cef0de5c4c6d74c7dcdc02ef8f444133c1b703442f"
+    },
+    "compile_logs/03_hard_stop.compile.txt": {
+      "bytes": 1640,
+      "sha256": "db3e2a169f5a554785d86293c28f728c95b6f1eca8853dd638783a2f99964a12"
+    },
+    "compile_logs/04_partial_stop.compile.txt": {
+      "bytes": 1652,
+      "sha256": "fedf0c11788b09e00972bc3aad39c96a3d4c71b164d419c7be26132276155a08"
+    },
+    "compile_logs/05_missed_slot.compile.txt": {
+      "bytes": 1648,
+      "sha256": "9f3501ddc4db0c0434692abc7aac313ce38e245cc976c6f48e8d67a0ad836c35"
+    },
+    "compile_logs/06_write_fail.compile.txt": {
+      "bytes": 1644,
+      "sha256": "226b06cea579230e95f39393285fe8e9af3ae6cad8ed0015c7b730988808fd64"
+    },
+    "compile_logs/07_clock_fault.compile.txt": {
+      "bytes": 1648,
+      "sha256": "7dd4e1d45e2beb72ba31018df6f5b529f7184f3d83513ec1f1f19a2911ade8db"
+    },
+    "compile_logs/08_slot_short.compile.txt": {
+      "bytes": 1644,
+      "sha256": "7231f3d2ba4cb126b97812a0ed1c20513d799fed473d21856cc5be8fb43144b1"
+    },
+    "compile_logs/09_slot_fail.compile.txt": {
+      "bytes": 1640,
+      "sha256": "527d3bc9ef567685a3488abe7219a968974a60a5be8d51c277dd1acab3bfdcce"
+    },
+    "compile_logs/10_seal_short.compile.txt": {
+      "bytes": 1644,
+      "sha256": "278080c6c7b4639d15ac2fc03c15ae076f847142ca7ed62a56ac5ebb2a8908d1"
+    },
+    "compile_logs/11_seal_dest2_fail.compile.txt": {
+      "bytes": 1660,
+      "sha256": "9b22e4ad3aec6fbef06edda83a230385525d8cf93cd6425bd51d30df936a7468"
+    },
+    "compile_logs/12_neg_prefix.compile.txt": {
+      "bytes": 1563,
+      "sha256": "91dfa3296b67138ee6370f3c5600b64cb7bc307498be96c18b39620cacc0e3a0"
+    },
+    "compile_logs/13_s_fail_e.compile.txt": {
+      "bytes": 1640,
+      "sha256": "e7c701d98a91544bfbd0b96ea24e02b707b35dd50c5b80b146a0d179a116ce14"
+    },
+    "compile_logs/14_s_short_e.compile.txt": {
+      "bytes": 1640,
+      "sha256": "161e9adec3aa180242a09b11ec06235c823b4b8a93e5cad109e612bece5de1f3"
+    },
+    "compile_logs/15_s_fail_poll.compile.txt": {
+      "bytes": 1640,
+      "sha256": "e72ee5c41b93bd2a3b8667ce8b7b949eb4e7a6b30086fec25050665e43f84771"
+    },
+    "compile_logs/16_s_fail_end.compile.txt": {
+      "bytes": 1640,
+      "sha256": "f8fe51de8ad2e5ca4ad9ec41086fd3452a87cf706040c76ab5f672ca045ea0aa"
+    },
+    "compile_logs/17_s_renew.compile.txt": {
+      "bytes": 1640,
+      "sha256": "da4b895d59bfe51271ea20e4a42f11877a2455969e8e9de82f8c5f114e9c019b"
+    },
+    "compile_logs/18_s_clock_reset.compile.txt": {
+      "bytes": 1640,
+      "sha256": "2410fd353f63468789e0a93655ecbe27b11b2ff0170aae8f36800cfe5c035eef"
+    },
+    "compile_logs/19_s_clock_jump.compile.txt": {
+      "bytes": 1640,
+      "sha256": "da86f2773a33cbafd554b5cf830951de68a3e495c0dfeeccb5070a189f5530e4"
+    },
+    "compile_logs/20_s_stale.compile.txt": {
+      "bytes": 1640,
+      "sha256": "c91ac8c6e82edd4c1b9931ca2f5d648c4ac7c6b5cfb2d3481ed64e0478573ab3"
+    },
+    "compile_logs/21_s_wrong.compile.txt": {
+      "bytes": 1640,
+      "sha256": "721e449b100540f3eb083ae0744b67b0b5f18972eab7e9cfca9d24fce01f2b6f"
+    },
+    "compile_logs/22_restored_green.compile.txt": {
+      "bytes": 1640,
+      "sha256": "b40f06aa5d5ccf85653c3260d2c84993dce9df7a12b498a026f8dbe16fee03ab"
+    },
+    "r1_to_r2_kernel.diff": {
+      "bytes": 27233,
+      "sha256": "12a79ef06ad033eb3c05455a80b7bdbb19393dd449eaed1ca1a7d45ff2d274d5"
+    },
+    "r1_to_r2_neg_prefix.diff": {
+      "bytes": 18582,
+      "sha256": "20ada1e255597ce452a2cf8f8c132569c4fc4fd49de813427942e72b2a14a509"
+    },
+    "verify_reference_delta_r2.py": {
+      "bytes": 42012,
+      "sha256": "ff10e11af09d09507c85860a8e7372e8f1002e2430555721031914992ac598e7"
+    }
+  }
+}
