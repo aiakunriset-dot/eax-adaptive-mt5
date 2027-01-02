@@ -1,0 +1,33 @@
+{
+  "grid_run": "NSG01",
+  "process": 5692,
+  "account_context": "CodexSandboxOffline",
+  "terminal_sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+  "compile": {
+    "AR02Grid": {
+      "process_exit": 1,
+      "raw_log": "9ebdd50465a9dc5ba9f87f8ecc09e76ac35b20dc91d110529c038b06d8d71ef5",
+      "source": "a14b3e603e7d0ea53fb302cdc00295566718e36b1b6ddc4921c9511cd147fc78",
+      "binary": "a600b22347c8baf5e8013da1fa0a3dfc03bc91e486bb93766a480b94ba8c2870",
+      "dispatched": true
+    },
+    "AR02Reference": {
+      "process_exit": 1,
+      "raw_log": "1b5d315a9259ffd8af185b7ef88316d6b6ee27f7aad144dfb65cee2cf511c66a",
+      "source": "1a6d10ac782a0d624c8ca6c9c6f3d95a92b46cd34248ce0f5ae5b15f49d10abd",
+      "binary": "4f81dbad8fcb9b94610f2023b7f1bc75c2ee470f2b95800c27b8f4deb44bf68b",
+      "dispatched": false
+    }
+  },
+  "raw_grid_log": "ae6d12c63908a55b7ec3ef04713bfe54fa376d5eecde4c554f28620e941d39d1",
+  "raw_terminal_log": "ef4c85141d60b38e255bf075724bdec1f388b38e0e9dab6948c95611013c72ae",
+  "synthetic_store_files": [
+    "bases/Custom/history/EAX_SYN_AR02_70102/2001.hcc",
+    "bases/Custom/history/EAX_SYN_AR02_70102/2027.hcc",
+    "bases/Custom/history/EAX_SYN_AR02_70102/cache/M1.hc",
+    "bases/Custom/history/EAX_SYN_AR02_70102/cache/M15.hc",
+    "bases/Custom/history/EAX_SYN_AR02_70102/cache/M5.hc"
+  ],
+  "stage_sha256": "8c8489448cc73e3b0e0da90967ce85086830f3838f97e395f3b3de3178687613"
+}

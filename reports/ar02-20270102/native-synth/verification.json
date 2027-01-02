@@ -1,0 +1,18 @@
+{
+  "run": "NSG01",
+  "native_grids": 6,
+  "minimum_closed_M15": 96,
+  "staged_hash_records": 9,
+  "negative_pre_dispatch": "wrong bytes rejected",
+  "offline_key_negatives": [
+    "TF",
+    "bar",
+    "buffer"
+  ],
+  "expected_reference_keys": 90,
+  "observed_reference_rows": 0,
+  "independent_seal": "NOT VERIFIED",
+  "native_provider_warmup": "NOT VERIFIED",
+  "subject": "BLOCKED",
+  "full_B3_B4": "BLOCKED"
+}
