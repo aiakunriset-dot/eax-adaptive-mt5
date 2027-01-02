@@ -1,0 +1,277 @@
+{
+  "launcher": "CodexSandboxOffline",
+  "observations": "Operator transcript plus post-exit file checks. Times Unix seconds. Paths suppressed.",
+  "processes": {
+    "S": {
+      "pid": 9624,
+      "start": 1798908193.1169655,
+      "wait_returned": 1798909814.1990147,
+      "exit": 0,
+      "common": "private/AppData/Roaming/MetaQuotes/Terminal/Common",
+      "path_probe": {
+        "bytes": 346,
+        "sha256": "9b23712cf3adce9ddf9f0d9994d6ef1f409949e554063e318e68e280c1e433c7"
+      },
+      "guard": "100",
+      "terminal": {
+        "bytes": 121120528,
+        "sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82"
+      },
+      "config": {
+        "bytes": 56,
+        "sha256": "0409aad1477874346c8e89dc52b7de3164b3b61d1bc420ad0147841190a7626b"
+      },
+      "services": {
+        "P01Path": {
+          "bytes": 10638,
+          "sha256": "3f759b2a5e1d0934f669d603dc867c828a37a842b1a8c65cf438b4ba98762ba3"
+        },
+        "P01Red": {
+          "bytes": 10998,
+          "sha256": "056d4295e204c440c4a033972f8993eaade359a533e2d781ed7c59f3d70133b1"
+        },
+        "P01Stop": {
+          "bytes": 41348,
+          "sha256": "71cba67adfc72b84d43e03c8a36f713098d6a596879828379985b641f8ec1ccb"
+        },
+        "P01Subject": {
+          "bytes": 42124,
+          "sha256": "c3b223585389cf6c4ddd048bd8b94105daf46810ff1adb59673e8621e40fa945"
+        }
+      },
+      "raw_logs": {
+        "MQL5/Logs/20270102.log": {
+          "bytes": 412,
+          "sha256": "edd3e1a8c73250c1cc04807d4ccbc33be0316b50398b2a6867955157a778c8de"
+        },
+        "MQL5/Logs/20270103.log": {
+          "bytes": 1702,
+          "sha256": "452331ffb9aca82e15cc0964128cfbf3ff7b5fa0a212d56d8ae63f619ddc96e0"
+        },
+        "logs/20270102.log": {
+          "bytes": 3152,
+          "sha256": "3ab42963e37d6880d149a092a6d01a9ae99ca536fa9381e5c222ffe4a2f74b05"
+        },
+        "logs/20270103.log": {
+          "bytes": 1826,
+          "sha256": "5309a8811ebabc9b6cddb1125090d43f3fe1b0ca27913b0a097e233f8acb4e63"
+        }
+      }
+    },
+    "R": {
+      "pid": 1812,
+      "start": 1798908197.681414,
+      "wait_returned": 1798909814.4879549,
+      "exit": 0,
+      "common": "private/AppData/Roaming/MetaQuotes/Terminal/Common",
+      "path_probe": {
+        "bytes": 346,
+        "sha256": "f83e7684da1ca36bbddcf29058bfef8c05fc6a20a2a6bb76f10bdeb160aa4e22"
+      },
+      "guard": "100",
+      "terminal": {
+        "bytes": 121120528,
+        "sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82"
+      },
+      "config": {
+        "bytes": 56,
+        "sha256": "0409aad1477874346c8e89dc52b7de3164b3b61d1bc420ad0147841190a7626b"
+      },
+      "services": {
+        "AR03RefObserver": {
+          "bytes": 19374,
+          "sha256": "77c08787c5db0c2d56d789a29a722b5c02a7e63bd2145670ff3982519dd34731"
+        },
+        "AR03RefObserverRed": {
+          "bytes": 15044,
+          "sha256": "ff2b2238df348dbc1e598ff422942a1e6936d95394ce9a724be4cbe1d6277ef9"
+        },
+        "P01Path": {
+          "bytes": 10638,
+          "sha256": "3f759b2a5e1d0934f669d603dc867c828a37a842b1a8c65cf438b4ba98762ba3"
+        }
+      },
+      "raw_logs": {
+        "MQL5/Logs/20270102.log": {
+          "bytes": 482,
+          "sha256": "cda3f741d40df7589a6c1f3f326f4e4722ed37da92e7d8db9f4264e634bd5abe"
+        },
+        "MQL5/Logs/20270103.log": {
+          "bytes": 1018,
+          "sha256": "d04068f34a527a2826137c3488d50ab40598dd85e409c99c58f4ec728df4ea70"
+        },
+        "logs/20270102.log": {
+          "bytes": 3224,
+          "sha256": "1b2a7b59cbb75f1fde6275b8de1ffe8f45693389e65250b9145877b97966694b"
+        },
+        "logs/20270103.log": {
+          "bytes": 1234,
+          "sha256": "69022b39a4b0fafbad9e6dec6c86a2e8ecc7225098b66c3df348708f1146e358"
+        }
+      }
+    }
+  },
+  "compiler": {
+    "bytes": 70516152,
+    "sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01"
+  },
+  "builds": {
+    "P01Subject": {
+      "source": {
+        "bytes": 12542,
+        "sha256": "f895ad824bac0d4a86ccff4daaad3555d5b468f347a117579dfa3c3f77981eb2"
+      },
+      "raw": {
+        "bytes": 3602,
+        "sha256": "bc8d23f86bab429c405653e5fefe4a9ad1a9c584e86bc63a1de03cf5aa90c1ae"
+      },
+      "ex5": {
+        "bytes": 42124,
+        "sha256": "c3b223585389cf6c4ddd048bd8b94105daf46810ff1adb59673e8621e40fa945"
+      },
+      "result": "Result: 0 errors, 0 warnings, 9935 ms elapsed, cpu='X64 Regular'"
+    },
+    "P01Stop": {
+      "source": {
+        "bytes": 83,
+        "sha256": "aa51e41097305211f673cb829bee6a3459ccb5a4fa45b9823ee1d99fbcf7a07c"
+      },
+      "raw": {
+        "bytes": 3886,
+        "sha256": "6fab1784d9e7200c7e1730a030fdb43c31785f46c746fb6186943c63f5d5b522"
+      },
+      "ex5": {
+        "bytes": 41348,
+        "sha256": "71cba67adfc72b84d43e03c8a36f713098d6a596879828379985b641f8ec1ccb"
+      },
+      "result": "Result: 0 errors, 0 warnings, 10282 ms elapsed, cpu='X64 Regular'"
+    },
+    "P01Path": {
+      "source": {
+        "bytes": 527,
+        "sha256": "d9779a8c89eb6f6cdf23f4b86402ed9a8357b1c1249e6ade78425033fb0df384"
+      },
+      "raw": {
+        "bytes": 3282,
+        "sha256": "eac483d091e187d052842fef5498daf73fb48e96bf06d514abebe696131f65e3"
+      },
+      "ex5": {
+        "bytes": 10638,
+        "sha256": "3f759b2a5e1d0934f669d603dc867c828a37a842b1a8c65cf438b4ba98762ba3"
+      },
+      "result": "Result: 0 errors, 0 warnings, 1824 ms elapsed, cpu='X64 Regular'"
+    },
+    "P01Red": {
+      "source": {
+        "bytes": 700,
+        "sha256": "e89622c62dc20e3847d1dc665aa4436f4d30dbd12e3e44fd80a9dd4fd9500a74"
+      },
+      "raw": {
+        "bytes": 3276,
+        "sha256": "5a5160e10a9e302f462f7064b4469a57d842a9ecc1f99bc147fe9d65c303d748"
+      },
+      "ex5": {
+        "bytes": 10998,
+        "sha256": "056d4295e204c440c4a033972f8993eaade359a533e2d781ed7c59f3d70133b1"
+      },
+      "result": "Result: 0 errors, 0 warnings, 3071 ms elapsed, cpu='X64 Regular'"
+    },
+    "green_P01Subject": {
+      "source": {
+        "bytes": 11533,
+        "sha256": "4c3e3aae7a3379096c32665b65021cadc6917c5c92e6dba0e242411e8d3f07ab"
+      },
+      "raw": {
+        "bytes": 3604,
+        "sha256": "8688ddb8d14be46752085364653d728c182c0889b117cef35d7cfee95b0717d5"
+      },
+      "ex5": {
+        "bytes": 41870,
+        "sha256": "f308e4fe6f7059f74812971ec024a3f2364cb2a483d3c15143581255f95bae6a"
+      },
+      "result": "Result: 0 errors, 0 warnings, 11901 ms elapsed, cpu='X64 Regular'"
+    },
+    "green_P01Stop": {
+      "source": {
+        "bytes": 83,
+        "sha256": "aa51e41097305211f673cb829bee6a3459ccb5a4fa45b9823ee1d99fbcf7a07c"
+      },
+      "raw": {
+        "bytes": 3884,
+        "sha256": "11744a95692b1c376b8b2d2d16c0f5e03d41cb4e6f1f66a1185fdee121c67798"
+      },
+      "ex5": {
+        "bytes": 40814,
+        "sha256": "b5fe03f0e36ff60a6e09ccba5ff69e4741371228a29d2806049826172875c9ad"
+      },
+      "result": "Result: 0 errors, 0 warnings, 8618 ms elapsed, cpu='X64 Regular'"
+    },
+    "compile01_P01Subject": {
+      "source": {
+        "bytes": 11501,
+        "sha256": "4e35807131aa735cc42d9167bc77a8d13a95820c9fd123522cb5a15200f1cb3e"
+      },
+      "raw": {
+        "bytes": 4104,
+        "sha256": "9fd12e50b186c8f405d521a556e2775a710d55d52b7376d44670ab7aab177698"
+      },
+      "ex5": {
+        "bytes": 41380,
+        "sha256": "44b4b0dc0e3b16c18571beba5ee9998b7f94bb9ebf3a9b61793cf1954a4cf780"
+      },
+      "result": "Result: 0 errors, 1 warnings, 9825 ms elapsed, cpu='X64 Regular'"
+    },
+    "compile01_P01Stop": {
+      "source": {
+        "bytes": 83,
+        "sha256": "aa51e41097305211f673cb829bee6a3459ccb5a4fa45b9823ee1d99fbcf7a07c"
+      },
+      "raw": {
+        "bytes": 4386,
+        "sha256": "a43d853d2ccecd66b6e7a3cb6fe38aac30d0b8e9fc7ce56bc86e7ae37274c0f5"
+      },
+      "ex5": {
+        "bytes": 40218,
+        "sha256": "4c7c10cf150be4a64ebf4608bcebbd29535e0652e4068654361a860c209dc69a"
+      },
+      "result": "Result: 0 errors, 1 warnings, 7695 ms elapsed, cpu='X64 Regular'"
+    }
+  },
+  "filters": [
+    {
+      "name": "codex_sandbox_offline_block_loopback_udp",
+      "active": "ProfileInactive Enforced Enforced Enforced",
+      "profile": "Any",
+      "app": "Any",
+      "user": "offline principal",
+      "ip": "127.0.0.0/255.0.0.0,::/127",
+      "protocol": "UDP",
+      "port": "Any"
+    },
+    {
+      "name": "codex_sandbox_offline_block_loopback_tcp",
+      "active": "ProfileInactive Enforced Enforced Enforced",
+      "profile": "Any",
+      "app": "Any",
+      "user": "offline principal",
+      "ip": "127.0.0.0/255.0.0.0,::/127",
+      "protocol": "TCP",
+      "port": "1-65535"
+    },
+    {
+      "name": "codex_sandbox_offline_block_outbound",
+      "active": "ProfileInactive Enforced Enforced Enforced",
+      "profile": "Any",
+      "app": "Any",
+      "user": "offline principal",
+      "ip": "0.0.0.0-126.255.255.255,128.0.0.0-255.255.255.255,::,::2-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "protocol": "Any",
+      "port": "Any"
+    }
+  ],
+  "initial_files": [
+    "terminal64.exe",
+    "offline.ini",
+    "MQL5/Services/P01Path.ex5"
+  ]
+}

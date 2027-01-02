@@ -1,0 +1,24 @@
+20270102 NQ	0	23:43:48.465	Startup	successfully initialized from start config "<root>\offline.ini"
+20270102 GG	3	23:43:48.590	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+20270102 GR	3	23:43:48.590	Compiler	Please update your MetaEditor to the latest version
+20270102 QE	2	23:43:48.720	MQL5.community	authorization failed
+20270102 HN	2	23:44:19.579	MQL5.community	authorization failed
+20270102 EE	0	23:44:22.219	Services	service 'P01Path' started
+20270102 JK	0	23:44:22.281	Services	service 'P01Path' stopped
+20270102 GO	0	23:44:24.344	Services	service 'P01Path' disabled
+20270102 CE	0	23:45:04.287	Services	service 'AR03RefObserverRed' started
+20270102 GM	0	23:45:04.348	Services	service 'AR03RefObserverRed' stopped
+20270102 JJ	0	23:45:07.400	Services	service 'AR03RefObserverRed' disabled
+20270102 NS	2	23:49:19.073	MQL5.community	authorization failed
+20270102 OD	2	23:54:20.135	MQL5.community	authorization failed
+20270102 KM	2	23:59:19.929	MQL5.community	authorization failed
+20270103 KO	2	00:04:20.081	MQL5.community	authorization failed
+20270103 MS	0	00:05:49.961	Services	service 'AR03RefObserver' started
+20270103 QJ	0	00:05:51.263	Services	service 'AR03RefObserver' stopped
+20270103 QM	0	00:05:53.998	Services	service 'AR03RefObserver' disabled
+20270103 LJ	0	00:09:15.529	Services	service 'AR03RefObserver' started
+20270103 MR	0	00:09:16.673	Services	service 'AR03RefObserver' stopped
+20270103 EF	0	00:09:19.321	Services	service 'AR03RefObserver' disabled
+20270103 KR	2	00:09:19.635	MQL5.community	authorization failed
+20270103 ML	0	00:10:14.046	Terminal	stopped with 0
+20270103 GO	0	00:10:14.113	Terminal	shutdown with 0

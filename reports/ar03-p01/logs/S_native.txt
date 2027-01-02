@@ -1,0 +1,11 @@
+20270102 LS	0	23:44:13.418	P01Path	P01|GUARD role=S path=1 offline=1
+20270102 IS	0	23:45:40.423	P01Red	P01|GUARD role=S path=1 offline=1
+20270102 IK	0	23:45:40.443	P01Red	P01|RED frames=8 refs_admitted=7 expected=1 eligibility=0
+20270103 RR	0	00:05:12.478	P01Stop	P01|GUARD role=S path=1 offline=1
+20270103 PL	0	00:05:12.903	P01Stop	P01|END start=548107796 limit=548108196 end=548108203 tests=19 failed=0 frames=0 refs=0 slots=0 fragments=0 eligible=0
+20270103 KF	0	00:05:48.104	P01Subject	P01|GUARD role=S path=1 offline=1
+20270103 DL	0	00:05:51.424	P01Subject	P01|END start=548143406 limit=548158406 end=548146671 tests=33 failed=0 frames=26 refs=10 slots=12 fragments=148 eligible=0
+20270103 KO	0	00:09:08.937	P01Stop	P01|GUARD role=S path=1 offline=1
+20270103 CG	0	00:09:09.340	P01Stop	P01|END start=548344234 limit=548344634 end=548344640 tests=19 failed=0 frames=0 refs=0 slots=0 fragments=0 eligible=0
+20270103 JK	0	00:09:13.381	P01Subject	P01|GUARD role=S path=1 offline=1
+20270103 OQ	0	00:09:16.967	P01Subject	P01|END start=548348687 limit=548363687 end=548352265 tests=34 failed=0 frames=26 refs=10 slots=12 fragments=151 eligible=0

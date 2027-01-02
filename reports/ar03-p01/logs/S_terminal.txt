@@ -1,0 +1,30 @@
+20270102 CQ	0	23:43:19.678	Startup	successfully initialized from start config "<root>\offline.ini"
+20270102 PG	3	23:43:20.218	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+20270102 PR	3	23:43:20.218	Compiler	Please update your MetaEditor to the latest version
+20270102 FE	2	23:43:20.789	MQL5.community	authorization failed
+20270102 CN	2	23:43:51.410	MQL5.community	authorization failed
+20270102 NE	0	23:44:13.375	Services	service 'P01Path' started
+20270102 EK	0	23:44:13.419	Services	service 'P01Path' stopped
+20270102 KO	0	23:44:15.580	Services	service 'P01Path' disabled
+20270102 QF	0	23:45:40.380	Services	service 'P01Red' started
+20270102 KQ	0	23:45:40.443	Services	service 'P01Red' stopped
+20270102 JD	0	23:45:43.639	Services	service 'P01Red' disabled
+20270102 FO	2	23:48:51.966	MQL5.community	authorization failed
+20270102 DP	2	23:53:51.737	MQL5.community	authorization failed
+20270102 KI	2	23:58:52.150	MQL5.community	authorization failed
+20270103 HO	2	00:03:52.457	MQL5.community	authorization failed
+20270103 OS	0	00:05:12.215	Services	service 'P01Stop' started
+20270103 EI	0	00:05:12.905	Services	service 'P01Stop' stopped
+20270103 NO	0	00:05:14.394	Services	service 'P01Stop' disabled
+20270103 II	0	00:05:48.023	Services	service 'P01Subject' started
+20270103 JP	0	00:05:51.439	Services	service 'P01Subject' stopped
+20270103 HD	0	00:05:55.636	Services	service 'P01Subject' disabled
+20270103 MO	2	00:08:51.397	MQL5.community	authorization failed
+20270103 OS	0	00:09:08.841	Services	service 'P01Stop' started
+20270103 NJ	0	00:09:09.340	Services	service 'P01Stop' stopped
+20270103 RN	0	00:09:10.907	Services	service 'P01Stop' disabled
+20270103 DF	0	00:09:13.303	Services	service 'P01Subject' started
+20270103 EQ	0	00:09:16.967	Services	service 'P01Subject' stopped
+20270103 JG	0	00:09:21.031	Services	service 'P01Subject' disabled
+20270103 CQ	0	00:10:13.168	Terminal	stopped with 0
+20270103 HD	0	00:10:13.371	Terminal	shutdown with 0

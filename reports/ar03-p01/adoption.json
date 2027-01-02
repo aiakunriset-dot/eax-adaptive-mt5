@@ -1,0 +1,52 @@
+{
+  "a0_schema_v1.json": {
+    "comment_bytes": 2906,
+    "actual_bytes": 4022,
+    "sha256": "299e24a068e176517c86370ffd5da368fcab0b9663922e950ec9274a5065403c"
+  },
+  "AR03A0Frame.mqh": {
+    "comment_bytes": 6147,
+    "actual_bytes": 6147,
+    "sha256": "f905ddfa2a61ed33881e1c1e810ddc46501157235c03a9ab58c20e4ef3703e5d"
+  },
+  "AR03RefObserver.mq5": {
+    "comment_bytes": 9960,
+    "actual_bytes": 9960,
+    "sha256": "d1800705b93672460b2338af945250571409626fc2648d8986a619cff630e144"
+  },
+  "AR03RefObserverRed.mq5": {
+    "comment_bytes": 3961,
+    "actual_bytes": 3961,
+    "sha256": "a2e688c379f0f8da25b31211e94a6579f5b7396148877dc8ad21438575efd475"
+  },
+  "AR03RefObserver.compile.txt": {
+    "comment_bytes": 1474,
+    "actual_bytes": 1474,
+    "sha256": "1d978fb631e0b25368efaa3c297b76ed77c1d8a47354bb348fc0d2304bca1d62"
+  },
+  "AR03RefObserverRed.compile.txt": {
+    "comment_bytes": 1483,
+    "actual_bytes": 1483,
+    "sha256": "104aa7b9aeb4b4a134a79572b79e41175ccef7e6428611aa39f856c4a91133e8"
+  },
+  "verify_reference_p01.py": {
+    "comment_bytes": 13551,
+    "actual_bytes": 18267,
+    "sha256": "e0f49f41668e61d6a383feaac58d13bff5e0814fc6783644d1d09c3cb12d8322"
+  },
+  "ag_ref_custody_attestation.json": {
+    "comment_bytes": 2400,
+    "actual_bytes": 3658,
+    "sha256": "481aa1c23cb75df59db3518a45558bf593edbdf710aacdf215e930efa9a50f4b"
+  },
+  "manifest.json": {
+    "comment_bytes": 1216,
+    "actual_bytes": 1502,
+    "sha256": "0fd0d4c285768c3a16eb7e2cf96d2cf01c205d2ff4e40e17e2cf26b4eb6b43a3"
+  },
+  "verification.json": {
+    "comment_bytes": 1599,
+    "actual_bytes": 2001,
+    "sha256": "b288d176cb4f19578bdac29230ad807aa78f304474c596c5be6b771538b03b8e"
+  }
+}
