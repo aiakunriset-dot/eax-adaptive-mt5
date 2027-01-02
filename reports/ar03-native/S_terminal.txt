@@ -1,0 +1,148 @@
+RR	0	02:54:30.762	Terminal	MetaTrader 5 x64 build 6410 started for MetaQuotes Ltd.
+KF	3	02:54:30.783	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+KS	3	02:54:30.783	Compiler	Please update your MetaEditor to the latest version
+QD	2	02:54:33.318	MQL5.community	authorization failed
+IM	2	02:55:05.598	MQL5.community	authorization failed
+HE	0	02:58:46.483	Services	service 'P01Path' started
+CJ	0	02:58:46.666	Services	service 'P01Path' stopped
+RR	0	03:00:00.621	Services	service 'ReplayWhole' started
+OI	0	03:00:00.705	Services	service 'ReplayWhole' stopped
+PS	2	03:00:03.868	MQL5.community	authorization failed
+LG	0	03:00:32.751	Services	service 'ReplaySplit' started
+QO	0	03:00:34.710	Services	service 'ReplaySplit' stopped
+PI	0	03:02:23.587	Services	service 'DS01' started
+DS	0	03:02:26.948	Services	service 'DS01' stopped
+EP	2	03:05:03.147	MQL5.community	authorization failed
+HJ	0	03:06:26.038	Services	service 'SnapshotProbe2' started
+PR	0	03:06:26.094	Services	service 'SnapshotProbe2' stopped
+GE	0	03:08:42.568	Services	service 'SnapshotProbe2' disabled
+PS	0	03:08:46.596	Services	service 'SnapshotProbe3' started
+GK	0	03:08:46.692	Services	service 'SnapshotProbe3' stopped
+IS	2	03:10:03.264	MQL5.community	authorization failed
+OH	0	03:10:06.739	Services	service 'AS02' started
+JR	0	03:10:12.683	Services	service 'AS02' stopped
+IL	0	03:11:59.260	Services	service 'AS17' started
+LE	0	03:12:02.572	Services	service 'AS17' stopped
+NO	0	03:12:04.423	Services	service 'AS05' started
+MI	0	03:12:07.548	Services	service 'AS05' stopped
+HR	0	03:12:10.242	Services	service 'AS03' started
+NL	0	03:12:14.181	Services	service 'AS03' stopped
+JE	0	03:12:17.165	Services	service 'AS04' started
+IO	0	03:12:19.461	Services	service 'AS04' stopped
+HI	0	03:12:24.097	Services	service 'AS06' started
+NR	0	03:12:31.496	Services	service 'AS07' started
+DL	0	03:12:34.677	Services	service 'AS07' stopped
+MF	0	03:12:39.153	Services	service 'AS06' stopped
+KO	0	03:13:11.367	Services	service 'AS08' started
+CI	0	03:13:17.065	Services	service 'AS09' started
+ER	0	03:13:26.426	Services	service 'AS08' stopped
+HL	0	03:13:32.140	Services	service 'AS09' stopped
+PF	0	03:14:41.172	Services	service 'AS10' started
+JO	0	03:14:49.458	Services	service 'AS11' started
+II	0	03:14:56.234	Services	service 'AS10' stopped
+IS	0	03:14:57.977	Services	service 'AS13' started
+PL	0	03:15:00.276	Services	service 'AS13' stopped
+RJ	2	03:15:03.466	MQL5.community	authorization failed
+HO	0	03:15:04.562	Services	service 'AS11' stopped
+OI	0	03:15:05.112	Services	service 'AS14' started
+NR	0	03:15:08.648	Services	service 'AS14' stopped
+DL	0	03:15:13.184	Services	service 'AS15' started
+IE	0	03:15:16.692	Services	service 'AS15' stopped
+DO	0	03:15:21.829	Services	service 'AS16' started
+EI	0	03:15:27.400	Services	service 'AS16' stopped
+PR	0	03:15:30.621	Services	service 'AS18' started
+NL	0	03:15:34.612	Services	service 'AS18' stopped
+EF	0	03:15:38.285	Services	service 'AS19' started
+OO	0	03:15:41.951	Services	service 'AS19' stopped
+II	0	03:15:45.681	Services	service 'AS20' started
+OR	0	03:15:48.846	Services	service 'AS20' stopped
+DL	0	03:15:53.064	Services	service 'AS21' started
+MF	0	03:15:56.680	Services	service 'AS21' stopped
+RO	0	03:19:11.044	Services	service 'BS31' started
+CI	0	03:19:14.945	Services	service 'BS31' stopped
+CS	0	03:19:51.361	Services	service 'BS32' started
+OL	0	03:19:56.973	Services	service 'BS32' stopped
+NF	0	03:19:57.804	Services	service 'BS33' started
+NO	0	03:20:01.531	Services	service 'BS33' stopped
+PE	2	03:20:03.268	MQL5.community	authorization failed
+GR	0	03:20:03.625	Services	service 'BS34' started
+LL	0	03:20:06.816	Services	service 'BS34' stopped
+DE	0	03:20:48.591	Services	service 'BS41' started
+RO	0	03:20:49.396	Services	service 'BS41' stopped
+GI	0	03:20:51.483	Services	service 'BS42' started
+RR	0	03:20:52.643	Services	service 'BS42' stopped
+QL	0	03:20:54.588	Services	service 'BS43' started
+LF	0	03:20:55.793	Services	service 'BS43' stopped
+GO	0	03:21:00.664	Services	service 'BS44' started
+II	0	03:21:03.627	Services	service 'BS44' stopped
+JR	0	03:21:07.072	Services	service 'BS45' started
+LL	0	03:21:07.140	Services	service 'BS45' stopped
+FJ	2	03:25:03.287	MQL5.community	authorization failed
+NS	2	03:30:03.304	MQL5.community	authorization failed
+QD	2	03:35:03.566	MQL5.community	authorization failed
+QM	2	03:40:03.988	MQL5.community	authorization failed
+KJ	0	03:42:49.604	Services	service 'BS46' started
+ID	0	03:42:50.516	Services	service 'BS46' stopped
+HM	0	03:42:52.752	Services	service 'BS47' started
+LG	0	03:42:54.433	Services	service 'BS47' stopped
+MQ	0	03:42:58.539	Services	service 'BS36' started
+HJ	0	03:43:02.855	Services	service 'BS36' stopped
+GD	0	03:44:09.773	Services	service 'BS23' started
+ON	0	03:44:13.592	Services	service 'BS23' stopped
+FG	0	03:44:15.624	Services	service 'BS26' started
+EQ	0	03:44:22.021	Services	service 'BS26' stopped
+GJ	0	03:44:24.168	Services	service 'BS28' started
+KD	0	03:44:28.414	Services	service 'BS28' stopped
+GN	0	03:44:31.363	Services	service 'BS29' started
+HG	0	03:44:35.151	Services	service 'BS29' stopped
+GQ	0	03:44:38.263	Services	service 'CS35' started
+RK	0	03:44:53.384	Services	service 'CS35' stopped
+MD	0	03:45:01.900	Services	service 'BS22' started
+OR	2	03:45:04.063	MQL5.community	authorization failed
+HG	0	03:45:05.633	Services	service 'BS22' stopped
+RP	0	03:45:50.284	Services	service 'P01Path' disabled
+DJ	0	03:45:53.722	Services	service 'ReplayWhole' disabled
+ER	0	03:45:56.712	Services	service 'ReplaySplit' disabled
+ID	0	03:46:00.872	Services	service 'DS01' disabled
+FG	0	03:46:05.262	Services	service 'SnapshotProbe3' disabled
+IR	0	03:46:08.722	Services	service 'AS02' disabled
+II	0	03:46:12.189	Services	service 'AS17' disabled
+PO	0	03:46:15.340	Services	service 'AS05' disabled
+KF	0	03:46:18.331	Services	service 'AS03' disabled
+DL	0	03:46:21.195	Services	service 'AS04' disabled
+FS	0	03:46:24.189	Services	service 'AS06' disabled
+RI	0	03:46:27.170	Services	service 'AS07' disabled
+RP	0	03:46:30.465	Services	service 'AS08' disabled
+EF	0	03:46:33.440	Services	service 'AS09' disabled
+CM	0	03:46:36.447	Services	service 'AS10' disabled
+JS	0	03:46:39.754	Services	service 'AS11' disabled
+KJ	0	03:46:43.248	Services	service 'AS13' disabled
+EP	0	03:46:47.906	Services	service 'AS14' disabled
+EG	0	03:46:51.634	Services	service 'AS15' disabled
+NM	0	03:46:55.575	Services	service 'AS16' disabled
+QD	0	03:46:59.877	Services	service 'AS18' disabled
+QJ	0	03:47:03.816	Services	service 'AS19' disabled
+OQ	0	03:47:06.965	Services	service 'AS20' disabled
+RG	0	03:47:10.160	Services	service 'AS21' disabled
+DN	0	03:47:13.514	Services	service 'BS31' disabled
+ED	0	03:47:18.524	Services	service 'BS32' disabled
+QK	0	03:47:22.528	Services	service 'BS33' disabled
+QQ	0	03:47:26.163	Services	service 'BS34' disabled
+HH	0	03:47:30.460	Services	service 'BS41' disabled
+JN	0	03:47:33.998	Services	service 'BS42' disabled
+DE	0	03:47:37.553	Services	service 'BS43' disabled
+PK	0	03:47:42.130	Services	service 'BS44' disabled
+LR	0	03:47:47.082	Services	service 'BS45' disabled
+MH	0	03:47:50.747	Services	service 'BS46' disabled
+MO	0	03:47:53.925	Services	service 'BS47' disabled
+QE	0	03:47:57.123	Services	service 'BS36' disabled
+ML	0	03:48:00.137	Services	service 'BS23' disabled
+NR	0	03:48:03.280	Services	service 'BS26' disabled
+GI	0	03:48:06.457	Services	service 'BS28' disabled
+GO	0	03:48:09.635	Services	service 'BS29' disabled
+QF	0	03:48:12.703	Services	service 'CS35' disabled
+PL	0	03:48:16.149	Services	service 'BS22' disabled
+PP	2	03:50:04.178	MQL5.community	authorization failed
+JD	0	03:50:38.163	Terminal	exit with code 0
+EM	0	03:50:41.115	Terminal	stopped with 0
+EI	0	03:50:41.280	Terminal	shutdown with 0

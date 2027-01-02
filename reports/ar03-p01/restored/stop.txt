@@ -1,0 +1,22 @@
+BRK id=1 samples=128 step=0 span=0 repeats=127 lo=548344207761 hi=548344239775 quant=16000 drift=0 bounded=0
+CHECK clock_start 1
+CHECK red_count 1
+CHECK red_header 1
+CHECK red_first_prefix 1
+CHECK duplicate 1
+CHECK gap 1
+CHECK old_epoch 1
+CHECK role 1
+CHECK crc 1
+CHECK partial 1
+CHECK missing 1
+CHECK late 1
+CHECK backdate 1
+CHECK cache_renewal 1
+CHECK inverted 1
+CHECK uncertainty 1
+CHECK prospective 1
+CHECK deadline 1
+BRK id=2 samples=128 step=0 span=0 repeats=127 lo=548344214659 hi=548344246674 quant=16000 drift=6898 bounded=0
+CHECK clock_end 1
+END start=548344234 limit=548344634 end=548344640 tests=19 failed=0 frames=0 refs=0 slots=0 fragments=0 eligible=0

@@ -1,0 +1,128 @@
+R-only interface accepted ['extra', 'order', 'tuple', 'deadline']
+{
+  "R_only_accepts": [
+    "extra",
+    "order",
+    "tuple",
+    "deadline"
+  ],
+  "R_stop": {
+    "cleanup_after_cutoff_ms": 166,
+    "reason": "HARD_STOP",
+    "refs": 4
+  },
+  "eligibility": 0,
+  "green": "legacy subset only",
+  "native": "BLOCKED",
+  "positive": {
+    "missed": {
+      "eligibility": 0,
+      "fragments": 0,
+      "frames": 25,
+      "reads": 25,
+      "receipts": 9,
+      "slots": 12
+    },
+    "normal": {
+      "eligibility": 0,
+      "fragments": 0,
+      "frames": 26,
+      "reads": 26,
+      "receipts": 10,
+      "slots": 12
+    },
+    "split": {
+      "eligibility": 0,
+      "fragments": 1,
+      "frames": 26,
+      "reads": 27,
+      "receipts": 10,
+      "slots": 12
+    }
+  },
+  "rejections": {
+    "D_before_commit": "order COMMIT",
+    "E_missing": "order E",
+    "bad_prefix": "prefix",
+    "changed": "prefix",
+    "clock_bad": "complete_after_fault",
+    "corruption": "crc_mismatch",
+    "deadline": "seal time",
+    "delay": "poll_gap_understated",
+    "deleted_polls": "order POLL",
+    "different_path": "identity",
+    "drift": "clock_discontinuity",
+    "duplicate": "unknown_schema_or_type",
+    "duplicate_D": "order POLL",
+    "duplicate_seq": "duplicate_or_nonmonotonic_seq",
+    "early_D": "order POLL",
+    "early_cleanup": "stop timing",
+    "epoch": "stale_epoch",
+    "extra": "shape",
+    "false_complete": "complete_after_fault",
+    "first_gap": "first_obs_poll_gap_fabricated",
+    "fragment_total": "summary",
+    "full_replay": "trailing_data_after_seal",
+    "hard_stop_not_complete": "hard_stop_exceeded",
+    "late_S": "S start",
+    "local_reset": "S clock",
+    "master_changed": "master",
+    "missing": "unknown_schema_or_type",
+    "no_commit": "order COMMIT",
+    "no_split": "read",
+    "order": "bracket",
+    "partial_E": "missing E",
+    "partial_commit": "missing COMMIT",
+    "partial_publication": "missing END",
+    "partial_replay": "frame",
+    "partition": "seal_slot_partition_mismatch",
+    "post_cutoff": "hard_stop_exceeded",
+    "prestart": "hard_stop_exceeded",
+    "prior_complete": "identity",
+    "quant": "unverified_clock_bound_claimed",
+    "regression": "invalid_clock_bracket",
+    "renewal": "order POLL",
+    "replayed_read": "read",
+    "schedule": "unknown_schema_or_type",
+    "shrink": "read",
+    "trailing": "frame",
+    "truncation": "frame",
+    "tuple": "tuple",
+    "unsealed": "truncated_frame",
+    "unsealed_S": "missing END",
+    "write": "write_failed",
+    "wrong_run": "wrong_run"
+  },
+  "restored": "missed",
+  "sensitivity_ms": [
+    -18,
+    49
+  ],
+  "v1": {
+    "discontinuity": {
+      "delta": "REJECTED",
+      "sha256": "f7118afa00f78854de168491fdb60a8d9957c727b5c887e48b197690e89d23ad",
+      "v1_semantic": "ACCEPTED"
+    },
+    "fragments": {
+      "delta": "REJECTED",
+      "sha256": "b23a77d0a088f8158932fc0fb64db38b9ef49bf1ed7dbc2a66ebe3c0c63372d2",
+      "v1_semantic": "ACCEPTED"
+    },
+    "missed": {
+      "delta": "REJECTED",
+      "sha256": "deeaf3fa64a874f00a613ff336c83a16d6d1db9bfd2f1268b115906d1a4a4e3b",
+      "v1_semantic": "ACCEPTED"
+    },
+    "polls": {
+      "delta": "REJECTED",
+      "sha256": "cbe41de1084ade85a6269d482e30ad585411fc26e5a85ec643e5c3beb63a7d7d",
+      "v1_semantic": "ACCEPTED"
+    },
+    "prestart": {
+      "delta": "REJECTED",
+      "sha256": "a6fc11cd401936db7ef15c1d6276b42f1186da6bd92306ae087cf87eb3d76707",
+      "v1_semantic": "ACCEPTED"
+    }
+  }
+}

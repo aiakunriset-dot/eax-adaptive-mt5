@@ -1,0 +1,42 @@
+{
+  "schema_version": "eax-ar03-p01-ag-ref-manifest-v1",
+  "note": "Exact LF byte counts and SHA-256 digests of Antigravity P-01 independent reference handoff artifacts. Zero EX5 binaries in Git.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "a0_schema_v1.json": {
+      "bytes": 4022,
+      "sha256": "299e24a068e176517c86370ffd5da368fcab0b9663922e950ec9274a5065403c"
+    },
+    "ag_ref_custody_attestation.json": {
+      "bytes": 3658,
+      "sha256": "481aa1c23cb75df59db3518a45558bf593edbdf710aacdf215e930efa9a50f4b"
+    },
+    "AR03A0Frame.mqh": {
+      "bytes": 6147,
+      "sha256": "f905ddfa2a61ed33881e1c1e810ddc46501157235c03a9ab58c20e4ef3703e5d"
+    },
+    "AR03RefObserver.compile.txt": {
+      "bytes": 1474,
+      "sha256": "1d978fb631e0b25368efaa3c297b76ed77c1d8a47354bb348fc0d2304bca1d62"
+    },
+    "AR03RefObserver.mq5": {
+      "bytes": 9960,
+      "sha256": "d1800705b93672460b2338af945250571409626fc2648d8986a619cff630e144"
+    },
+    "AR03RefObserverRed.compile.txt": {
+      "bytes": 1483,
+      "sha256": "104aa7b9aeb4b4a134a79572b79e41175ccef7e6428611aa39f856c4a91133e8"
+    },
+    "AR03RefObserverRed.mq5": {
+      "bytes": 3961,
+      "sha256": "a2e688c379f0f8da25b31211e94a6579f5b7396148877dc8ad21438575efd475"
+    },
+    "verify_reference_p01.py": {
+      "bytes": 18267,
+      "sha256": "e0f49f41668e61d6a383feaac58d13bff5e0814fc6783644d1d09c3cb12d8322"
+    }
+  }
+}

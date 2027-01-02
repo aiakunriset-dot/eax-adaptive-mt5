@@ -1,0 +1,103 @@
+--- a/reports/eax-ar03-p01-ag-ref-handoff/a0_schema_v1.json
++++ b/reports/eax-ar03-p01-delta-ag-ref-handoff/a0_schema_v2.json
+@@ -1,59 +1,56 @@
+ {
+-  "schema_version": "A0V1",
+-  "protocol_id": "EAX-AR03-F4-A0-FRAMED-PROTOCOL-V1",
+-  "author": "Antigravity (Independent Reference Custodian R; proposed minimal shared schema for Codex P-01 serialization)",
+-  "frame_syntax": "@A0V1|<payload>|CRC=<8_HEX_UPPER_IEEE_CRC32>\\n",
+-  "encoding": "UTF-8 LF (no BOM), strictly ASCII pipe-delimited key=value pairs inside <payload>",
+-  "crc_algorithm": "IEEE 802.3 CRC32 (polynomial 0xEDB88320, init 0xFFFFFFFF, final XOR 0xFFFFFFFF) computed over raw UTF-8 bytes of <payload>",
+-  "service_model": {
+-    "mql5_program_type": "service (#property service, OnStart() only; no OnTick())",
+-    "p01_mode": "SYNTH (manufactured synthetic inputs only; zero live SymbolInfoTick calls, zero broker/history/trade APIs, zero DLLs)",
+-    "future_a0_poll_semantics": "FIRST_OBSERVED_POLL (never claims callback ingress or all ticks; retains polling/scheduling uncertainty; cache reread never resets timestamp; ambiguous repeats fail closed)"
++  "schema_version": "A0V2",
++  "protocol_id": "EAX-AR03-F4-A0-FRAMED-PROTOCOL-V2",
++  "supersedes_for_delta": "A0V1 (a0_schema_v1.json SHA-256 299e24a068e176517c86370ffd5da368fcab0b9663922e950ec9274a5065403c preserved unchanged for archived 2c6fab5 logs)",
++  "author": "Antigravity (Independent Reference Custodian R; P-01-DELTA-01 remediation for F-02, F-04, F-05, F-06, F-08)",
++  "frame_syntax": "@A0V2|<payload>|CRC=<8_HEX_UPPER_IEEE_CRC32>\\n",
++  "encoding": "UTF-8 LF (no BOM), strictly printable ASCII (33..126) pipe-delimited key=value pairs inside <payload>",
++  "crc_algorithm": "IEEE 802.3 CRC32 (polynomial 0xEDB88320, init 0xFFFFFFFF, final XOR 0xFFFFFFFF) over raw UTF-8 bytes of <payload>; corruption check only, NOT cryptographic authentication",
++  "isolation_guard_contract": {
++    "portable_required": "TERMINAL_DATA_PATH == TERMINAL_PATH",
++    "exact_data_suffix": "\\\\eax-ar03-p01-disposable\\\\<ROLE> (ROLE in {R, S})",
++    "exact_common_path": "<parent(TERMINAL_DATA_PATH)>\\\\private\\\\AppData\\\\Roaming\\\\MetaQuotes\\\\Terminal\\\\Common",
++    "required_posture_flags": [
++      "!TERMINAL_CONNECTED",
++      "!TERMINAL_TRADE_ALLOWED",
++      "!MQL_TRADE_ALLOWED",
++      "!TERMINAL_DLLS_ALLOWED",
++      "!MQL_DLLS_ALLOWED"
++    ],
++    "same_principal_disclosure": "Operational separation only under a single Windows user; NOT adversarial OS DACL enforcement."
++  },
++  "clock_semantics_f02": {
++    "cross_process_authority": "Common-host GetTickCount64() brackets only; GetMicrosecondCount() strictly intra-process diagnostic only.",
++    "quantization_policy": "No certified host-counter upper bound is claimed from rapid or spaced samples; CERT_QUANT_US must remain UNBOUNDED unless independently certified externally. 16ms is assumption/sensitivity only, never certified.",
++    "poll_gap_policy": "POLL_GAP_LOW_MS / POLL_GAP_HIGH_MS measure actual consecutive poll bracket spacing (detection opportunity window, NOT upstream event age). First observation without a predecessor poll MUST record POLL_GAP_STATUS=UNAVAILABLE_NO_PREDECESSOR and -1/-1.",
++    "discontinuity_policy": "Backward host tick, backward local microsecond counter, or |DIAG_DRIFT_US| > MAX_DRIFT_US (e.g. +1h jump) sets CLOCK_OK=0 and fails closed (REASON=CLOCK_INVALID)."
++  },
++  "write_and_slot_semantics_f04": {
++    "checked_writes": "Every FileWriteArray + FileFlush across HDR, BRK, REF, SLOT, and SEAL checks expected byte count and GetLastError()==0 on both private R master and transfer stream. FileFlush flushes to OS cache only, NOT crash-durability proof.",
++    "missed_slot_rule": "Prospective rule: if actual_ms >= sched_ms + cadence_ms (LATE_MS >= CADENCE_MS), slot MUST be STATUS=MISSED with REF_SEQ=0 (no catch-up disguised as OK, no invented tick).",
++    "no_complete_after_fault": "REASON=COMPLETE is forbidden if any write/flush error, clock fault, or hard-stop cutoff occurred.",
++    "slot_partition_invariant": "OK_SLOTS + QUIET_SLOTS + MISSED_SLOTS + AMBIG_REPEATS + HARD_STOP_SLOTS == SLOT_COUNT"
++  },
++  "partial_and_hard_stop_semantics_f05_f06": {
++    "exclusive_channel": "Exclusive per-run channel filename/directory; preexisting file fails closed when R_EXCLUSIVE_CREATE=true.",
++    "start_handshake": "Optional launcher/S start-gate marker file waited on boundedly before SEQ=1 so R first observation follows S start.",
++    "cooperative_hard_stop": "No REF admitted at or after HARD_END_MS. SEAL explicitly separates admission cutoff HARD_END_MS from actual scheduler wake/cleanup STOP_HOST_MS. No claim of bounded blocking OS I/O, forced kill, or crash recovery."
+   },
+   "record_types": {
+     "HDR": {
+-      "required_fields": ["TYPE", "SCHEMA", "ROLE", "MODE", "RUN", "EPOCH", "SYM", "CADENCE_MS", "MAX_PROBES", "HARD_STOP_MS", "COMMON_ISO"],
+-      "rules": "Must be first record; SCHEMA=A0V1; ROLE in {R,S}; MAX_PROBES<=3600; HARD_STOP_MS<=3600000"
++      "required_fields": ["TYPE", "SCHEMA", "ROLE", "MODE", "RUN", "EPOCH", "SYM", "CADENCE_MS", "MAX_PROBES", "HARD_STOP_MS", "START_HOST_MS", "HARD_END_MS", "COMMON_ISO"]
+     },
+     "BRK": {
+-      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "BRK_ID", "SAMPLES", "MIN_STEP_MS", "MAX_SPAN_MS", "REPEATS", "OFF_LOW_US", "OFF_HIGH_US", "QUANT_US", "DRIFT_US"],
+-      "rules": "SAMPLES==128; OFF_LOW_US<=OFF_HIGH_US; QUANT_US>=0; emitted at start, every 60s, and close"
++      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "BRK_ID", "RAPID_N", "SPACED_N", "MIN_POS_STEP_MS", "MAX_POS_STEP_MS", "MAX_SPAN_MS", "REPEATS", "RAW_OFF_MIN_US", "RAW_OFF_MAX_US", "DIAG_DRIFT_US", "CERT_QUANT_US", "CLOCK_OK"]
+     },
+     "REF": {
+-      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "SEQ", "SRC", "OBS_KIND", "HOST_B_MS", "LOC_US", "HOST_A_MS", "POLL_UNC_US", "SRV_MSC", "BID_U64", "ASK_U64", "LAST_U64", "VOL", "FLAGS", "FEED_SEQ"],
+-      "rules": "ROLE==R; SEQ strictly monotonic (+1 starting at 1); HOST_B_MS<=HOST_A_MS; OBS_KIND==FIRST_OBSERVED_POLL; identical tick tuple without advancing FEED_SEQ must NOT reset timestamp"
++      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "SEQ", "SRC", "OBS_KIND", "HOST_B_MS", "LOC_US", "HOST_A_MS", "PREV_POLL_HB_MS", "PREV_POLL_HA_MS", "POLL_GAP_LOW_MS", "POLL_GAP_HIGH_MS", "POLL_GAP_STATUS", "SRV_MSC", "BID_U64", "ASK_U64", "LAST_U64", "VOL", "FLAGS", "FEED_SEQ"]
+     },
+     "SLOT": {
+-      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "PROBE", "SCHED_MS", "ACTUAL_MS", "LATE_MS", "STATUS", "REF_SEQ"],
+-      "rules": "PROBE in 1..MAX_PROBES strictly monotonic; STATUS in {OK,QUIET,MISSED,AMBIGUOUS_REPEAT,HARD_STOP}"
++      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "PROBE", "SCHED_MS", "ACTUAL_MS", "ACTUAL_END_MS", "LATE_MS", "STATUS", "REF_SEQ"]
+     },
+     "SEAL": {
+-      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "REASON", "FIRST_SEQ", "LAST_SEQ", "REF_COUNT", "SLOT_COUNT", "MISSED_SLOTS", "AMBIG_REPEATS", "BRK_COUNT", "STOP_HOST_MS", "MASTER_CRC"],
+-      "rules": "Must be final record; REASON in {HARD_STOP,COMPLETE}; counters must exactly match emitted records; MASTER_CRC is chained CRC32 over all preceding record payloads"
++      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "REASON", "FIRST_SEQ", "LAST_SEQ", "REF_COUNT", "SLOT_COUNT", "OK_SLOTS", "QUIET_SLOTS", "MISSED_SLOTS", "AMBIG_REPEATS", "HARD_STOP_SLOTS", "BRK_COUNT", "HARD_END_MS", "STOP_HOST_MS", "MASTER_CRC"]
+     }
+-  },
+-  "prospective_availability_rules": {
+-    "E_definition": "Actual host-bracketed receipt/match instant at S when a valid complete framed R record is read from transfer stream before decision D",
+-    "required_causal_order": "R_low <= E_high (no backdating E to R) AND E_high <= D_low (must be available before D)",
+-    "block_conditions": [
+-      "truncated_frame",
+-      "crc_mismatch",
+-      "unknown_schema_or_type",
+-      "wrong_role",
+-      "duplicate_or_nonmonotonic_seq",
+-      "seq_gap",
+-      "stale_epoch",
+-      "ref_unavailable_at_D",
+-      "ref_after_D",
+-      "impossible_backdated_E",
+-      "cache_renewal_rejected",
+-      "invalid_clock_bracket",
+-      "hard_stop_exceeded"
+-    ]
+-  },
+-  "custody_and_transport": {
+-    "r_master_path": "MQL5/Files/EAX_AR03_A0_R/r_master.frm (portable R root only; no FILE_COMMON)",
+-    "transfer_path": "EAX_AR03_A0_R2S/ref_stream.frm (native FILE_COMMON only after verifying TERMINAL_COMMONDATA_PATH is isolated from active stores; R opens FILE_WRITE|FILE_SHARE_READ + FileFlush per frame; S opens FILE_READ|FILE_SHARE_READ|FILE_SHARE_WRITE strictly read-only)",
+-    "same_principal_disclosure": "Under a single Windows user account, FILE_COMMON provides process/root/code/framing separation, NOT adversarial OS DACL enforcement. Private R master seal before join and Claude independent review remain mandatory."
+   }
+ }

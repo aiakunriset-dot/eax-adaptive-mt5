@@ -1,0 +1,136 @@
+{
+  "task_id": "EAX-AR03-F4-A0-P01-DELTA-01-AG-R2-COMPLETION",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "owner_authorization": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8314946291",
+  "schema_version": "A0V2",
+  "schema_sha256": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095",
+  "unchanged_shared_contract_pins": {
+    "a0_schema_v2.json": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095",
+    "AR03A0FrameV2.mqh": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb"
+  },
+  "static_dependency_audit": {
+    "AR03A0FrameV2.mqh": {
+      "bytes": 10602,
+      "sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+      "prohibited_hits": 0
+    },
+    "AR03RefKernelV2.mqh": {
+      "bytes": 30836,
+      "sha256": "5b25416b85a5eb6ad2583ed151faecc51828fb459d470776b1bf5fdaa84a2d5d",
+      "prohibited_hits": 0
+    },
+    "AR03RefObserverV2.mq5": {
+      "bytes": 217,
+      "sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38",
+      "prohibited_hits": 0
+    },
+    "AR03RefSplitAppendV2.mq5": {
+      "bytes": 278,
+      "sha256": "3b8dd3f7d8b25d325c386c163828e9ac1bec238eb763fe5ccf7f796ef26a7772",
+      "prohibited_hits": 0
+    },
+    "AR03RefHardStopV2.mq5": {
+      "bytes": 221,
+      "sha256": "98daeea59f89692fc9889684d1be16a3fe66d2866477973e643c05f9db006457",
+      "prohibited_hits": 0
+    },
+    "AR03RefPartialStopV2.mq5": {
+      "bytes": 279,
+      "sha256": "b33ea4b757ce2d02da6c68016a3cb30b73387d7f38151d463cb0aef485d69253",
+      "prohibited_hits": 0
+    },
+    "AR03RefMissedSlotV2.mq5": {
+      "bytes": 248,
+      "sha256": "aedad24f31270b646e6d13fb793258fb958959c279add98a75326b3e4ca5bcec",
+      "prohibited_hits": 0
+    },
+    "AR03RefWriteFailV2.mq5": {
+      "bytes": 248,
+      "sha256": "9ac19a2bd7e1f23da2302e6a8ae81647d9c25dd79c759d8968d327cb846bb7df",
+      "prohibited_hits": 0
+    },
+    "AR03RefClockFaultV2.mq5": {
+      "bytes": 246,
+      "sha256": "ed8fb2b71ba6be2613e4f1e16b04b8320c0036777be672cfadeb33fc20725572",
+      "prohibited_hits": 0
+    },
+    "AR03RefSlotShortV2.mq5": {
+      "bytes": 252,
+      "sha256": "34cd30577bb124feb564f589a191599e2c0bb0c7b7315e8b2d4c556f157d57ba",
+      "prohibited_hits": 0
+    },
+    "AR03RefSlotFailV2.mq5": {
+      "bytes": 251,
+      "sha256": "bbaeab136a84385261b288ac42a672f27d741a487898a439e7e6d8fd5d5d7fd3",
+      "prohibited_hits": 0
+    },
+    "AR03RefSealShortV2.mq5": {
+      "bytes": 252,
+      "sha256": "9040ec540dce52dc7a488e91410f6fa0231877694cceaa26a9820265c337710d",
+      "prohibited_hits": 0
+    },
+    "AR03RefSealDest2FailV2.mq5": {
+      "bytes": 249,
+      "sha256": "8376a9d1d0f01f8b82d6a94fd27ca8234e2d87baa793664e8096debcb0659202",
+      "prohibited_hits": 0
+    },
+    "AR03RefNegPrefixV2.mq5": {
+      "bytes": 10819,
+      "sha256": "78a31cb9e9e9bd084dfb26f81f189c3992071bc7482a3e711f82a85aa81c308e",
+      "prohibited_hits": 0
+    }
+  },
+  "compile_audit_count": 22,
+  "compile_audit_all_clean": true,
+  "private_binding_audit": {
+    "checked_private_pairs": 22,
+    "spent_collisions": 0,
+    "privacy_verified": true
+  },
+  "archived_2c6fab5_red_verification": {
+    "checked": true,
+    "archived_sha256": "3a453169b7ec7b30e084310178c456c192967a2f6e2bd1220b7efc371e744bba",
+    "rejected_by_strict_a0v2_code": "old_schema_v1",
+    "confirmed_archived_f02_defects": [
+      "QUANT_US=16000_fallback_on_MIN_STEP_MS=0",
+      "nominal_POLL_UNC_US=100000_on_SEQ=1"
+    ]
+  },
+  "v2_r2_red_green_cases_passed": [
+    "01_valid_complete_a0v2_and_prospective_E_before_D",
+    "02_reject_truncated_frame",
+    "03_reject_corrupted_crc",
+    "04_reject_unknown_schema_or_type",
+    "05_reject_wrong_role",
+    "06_reject_duplicate_seq",
+    "07_reject_seq_gap",
+    "08_reject_stale_epoch",
+    "09_block_ref_unavailable_at_D",
+    "10_block_ref_arriving_after_D",
+    "11_reject_backdated_E_before_R",
+    "12_reject_cache_reread_timestamp_renewal",
+    "13_reject_inverted_clock_bracket",
+    "14_reject_max_probes_exceeded",
+    "15_reject_claude_13_9s_late_slot_falsely_ok",
+    "16_reject_claude_1h_clock_drift",
+    "17_reject_fabricated_16ms_certified_quant",
+    "18_reject_first_obs_nominal_poll_gap",
+    "19_reject_understated_poll_gap",
+    "20_reject_complete_after_clock_fault",
+    "21_reject_seal_slot_partition_mismatch",
+    "22_reject_trailing_bytes_after_seal",
+    "23_reject_changed_consumed_prefix_via_master_crc",
+    "24_accept_valid_missed_slot_and_cooperative_hard_stop",
+    "25_reject_clock_invalid_by_default_and_audit_when_allowed",
+    "26_propagate_nonzero_quiet_slot_bracket_to_next_ref",
+    "27_verify_raw_spaced_clock_sidecar_and_reject_short_count",
+    "28_verify_enabled_start_gate_and_reject_prestart_or_wrong_run",
+    "29_reject_byte_seam_slot_and_seal_short_writes",
+    "30_reject_dest2_seal_failure_and_master_transfer_mismatch"
+  ],
+  "v2_r2_red_green_case_count": 30,
+  "manifest_verified": true,
+  "operational_clock_bound": "NOT_VERIFIED (CERT_QUANT_US=UNBOUNDED; no 16ms certification)",
+  "native_offline_runtime_by_ag": "NOT_EXECUTED_BY_AG (handed off to Codex for O-1-P01D native execution)",
+  "live_broker_capture": "BLOCKED"
+}

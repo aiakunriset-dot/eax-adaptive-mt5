@@ -1,0 +1,43 @@
+--- green/P01Subject.mq5
++++ P01Subject.mq5
+@@ -110,0 +111,14 @@
++// Supplement rapid samples with an empirical host resolution trace. No upper error bound implied.
++bool SampleSteps()
++{
++   ulong prev=0;
++   for(int i=0;i<128;i++)
++   {
++      ulong h=GetTickCount64(), l=GetMicrosecondCount(), a=GetTickCount64();
++      if(h<prev || a<h || a>=stopAt || IsStopped()) return false;
++      Note(StringFormat("STEP i=%d b=%I64u local=%I64u a=%I64u",i,h,l,a));
++      prev=a;
++      Sleep(1);
++   }
++   return true;
++}
+@@ -200,0 +215,2 @@
++         // A separate decision probe must be strictly later in host ticks.
++         while(GetTickCount64()<stopAt && (long)GetTickCount64()<=ea && !IsStopped()) Sleep(1);
+@@ -201,0 +218 @@
++         if(decision<=ea || IsStopped()) return false;
+@@ -234,0 +252 @@
++   bool split=false;
+@@ -243 +261,4 @@
+-      while(pos<(int)size)
++      // Withhold the final 13 bytes of the first incomplete stream snapshot.
++      // Close and reopen the reader with a bounded tail while R is appending.
++      int until=(int)size;
++      if(!split && size>200 && size<4000)
+@@ -245 +266,6 @@
+-         int want=MathMin(37,(int)size-pos);
++         until-=13;
++         split=true;
++      }
++      while(pos<until)
++      {
++         int want=MathMin(37,until-pos);
+@@ -263 +289 @@
+-      if(frames==26) return tail=="" && parts>0 && GetTickCount64()<stopAt;
++      if(frames==26) return tail=="" && parts>0 && split && GetTickCount64()<stopAt;
+@@ -287,0 +314 @@
++   Check("step_trace",SampleSteps());

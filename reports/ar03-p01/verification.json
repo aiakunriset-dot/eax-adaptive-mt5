@@ -1,0 +1,114 @@
+{
+  "ag_files": 9,
+  "capture": "BLOCKED",
+  "clean_builds": 8,
+  "clock_error_bound": "NOT VERIFIED",
+  "files_verified": 46,
+  "green": {
+    "checks": 33,
+    "eligibility": 0,
+    "fragments": 148,
+    "host_D_minus_EA_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "host_EA_minus_RA_ms": [
+      78,
+      47,
+      47,
+      31,
+      47,
+      31,
+      31,
+      31,
+      31,
+      109
+    ],
+    "joined": 10,
+    "observed_positive_step_min_ms": null,
+    "partial_bytes": [],
+    "step_max_ms": null,
+    "step_repeats": 0,
+    "stop": {
+      "checks": 19,
+      "wake_after_limit_ms": 7
+    }
+  },
+  "manifest_sha256": "a3811d780e12f240418af058b969b151ed7e30b07079c8df30e45da7f68fc6d3",
+  "offline_rejections": [
+    "length or partial",
+    "frame CRC",
+    "frame count",
+    "header",
+    "header",
+    "clock",
+    "reference identity/tuple",
+    "reference identity/tuple",
+    "reference identity/tuple",
+    "keys",
+    "integer",
+    "reference identity/tuple",
+    "reference identity/tuple",
+    "slot",
+    "seal",
+    "reference identity/tuple",
+    "checks",
+    "checks",
+    "journal truncated",
+    "availability",
+    "availability",
+    "join",
+    "prefix"
+  ],
+  "red_prefix_admissions": 7,
+  "restored": {
+    "checks": 34,
+    "eligibility": 0,
+    "fragments": 151,
+    "host_D_minus_EA_ms": [
+      16,
+      15,
+      16,
+      140,
+      15,
+      32,
+      140,
+      63,
+      16,
+      140
+    ],
+    "host_EA_minus_RA_ms": [
+      31,
+      32,
+      47,
+      157,
+      344,
+      250,
+      79,
+      156,
+      219,
+      157
+    ],
+    "joined": 10,
+    "observed_positive_step_min_ms": 15,
+    "partial_bytes": [
+      131
+    ],
+    "step_max_ms": 250,
+    "step_repeats": 99,
+    "stop": {
+      "checks": 19,
+      "wake_after_limit_ms": 6
+    }
+  },
+  "static_sources": 10,
+  "status": "PARTIALLY VERIFIED"
+}

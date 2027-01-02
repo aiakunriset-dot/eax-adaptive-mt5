@@ -1,0 +1,62 @@
+{
+  "schema_version": "eax-ar03-p01-delta-r2-followup-manifest-v1",
+  "note": "Exact LF byte counts and SHA-256 digests of public R2 follow-up custody handoff files. Zero EX5 and zero unpublished run IDs.",
+  "files": {
+    "a0_schema_v2.json": {
+      "bytes": 4813,
+      "sha256": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095"
+    },
+    "ag_ref_delta_r2_followup_attestation.json": {
+      "bytes": 7622,
+      "sha256": "f23c6b445a107f8159f5fc4fad6068dcc6a5a1a660d36da4c048b2be82006e4f"
+    },
+    "AR03A0FrameV2.mqh": {
+      "bytes": 10602,
+      "sha256": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb"
+    },
+    "AR03RefKernelV2.mqh": {
+      "bytes": 30836,
+      "sha256": "5b25416b85a5eb6ad2583ed151faecc51828fb459d470776b1bf5fdaa84a2d5d"
+    },
+    "AR03RefMissedSlotV2.mq5": {
+      "bytes": 248,
+      "sha256": "aedad24f31270b646e6d13fb793258fb958959c279add98a75326b3e4ca5bcec"
+    },
+    "AR03RefObserverV2.mq5": {
+      "bytes": 217,
+      "sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38"
+    },
+    "AR03RefSplitAppendV2.mq5": {
+      "bytes": 278,
+      "sha256": "3b8dd3f7d8b25d325c386c163828e9ac1bec238eb763fe5ccf7f796ef26a7772"
+    },
+    "compile_logs/23_observer_codex_req.compile.txt": {
+      "bytes": 1640,
+      "sha256": "c3b334f6d7ffe460517fe4f24b595aec116644e2aaeabb9d4ed6ff1284275684"
+    },
+    "compile_logs/24_observer_reserve_1.compile.txt": {
+      "bytes": 1640,
+      "sha256": "bc64dd42b3d350baf08a8603afe5045d5909793472710e607e7b67d0b2888996"
+    },
+    "compile_logs/25_observer_reserve_2.compile.txt": {
+      "bytes": 1640,
+      "sha256": "e8c3e98bfca3e406dfd39546cf225cdca261affa032d9ad378e4f0eaafbe547e"
+    },
+    "compile_logs/26_split_append_1.compile.txt": {
+      "bytes": 1652,
+      "sha256": "0f01f88625b52bb0461264e0952ecf657c429133c5f3a05447be6a5d2d55e885"
+    },
+    "compile_logs/27_split_append_2.compile.txt": {
+      "bytes": 1652,
+      "sha256": "62c4037f904d0bb4a4db321ff53a7f6eb4d769de54a8be7fb83ec50c4e4c2784"
+    },
+    "compile_logs/28_missed_slot_1.compile.txt": {
+      "bytes": 1648,
+      "sha256": "77a3f34bc68f087856a7270939f79cff972a30a1eae5353ea5d1327fc254200f"
+    },
+    "compile_logs/29_s_renew_1.compile.txt": {
+      "bytes": 1640,
+      "sha256": "0de3fb028ff4bf98241ffbb9eb703520b614953b70a383216cbc30670538225e"
+    }
+  }
+}

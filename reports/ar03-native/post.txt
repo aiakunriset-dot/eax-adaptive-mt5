@@ -1,0 +1,17 @@
+S remaining WFP filters 0
+R remaining WFP filters 0
+remaining task rules 0
+
+  Id ProcessName
+  -- -----------
+9824 MetaEditor64
+6956 terminal64
+
+
+a0bb73569ca9e92351844c6e52c4771abc744f5c
+a0bb73569ca9e92351844c6e52c4771abc744f5c
+aac2856e5a58d298e43b1045c10fdd3bcccfe8aa
+2027-01-03T03:52:28.1718127+07:00
+
+dispatch_path_absent=True
+both_roots_retained=True

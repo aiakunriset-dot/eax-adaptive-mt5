@@ -1,0 +1,672 @@
+--- a/reports/eax-ar03-p01-delta-ag-ref-handoff/AR03RefKernelV2.mqh
++++ b/reports/eax-ar03-p01-delta-r2-ag-ref-handoff/AR03RefKernelV2.mqh
+@@ -1,23 +1,31 @@
+-// EAX-AR03-F4-A0-P01-DELTA-01 — Shared Independent Reference Observer (R) Kernel (A0V2).
+-// Included by thin scenario wrapper services (zero UIA Inputs-tab dependency, pinned hashes).
+-// Addresses F-02 (raw spaced+rapid brackets, actual poll spacing, first-obs unavailable, no 16ms cert),
+-// F-04 (all writes/flushes checked, prospective missed-slot accounting, exact seal partition),
+-// F-05 (exclusive per-run channel, optional start handshake, real staged partial-append),
+-// F-06 (cooperative HARD_STOP cutoff distinct from wake/cleanup), and F-08 (exact path & posture guard).
++// EAX-AR03-F4-A0-P01-DELTA-01 (R2 Completion) — Shared Independent Reference Observer (R) Kernel (A0V2).
++// Preserves a0_schema_v2.json (25b5e23e...) and AR03A0FrameV2.mqh (d1bcc8d6...) BYTE-FOR-BYTE UNCHANGED.
++// Completes Codex/AD/Owner #8314946291 gaps:
++//   1) Run-bound R_binding.mqh identity enforcement (P01D_<32_HEX>, positive epoch, zero fixed-ID reuse)
++//   2) Enabled & verified independent start gate (reads & CRC-verifies S's @A0V2|TYPE=GATE frame; enforces start_ms > gate_host_ms)
++//   3) Raw spaced clock samples (8+8=16 raw (B, L, A) tuples written via checked framed I/O to private EAX_AR03_A0_R\<RUN>_clock_samples.frm + journal)
++//   4) Complete SLOT & SEAL short-write (byte-seam half-frame) and destination-2 checked-write failure controls (INJECTED vs GENUINE clearly labeled)
+ // Strictly zero trade/order/history/chart/live-SymbolInfoTick/OnTick/DLL/network APIs.
+ 
+ #include "AR03A0FrameV2.mqh"
+ 
+-#define R_FAULT_NONE             0
+-#define R_FAULT_INJ_SEAL_WRITE   1
+-#define R_FAULT_INJ_LATE_MISS    2
+-#define R_FAULT_INJ_CLOCK_1H     3
++#define R_FAULT_NONE                 0
++#define R_FAULT_INJ_SEAL_WRITE       1
++#define R_FAULT_INJ_LATE_MISS        2
++#define R_FAULT_INJ_CLOCK_1H         3
++#define R_FAULT_INJ_SLOT_SHORT       4
++#define R_FAULT_INJ_SLOT_FAIL        5
++#define R_FAULT_INJ_SEAL_SHORT       6
++#define R_FAULT_INJ_SEAL_DEST2_FAIL  7
+ 
+ #ifndef R_RUN_ID
+-#define R_RUN_ID           "P01D_SYNTH_GREEN_01"
++#define R_RUN_ID           ""
+ #endif
+ #ifndef R_EPOCH_ID
+-#define R_EPOCH_ID         1
++#define R_EPOCH_ID         0
++#endif
++#ifndef R_START_GATE_FILE
++#define R_START_GATE_FILE  ""
+ #endif
+ #ifndef R_MAX_PROBES
+ #define R_MAX_PROBES       12
+@@ -28,6 +36,9 @@
+ #ifndef R_HARD_STOP_MS
+ #define R_HARD_STOP_MS     15000
+ #endif
++#ifndef R_GATE_WAIT_MS
++#define R_GATE_WAIT_MS     15000
++#endif
+ #ifndef R_SPACED_N
+ #define R_SPACED_N         8
+ #endif
+@@ -46,15 +57,251 @@
+ #ifndef R_MASTER_FILE
+ #define R_MASTER_FILE      "EAX_AR03_A0_R\\" + R_RUN_ID + "_master.frm"
+ #endif
++#ifndef R_CLOCK_FILE
++#define R_CLOCK_FILE       "EAX_AR03_A0_R\\" + R_RUN_ID + "_clock_samples.frm"
++#endif
+ #ifndef R_TRANSFER_FILE
+ #define R_TRANSFER_FILE    "EAX_AR03_A0_R2S\\" + R_RUN_ID + "_ref.frm"
+ #endif
+-#ifndef R_START_GATE_FILE
+-#define R_START_GATE_FILE  ""
+-#endif
+ #ifndef R_EXCLUSIVE_CREATE
+ #define R_EXCLUSIVE_CREATE true
+ #endif
++#ifndef R_REQUIRE_BOUND_GATE
++#define R_REQUIRE_BOUND_GATE true
++#endif
++
++struct RSpacedSample
++{
++   int   idx;
++   ulong hb;
++   ulong loc;
++   ulong ha;
++   ulong span;
++   long  off_lo;
++   long  off_hi;
++};
++
++bool RIsValidBoundRunId(const string run_id)
++{
++   if(StringLen(run_id) != 37 || StringFind(run_id, "P01D_") != 0) return false;
++   for(int i = 5; i < 37; i++)
++   {
++      if(StringFind("0123456789ABCDEF", StringSubstr(run_id, i, 1)) < 0)
++         return false;
++   }
++   return true;
++}
++
++bool RParsePositiveUlongStrict(const string raw, ulong &out_val)
++{
++   out_val = 0;
++   int len = StringLen(raw);
++   if(len <= 0 || len > 19) return false;
++   ulong acc = 0;
++   for(int i = 0; i < len; i++)
++   {
++      ushort ch = StringGetCharacter(raw, i);
++      if(ch < '0' || ch > '9') return false;
++      acc = acc * 10 + (ulong)(ch - '0');
++   }
++   if(acc == 0) return false;
++   out_val = acc;
++   return true;
++}
++
++// F-01/F-05: Wait boundedly for S's framed start gate and verify exact RUN, EPOCH, ROLE=S, CRC32, and HOST.
++bool RWaitAndVerifyStartGate(const ulong timeout_ms, ulong &out_gate_host_ms)
++{
++   out_gate_host_ms = 0;
++   string expected_gate = "EAX_AR03_A0_R2S\\" + R_RUN_ID + "_start.frm";
++   if(R_START_GATE_FILE != expected_gate)
++   {
++      PrintFormat(R_TAG + "ABORT reason=invalid_start_gate_path got=%s", R_START_GATE_FILE);
++      return false;
++   }
++   string expected_prefix = "TYPE=GATE|ROLE=S|RUN=" + R_RUN_ID + "|EPOCH=" + IntegerToString(R_EPOCH_ID) + "|HOST=";
++   ulong deadline = GetTickCount64() + timeout_ms;
++   while(GetTickCount64() < deadline && !IsStopped())
++   {
++      if(FileIsExist(R_START_GATE_FILE, FILE_COMMON))
++      {
++         int fg = FileOpen(R_START_GATE_FILE, FILE_COMMON | FILE_READ | FILE_BIN | FILE_SHARE_READ | FILE_SHARE_WRITE);
++         if(fg != INVALID_HANDLE)
++         {
++            ulong sz = FileSize(fg);
++            if(sz > 20 && sz <= (ulong)A0V2_MAX_FRAME_BYTES)
++            {
++               uchar buf[];
++               uint got = FileReadArray(fg, buf, 0, (int)sz);
++               FileClose(fg);
++               if((ulong)got == sz && buf[(int)sz - 1] == 10)
++               {
++                  string line = CharArrayToString(buf, 0, (int)sz, CP_UTF8);
++                  int n = StringLen(line);
++                  if(n == (int)sz && n > 20)
++                  {
++                     string body = StringSubstr(line, 6, n - 20);
++                     if(A0V2FrameLine(body) == line && StringFind(body, expected_prefix) == 0)
++                     {
++                        string host_str = StringSubstr(body, StringLen(expected_prefix));
++                        ulong g_ms = 0;
++                        if(RParsePositiveUlongStrict(host_str, g_ms))
++                        {
++                           out_gate_host_ms = g_ms;
++                           PrintFormat(R_TAG + "GATE_VERIFIED run=%s epoch=%d gate_host=%I64u", R_RUN_ID, R_EPOCH_ID, g_ms);
++                           return true;
++                        }
++                     }
++                  }
++                  PrintFormat(R_TAG + "ABORT reason=malformed_start_gate run=%s bytes=%I64u", R_RUN_ID, sz);
++                  return false;
++               }
++            }
++            else
++            {
++               FileClose(fg);
++               if(sz > (ulong)A0V2_MAX_FRAME_BYTES)
++               {
++                  PrintFormat(R_TAG + "ABORT reason=oversize_start_gate bytes=%I64u", sz);
++                  return false;
++               }
++            }
++         }
++      }
++      Sleep(10);
++   }
++   PrintFormat(R_TAG + "ABORT reason=start_gate_timeout run=%s", R_RUN_ID);
++   return false;
++}
++
++// F-02: Measure 128 rapid + R_SPACED_N spaced brackets AND capture every raw spaced (B, L, A) tuple.
++// Uses identical math to A0V2MeasureClockBrackets; CERT_QUANT_US remains UNBOUNDED.
++bool RMeasureClockBracketsRaw(const int rapid_n, const int spaced_n, const int spaced_sleep_ms,
++                              A0V2BracketSummary &out, RSpacedSample &raw_spaced[], int &out_raw_cnt,
++                              long prev_mid_us, bool has_prev, long inject_jump_ms = 0)
++{
++   out.rapid_n = rapid_n;
++   out.spaced_n = spaced_n;
++   out.min_pos_step_ms = 0;
++   out.max_pos_step_ms = 0;
++   out.max_span_ms = 0;
++   out.repeats = 0;
++   out.raw_off_min_us = 0;
++   out.raw_off_max_us = 0;
++   out.diag_mid_us = 0;
++   out.diag_drift_us = 0;
++   out.clock_ok = false;
++   out_raw_cnt = 0;
++   if(rapid_n < 16 || spaced_n < 0 || spaced_n > 32) return false;
++   ArrayResize(raw_spaced, spaced_n);
++
++   ulong prev_hb = 0, prev_loc = 0;
++   bool  have_step = false, inited = false;
++   long  min_lo = 0, max_hi = 0;
++   int   total = rapid_n + spaced_n;
++
++   for(int i = 0; i < total; i++)
++   {
++      if(i >= rapid_n && spaced_sleep_ms > 0)
++         Sleep(spaced_sleep_ms);
++
++      ulong hb = GetTickCount64();
++      ulong loc = GetMicrosecondCount();
++      ulong ha = GetTickCount64();
++
++      if(inject_jump_ms != 0 && i == total - 1)
++      {
++         long shifted_b = (long)hb + inject_jump_ms;
++         long shifted_a = (long)ha + inject_jump_ms;
++         if(shifted_b < 0 || shifted_a < 0) return false;
++         hb = (ulong)shifted_b;
++         ha = (ulong)shifted_a;
++      }
++
++      if(ha < hb) return false;
++      ulong span = ha - hb;
++      if(span > out.max_span_ms) out.max_span_ms = span;
++
++      if(i > 0)
++      {
++         if(loc < prev_loc) return false;
++         if(hb < prev_hb) return false;
++         if(i < rapid_n)
++         {
++            if(hb == prev_hb) out.repeats++;
++         }
++         if(hb > prev_hb)
++         {
++            ulong step = hb - prev_hb;
++            if(!have_step || step < out.min_pos_step_ms) out.min_pos_step_ms = step;
++            if(!have_step || step > out.max_pos_step_ms) out.max_pos_step_ms = step;
++            have_step = true;
++         }
++      }
++      prev_hb = hb;
++      prev_loc = loc;
++
++      long lo = (long)hb * 1000 - (long)loc;
++      long hi = (long)ha * 1000 - (long)loc;
++      if(!inited)
++      {
++         min_lo = lo;
++         max_hi = hi;
++         inited = true;
++      }
++      else
++      {
++         if(lo < min_lo) min_lo = lo;
++         if(hi > max_hi) max_hi = hi;
++      }
++
++      if(i >= rapid_n)
++      {
++         int s_idx = i - rapid_n;
++         raw_spaced[s_idx].idx    = s_idx;
++         raw_spaced[s_idx].hb     = hb;
++         raw_spaced[s_idx].loc    = loc;
++         raw_spaced[s_idx].ha     = ha;
++         raw_spaced[s_idx].span   = span;
++         raw_spaced[s_idx].off_lo = lo;
++         raw_spaced[s_idx].off_hi = hi;
++         out_raw_cnt = s_idx + 1;
++      }
++   }
++
++   if(!inited || min_lo > max_hi) return false;
++   out.raw_off_min_us = min_lo;
++   out.raw_off_max_us = max_hi;
++   out.diag_mid_us = min_lo + (max_hi - min_lo) / 2;
++   out.diag_drift_us = has_prev ? (out.diag_mid_us - prev_mid_us) : 0;
++
++   long spread_us = out.raw_off_max_us - out.raw_off_min_us;
++   if(spread_us > A0V2_MAX_DRIFT_US || MathAbs(out.diag_drift_us) > A0V2_MAX_DRIFT_US)
++      return false;
++
++   out.clock_ok = true;
++   return true;
++}
++
++bool REmitRawSpacedSamples(int fh_clk, uint &ccrc, ulong brk_id, const RSpacedSample &raw_spaced[], int cnt)
++{
++   for(int i = 0; i < cnt; i++)
++   {
++      string rec = StringFormat(
++         "TYPE=STEP|ROLE=R|RUN=%s|EPOCH=%d|BRK_ID=%I64u|I=%d|B=%I64u|L=%I64u|A=%I64u",
++         R_RUN_ID, R_EPOCH_ID, brk_id, raw_spaced[i].idx, raw_spaced[i].hb, raw_spaced[i].loc, raw_spaced[i].ha);
++      int ec = 0;
++      if(!A0V2WriteFramedChecked(fh_clk, rec, ccrc, ec, false))
++      {
++         PrintFormat(R_TAG + "WRITE_FAIL class=GENUINE kind=RAW_STEP brk_id=%I64u i=%d err=%d", brk_id, i, ec);
++         return false;
++      }
++      PrintFormat(R_TAG + "RAW_STEP brk_id=%I64u i=%d B=%I64u L=%I64u A=%I64u span=%I64u off_lo=%I64d off_hi=%I64d",
++                  brk_id, raw_spaced[i].idx, raw_spaced[i].hb, raw_spaced[i].loc, raw_spaced[i].ha,
++                  raw_spaced[i].span, raw_spaced[i].off_lo, raw_spaced[i].off_hi);
++   }
++   return true;
++}
+ 
+ bool RBuildSynthTickV2(const int probe, A0V2SynthTick &tick)
+ {
+@@ -103,12 +350,49 @@
+    return true;
+ }
+ 
++// F-04: Byte-seam short-write fault control (writes exact half-frame n/2 to transfer stream via A0V2WriteBytesChecked,
++// leaves master unsealed/uncommitted, logs exact actual vs expected bytes and INJECTED vs GENUINE class, returns false).
++bool RInjectShortWriteAtSeam(int fh_x, const string payload, const string rec_kind, const int probe)
++{
++   string line = A0V2FrameLine(payload);
++   uchar buf[];
++   int n = StringToCharArray(line, buf, 0, WHOLE_ARRAY, CP_UTF8);
++   if(n > 0 && buf[n - 1] == 0) n--;
++   int half = n / 2;
++   int err = 0;
++   bool ok = (half > 0) && A0V2WriteBytesChecked(fh_x, buf, 0, half, err);
++   PrintFormat(R_TAG + "SHORT_WRITE class=%s kind=%s probe=%d actual=%d expected=%d err=%d",
++               ok ? "INJECTED" : "GENUINE", rec_kind, probe, ok ? half : 0, n, err);
++   return false;
++}
++
++// F-04: Destination-2 checked-write failure control (writes complete frame to private master fh_m,
++// then drives the real A0V2WriteBytesChecked(INVALID_HANDLE, ...) error path on transfer destination -> err=5004).
++bool RInjectDest2WriteFailure(int fh_m, const string payload, uint &mcrc, const string rec_kind, const int probe)
++{
++   int em = 0;
++   if(!A0V2WriteFramedChecked(fh_m, payload, mcrc, em, false))
++   {
++      PrintFormat(R_TAG + "WRITE_FAIL class=GENUINE kind=%s probe=%d dest=MASTER err=%d", rec_kind, probe, em);
++      return false;
++   }
++   string line = A0V2FrameLine(payload);
++   uchar buf[];
++   int n = StringToCharArray(line, buf, 0, WHOLE_ARRAY, CP_UTF8);
++   if(n > 0 && buf[n - 1] == 0) n--;
++   int ex = 0;
++   bool ok_x = A0V2WriteBytesChecked(INVALID_HANDLE, buf, 0, n, ex);
++   PrintFormat(R_TAG + "WRITE_FAIL class=INJECTED kind=%s probe=%d dest=TRANSFER ok=%d err=%d",
++               rec_kind, probe, (int)ok_x, ex);
++   return false;
++}
++
+ void OnStart()
+ {
+    PrintFormat(R_TAG + "BEGIN schema=%s run=%s epoch=%d fault_mode=%d split_probe=%d",
+                A0V2_SCHEMA_TAG, R_RUN_ID, R_EPOCH_ID, R_FAULT_MODE, R_SPLIT_PROBE);
+ 
+-   // 1. Validate A0 bounds fail-closed
++   // 1. Validate A0 bounds and unique bound run identity fail-closed
+    if(R_MAX_PROBES <= 0 || R_MAX_PROBES > A0V2_MAX_PROBES
+       || R_HARD_STOP_MS <= 0 || R_HARD_STOP_MS > A0V2_MAX_DUR_MS
+       || R_CADENCE_MS <= 0 || R_EPOCH_ID <= 0)
+@@ -116,6 +400,11 @@
+       PrintFormat(R_TAG + "ABORT reason=invalid_bounds max_probes=%d hard_stop_ms=%d", R_MAX_PROBES, R_HARD_STOP_MS);
+       return;
+    }
++   if(R_REQUIRE_BOUND_GATE && !RIsValidBoundRunId(R_RUN_ID))
++   {
++      PrintFormat(R_TAG + "ABORT reason=invalid_bound_run_id run=%s", R_RUN_ID);
++      return;
++   }
+ 
+    // 2. F-08: Exact canonical path + portable + offline/non-trading/DLL guard BEFORE ANY I/O
+    string common_tag = "";
+@@ -125,44 +414,49 @@
+       return;
+    }
+ 
+-   // 3. F-01/F-05: Exclusive channel guard (reject preexisting master or transfer file)
++   // 3. F-01/F-05: Exclusive channel guard (reject preexisting master, clock sidecar, or transfer file)
+    if(R_EXCLUSIVE_CREATE)
+    {
+-      if(FileIsExist(R_MASTER_FILE) || FileIsExist(R_TRANSFER_FILE, FILE_COMMON))
++      if(FileIsExist(R_MASTER_FILE) || FileIsExist(R_CLOCK_FILE) || FileIsExist(R_TRANSFER_FILE, FILE_COMMON))
+       {
+          PrintFormat(R_TAG + "ABORT reason=preexisting_channel_file run=%s", R_RUN_ID);
+          return;
+       }
+    }
+ 
+-   // 4. Optional start-handshake wait for S start marker (bounded by R_HARD_STOP_MS)
+-   ulong gate_start = GetTickCount64();
+-   if(StringLen(R_START_GATE_FILE) > 0)
+-   {
+-      ulong gate_limit = gate_start + (ulong)R_HARD_STOP_MS;
+-      while(!FileIsExist(R_START_GATE_FILE, FILE_COMMON) && !IsStopped())
+-      {
+-         if(GetTickCount64() >= gate_limit)
+-         {
+-            PrintFormat(R_TAG + "ABORT reason=start_gate_timeout run=%s", R_RUN_ID);
+-            return;
+-         }
+-         Sleep(10);
+-      }
+-      if(IsStopped()) return;
+-   }
+-
+-   // 5. Open private authoritative R master (no FILE_COMMON) and separate framed transfer stream
++   // 4. F-01/F-05: Mandatory enabled start-gate verification (bounded by R_GATE_WAIT_MS)
++   ulong gate_host_ms = 0;
++   if(R_REQUIRE_BOUND_GATE)
++   {
++      if(!RWaitAndVerifyStartGate((ulong)R_GATE_WAIT_MS, gate_host_ms))
++         return;
++   }
++   else if(StringLen(R_START_GATE_FILE) > 0)
++   {
++      if(!RWaitAndVerifyStartGate((ulong)R_GATE_WAIT_MS, gate_host_ms))
++         return;
++   }
++
++   // 5. Open private authoritative R master, private raw clock-samples sidecar, and separate framed transfer stream
+    int fh_m = FileOpen(R_MASTER_FILE, FILE_WRITE | FILE_BIN | FILE_SHARE_READ);
+    if(fh_m == INVALID_HANDLE)
+    {
+       PrintFormat(R_TAG + "ABORT class=GENUINE reason=master_open_failed err=%d", GetLastError());
+       return;
+    }
++   int fh_clk = FileOpen(R_CLOCK_FILE, FILE_WRITE | FILE_BIN | FILE_SHARE_READ);
++   if(fh_clk == INVALID_HANDLE)
++   {
++      int err = GetLastError();
++      FileClose(fh_m);
++      PrintFormat(R_TAG + "ABORT class=GENUINE reason=clock_sidecar_open_failed err=%d", err);
++      return;
++   }
+    int fh_x = FileOpen(R_TRANSFER_FILE, FILE_COMMON | FILE_WRITE | FILE_BIN | FILE_SHARE_READ);
+    if(fh_x == INVALID_HANDLE)
+    {
+       int err = GetLastError();
++      FileClose(fh_clk);
+       FileClose(fh_m);
+       PrintFormat(R_TAG + "ABORT class=GENUINE reason=transfer_open_failed err=%d", err);
+       return;
+@@ -170,12 +464,30 @@
+ 
+    uint mcrc = (uint)0xFFFFFFFF;
+    uint xcrc = (uint)0xFFFFFFFF;
+-
+-   // 6. F-02: Measure initial rapid (128) + spaced clock brackets FIRST so HDR anchors exact probe schedule & hard_end!
++   uint ccrc = (uint)0xFFFFFFFF;
++   int  total_raw_spaced = 0;
++
++   // 6. F-02: Measure initial rapid (128) + spaced (8) clock brackets & record raw spaced samples
+    A0V2BracketSummary brk0;
+-   bool b0_ok = A0V2MeasureClockBrackets(128, R_SPACED_N, R_SPACED_SLEEP_MS, brk0, 0, false, 0);
+-
++   RSpacedSample raw0[];
++   int raw0_cnt = 0;
++   bool b0_ok = RMeasureClockBracketsRaw(128, R_SPACED_N, R_SPACED_SLEEP_MS, brk0, raw0, raw0_cnt, 0, false, 0);
++
++   if(!REmitRawSpacedSamples(fh_clk, ccrc, 1, raw0, raw0_cnt))
++   {
++      FileClose(fh_x); FileClose(fh_clk); FileClose(fh_m);
++      Print(R_TAG + "ABORT reason=raw_step0_write_failed");
++      return;
++   }
++   total_raw_spaced += raw0_cnt;
++
++   // Enforce strict chronology rstart > gate_host_ms (matches SubjectDelta.mq5 & delta.py)
+    ulong start_ms = GetTickCount64();
++   while(gate_host_ms > 0 && start_ms <= gate_host_ms && !IsStopped())
++   {
++      Sleep(10);
++      start_ms = GetTickCount64();
++   }
+    ulong hard_end = start_ms + (ulong)R_HARD_STOP_MS;
+ 
+    string hdr = StringFormat(
+@@ -183,7 +495,7 @@
+       A0V2_SCHEMA_TAG, R_RUN_ID, R_EPOCH_ID, R_CADENCE_MS, R_MAX_PROBES, R_HARD_STOP_MS, start_ms, hard_end, common_tag);
+    if(!RWriteBoth(fh_m, fh_x, hdr, mcrc, xcrc, false, "HDR"))
+    {
+-      FileClose(fh_x); FileClose(fh_m);
++      FileClose(fh_x); FileClose(fh_clk); FileClose(fh_m);
+       Print(R_TAG + "ABORT reason=hdr_write_failed");
+       return;
+    }
+@@ -194,7 +506,7 @@
+       brk0.max_span_ms, brk0.repeats, brk0.raw_off_min_us, brk0.raw_off_max_us, brk0.diag_drift_us, (int)b0_ok);
+    if(!RWriteBoth(fh_m, fh_x, brk0_line, mcrc, xcrc, false, "BRK0") || !b0_ok)
+    {
+-      FileClose(fh_x); FileClose(fh_m);
++      FileClose(fh_x); FileClose(fh_clk); FileClose(fh_m);
+       PrintFormat(R_TAG + "ABORT reason=%s", b0_ok ? "brk0_write_failed" : "initial_clock_invalid");
+       return;
+    }
+@@ -291,7 +603,7 @@
+       }
+       else
+       {
+-         // F-02: Compute actual consecutive poll bracket spacing (detection window, NOT upstream age)
++         // F-02: Actual consecutive poll bracket spacing (detection window, NOT upstream age)
+          ulong p_hb = have_prev_poll ? prev_poll_hb : 0;
+          ulong p_ha = have_prev_poll ? prev_poll_ha : 0;
+          long  gap_lo = -1;
+@@ -317,14 +629,12 @@
+ 
+          if(R_SPLIT_PROBE > 0 && probe == R_SPLIT_PROBE)
+          {
+-            // F-05: Real staged partial-append on transfer stream; private master gets complete frame only on commit
+             int err_s = 0, part_b = 0;
+             int sp = A0V2WriteSplitFramed(fh_x, ref_line, xcrc, R_SPLIT_DELAY_MS, hard_end, err_s, part_b);
+             PrintFormat(R_TAG + "SPLIT_APPEND probe=%d seq=%I64u first_bytes=%d delay_ms=%d rc=%d err=%d",
+                         probe, seq, part_b, R_SPLIT_DELAY_MS, sp, err_s);
+             if(sp == 0)
+             {
+-               // Cooperative hard stop triggered mid-partial-frame: rollback uncommitted seq, leave transfer incomplete & abort cleanly!
+                seq--;
+                if(seq == 0) first_seq = 0;
+                partial_aborted = true;
+@@ -373,46 +683,80 @@
+       string slot_line = StringFormat(
+          "TYPE=SLOT|ROLE=R|RUN=%s|EPOCH=%d|PROBE=%d|SCHED_MS=%I64u|ACTUAL_MS=%I64u|ACTUAL_END_MS=%I64u|LATE_MS=%I64d|STATUS=%s|REF_SEQ=%I64u",
+          R_RUN_ID, R_EPOCH_ID, probe, sched_ms, hb, ha, late_ms, status, slot_ref_seq);
+-      if(!RWriteBoth(fh_m, fh_x, slot_line, mcrc, xcrc, false, "SLOT"))
+-      {
++
++      // F-04: Explicit SLOT byte-seam short-write and dest-2 write-failure controls (probe 2)
++      if(R_FAULT_MODE == R_FAULT_INJ_SLOT_SHORT && probe == 2)
++      {
++         RInjectShortWriteAtSeam(fh_x, slot_line, "SLOT", probe);
+          write_failed = true;
+          stop_reason = "WRITE_FAILED";
+          break;
+       }
+-   }
+-
+-   // If aborted mid-partial-append during cooperative hard stop, close without writing SEAL!
++      if(R_FAULT_MODE == R_FAULT_INJ_SLOT_FAIL && probe == 2)
++      {
++         RInjectDest2WriteFailure(fh_m, slot_line, mcrc, "SLOT", probe);
++         write_failed = true;
++         stop_reason = "WRITE_FAILED";
++         break;
++      }
++
++      if(!RWriteBoth(fh_m, fh_x, slot_line, mcrc, xcrc, false, "SLOT"))
++      {
++         write_failed = true;
++         stop_reason = "WRITE_FAILED";
++         break;
++      }
++   }
++
++   // If aborted mid-partial-append during cooperative hard stop, seal raw clock sidecar & close without transfer SEAL!
+    if(partial_aborted)
+    {
++      int ecs = 0;
++      string csum_p = StringFormat(
++         "TYPE=STEP_SUMMARY|ROLE=R|RUN=%s|EPOCH=%d|BRK_COUNT=%I64u|RAW_SPACED_COUNT=%d|CERT_QUANT_US=UNBOUNDED|MASTER_CRC=%08X",
++         R_RUN_ID, R_EPOCH_ID, brk_cnt, total_raw_spaced, (ccrc ^ (uint)0xFFFFFFFF));
++      A0V2WriteFramedChecked(fh_clk, csum_p, ccrc, ecs, false);
+       FileClose(fh_x);
++      FileClose(fh_clk);
+       FileClose(fh_m);
+-      PrintFormat(R_TAG + "END run=%s reason=PARTIAL_HARD_STOP refs=%I64u slots=%I64u hard_end=%I64u stop_host=%I64u",
+-                  R_RUN_ID, seq, slot_cnt, hard_end, GetTickCount64());
+-      return;
+-   }
+-
+-   // 7. F-02: Closing rapid + spaced clock brackets (with optional injected +1h jump control)
++      PrintFormat(R_TAG + "END run=%s reason=PARTIAL_HARD_STOP refs=%I64u slots=%I64u raw_spaced=%d hard_end=%I64u stop_host=%I64u",
++                  R_RUN_ID, seq, slot_cnt, total_raw_spaced, hard_end, GetTickCount64());
++      return;
++   }
++
++   // 7. F-02: Closing rapid + spaced clock brackets & raw spaced samples (with optional injected +1h jump control)
+    if(!write_failed && !clock_failed)
+    {
+       long inj_jump = (R_FAULT_MODE == R_FAULT_INJ_CLOCK_1H) ? 3600000 : 0;
+       if(inj_jump != 0)
+          PrintFormat(R_TAG + "FAULT class=INJECTED kind=CLOCK_JUMP_1H jump_ms=%I64d", inj_jump);
+       A0V2BracketSummary brk1;
+-      bool b1_ok = A0V2MeasureClockBrackets(128, R_SPACED_N, R_SPACED_SLEEP_MS, brk1, brk0.diag_mid_us, true, inj_jump);
++      RSpacedSample raw1[];
++      int raw1_cnt = 0;
++      bool b1_ok = RMeasureClockBracketsRaw(128, R_SPACED_N, R_SPACED_SLEEP_MS, brk1, raw1, raw1_cnt, brk0.diag_mid_us, true, inj_jump);
+       brk_cnt++;
+-      string brk1_line = StringFormat(
+-         "TYPE=BRK|ROLE=R|RUN=%s|EPOCH=%d|BRK_ID=%I64u|RAPID_N=%d|SPACED_N=%d|MIN_POS_STEP_MS=%I64u|MAX_POS_STEP_MS=%I64u|MAX_SPAN_MS=%I64u|REPEATS=%d|RAW_OFF_MIN_US=%I64d|RAW_OFF_MAX_US=%I64d|DIAG_DRIFT_US=%I64d|CERT_QUANT_US=UNBOUNDED|CLOCK_OK=%d",
+-         R_RUN_ID, R_EPOCH_ID, brk_cnt, brk1.rapid_n, brk1.spaced_n, brk1.min_pos_step_ms, brk1.max_pos_step_ms,
+-         brk1.max_span_ms, brk1.repeats, brk1.raw_off_min_us, brk1.raw_off_max_us, brk1.diag_drift_us, (int)b1_ok);
+-      if(!RWriteBoth(fh_m, fh_x, brk1_line, mcrc, xcrc, false, "BRK1"))
++      if(!REmitRawSpacedSamples(fh_clk, ccrc, brk_cnt, raw1, raw1_cnt))
+       {
+          write_failed = true;
+          stop_reason = "WRITE_FAILED";
+       }
+-      else if(!b1_ok)
+-      {
+-         clock_failed = true;
+-         stop_reason = "CLOCK_INVALID";
++      else
++      {
++         total_raw_spaced += raw1_cnt;
++         string brk1_line = StringFormat(
++            "TYPE=BRK|ROLE=R|RUN=%s|EPOCH=%d|BRK_ID=%I64u|RAPID_N=%d|SPACED_N=%d|MIN_POS_STEP_MS=%I64u|MAX_POS_STEP_MS=%I64u|MAX_SPAN_MS=%I64u|REPEATS=%d|RAW_OFF_MIN_US=%I64d|RAW_OFF_MAX_US=%I64d|DIAG_DRIFT_US=%I64d|CERT_QUANT_US=UNBOUNDED|CLOCK_OK=%d",
++            R_RUN_ID, R_EPOCH_ID, brk_cnt, brk1.rapid_n, brk1.spaced_n, brk1.min_pos_step_ms, brk1.max_pos_step_ms,
++            brk1.max_span_ms, brk1.repeats, brk1.raw_off_min_us, brk1.raw_off_max_us, brk1.diag_drift_us, (int)b1_ok);
++         if(!RWriteBoth(fh_m, fh_x, brk1_line, mcrc, xcrc, false, "BRK1"))
++         {
++            write_failed = true;
++            stop_reason = "WRITE_FAILED";
++         }
++         else if(!b1_ok)
++         {
++            clock_failed = true;
++            stop_reason = "CLOCK_INVALID";
++         }
+       }
+    }
+ 
+@@ -429,18 +773,41 @@
+          R_RUN_ID, R_EPOCH_ID, stop_reason, first_seq, seq, seq, slot_cnt, ok_cnt, quiet_cnt, miss_cnt,
+          ambig_cnt, hs_cnt, brk_cnt, hard_end, stop_host_ms, final_mcrc);
+ 
+-      bool inj_seal_fail = (R_FAULT_MODE == R_FAULT_INJ_SEAL_WRITE);
+-      if(!RWriteBoth(fh_m, fh_x, seal, mcrc, xcrc, inj_seal_fail, "SEAL"))
+-      {
++      if(R_FAULT_MODE == R_FAULT_INJ_SEAL_SHORT)
++      {
++         RInjectShortWriteAtSeam(fh_x, seal, "SEAL", 0);
+          write_failed = true;
+          stop_reason = "WRITE_FAILED";
+       }
+-   }
++      else if(R_FAULT_MODE == R_FAULT_INJ_SEAL_DEST2_FAIL)
++      {
++         RInjectDest2WriteFailure(fh_m, seal, mcrc, "SEAL", 0);
++         write_failed = true;
++         stop_reason = "WRITE_FAILED";
++      }
++      else
++      {
++         bool inj_seal_fail = (R_FAULT_MODE == R_FAULT_INJ_SEAL_WRITE);
++         if(!RWriteBoth(fh_m, fh_x, seal, mcrc, xcrc, inj_seal_fail, "SEAL"))
++         {
++            write_failed = true;
++            stop_reason = "WRITE_FAILED";
++         }
++      }
++   }
++
++   // Seal private raw clock-samples sidecar cleanly
++   int ecs2 = 0;
++   string csum = StringFormat(
++      "TYPE=STEP_SUMMARY|ROLE=R|RUN=%s|EPOCH=%d|BRK_COUNT=%I64u|RAW_SPACED_COUNT=%d|CERT_QUANT_US=UNBOUNDED|MASTER_CRC=%08X",
++      R_RUN_ID, R_EPOCH_ID, brk_cnt, total_raw_spaced, (ccrc ^ (uint)0xFFFFFFFF));
++   A0V2WriteFramedChecked(fh_clk, csum, ccrc, ecs2, false);
+ 
+    FileClose(fh_x);
++   FileClose(fh_clk);
+    FileClose(fh_m);
+ 
+-   PrintFormat(R_TAG + "END run=%s reason=%s refs=%I64u slots=%I64u ok=%I64u quiet=%I64u missed=%I64u ambig=%I64u hs=%I64u brks=%I64u hard_end=%I64u stop_host=%I64u master_crc=%08X common=%s",
++   PrintFormat(R_TAG + "END run=%s reason=%s refs=%I64u slots=%I64u ok=%I64u quiet=%I64u missed=%I64u ambig=%I64u hs=%I64u brks=%I64u raw_spaced=%d gate_host=%I64u hard_end=%I64u stop_host=%I64u master_crc=%08X common=%s",
+                R_RUN_ID, stop_reason, seq, slot_cnt, ok_cnt, quiet_cnt, miss_cnt, ambig_cnt, hs_cnt, brk_cnt,
+-               hard_end, GetTickCount64(), (mcrc ^ (uint)0xFFFFFFFF), common_tag);
+-}
++               total_raw_spaced, gate_host_ms, hard_end, GetTickCount64(), (mcrc ^ (uint)0xFFFFFFFF), common_tag);
++}

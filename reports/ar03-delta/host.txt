@@ -1,0 +1,22 @@
+2027-01-03 WIB | Codex operator projection | no account identifiers, paths or binaries
+Standard shell whoami principal matched CodexSandboxOffline. ActiveStore read denied HRESULT 0x80041003.
+Required GUI execution route whoami principal Administrator. ActiveStore read allowed.
+Read-only preflight.ps1 on that route, console projection up to first exception
+launcher_offline=False
+matches_baseline=codex_sandbox_offline_block_loopback_udp
+matches_baseline=codex_sandbox_offline_block_loopback_tcp
+matches_baseline=codex_sandbox_offline_block_outbound
+pinned_build=AR03RefObserverV2
+pinned_build=AR03RefSplitAppendV2
+pinned_build=AR03RefHardStopV2
+pinned_build=AR03RefPartialStopV2
+pinned_build=AR03RefMissedSlotV2
+pinned_build=AR03RefWriteFailV2
+pinned_build=AR03RefClockFaultV2
+pinned_build=AR03RefNegPrefixV2
+BLOCK launching identity outside pinned outbound rules
+
+Get-FileHash SHA256 matched archived retired S terminal fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82
+Retired S P01Subject.ex5 c3b223585389cf6c4ddd048bd8b94105daf46810ff1adb59673e8621e40fa945
+Installed editor 197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01
+Pre-existing terminal 6956 editor 9824. No terminal dispatch, no new terminal PID, no new terminal roots or services to clean up. Offline command-line compilation by Codex recorded in builds.json. Existing editor and terminal PIDs unchanged on recheck. No account or network changes.

@@ -1,0 +1,59 @@
+{
+  "schema_version": "A0V1",
+  "protocol_id": "EAX-AR03-F4-A0-FRAMED-PROTOCOL-V1",
+  "author": "Antigravity (Independent Reference Custodian R; proposed minimal shared schema for Codex P-01 serialization)",
+  "frame_syntax": "@A0V1|<payload>|CRC=<8_HEX_UPPER_IEEE_CRC32>\\n",
+  "encoding": "UTF-8 LF (no BOM), strictly ASCII pipe-delimited key=value pairs inside <payload>",
+  "crc_algorithm": "IEEE 802.3 CRC32 (polynomial 0xEDB88320, init 0xFFFFFFFF, final XOR 0xFFFFFFFF) computed over raw UTF-8 bytes of <payload>",
+  "service_model": {
+    "mql5_program_type": "service (#property service, OnStart() only; no OnTick())",
+    "p01_mode": "SYNTH (manufactured synthetic inputs only; zero live SymbolInfoTick calls, zero broker/history/trade APIs, zero DLLs)",
+    "future_a0_poll_semantics": "FIRST_OBSERVED_POLL (never claims callback ingress or all ticks; retains polling/scheduling uncertainty; cache reread never resets timestamp; ambiguous repeats fail closed)"
+  },
+  "record_types": {
+    "HDR": {
+      "required_fields": ["TYPE", "SCHEMA", "ROLE", "MODE", "RUN", "EPOCH", "SYM", "CADENCE_MS", "MAX_PROBES", "HARD_STOP_MS", "COMMON_ISO"],
+      "rules": "Must be first record; SCHEMA=A0V1; ROLE in {R,S}; MAX_PROBES<=3600; HARD_STOP_MS<=3600000"
+    },
+    "BRK": {
+      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "BRK_ID", "SAMPLES", "MIN_STEP_MS", "MAX_SPAN_MS", "REPEATS", "OFF_LOW_US", "OFF_HIGH_US", "QUANT_US", "DRIFT_US"],
+      "rules": "SAMPLES==128; OFF_LOW_US<=OFF_HIGH_US; QUANT_US>=0; emitted at start, every 60s, and close"
+    },
+    "REF": {
+      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "SEQ", "SRC", "OBS_KIND", "HOST_B_MS", "LOC_US", "HOST_A_MS", "POLL_UNC_US", "SRV_MSC", "BID_U64", "ASK_U64", "LAST_U64", "VOL", "FLAGS", "FEED_SEQ"],
+      "rules": "ROLE==R; SEQ strictly monotonic (+1 starting at 1); HOST_B_MS<=HOST_A_MS; OBS_KIND==FIRST_OBSERVED_POLL; identical tick tuple without advancing FEED_SEQ must NOT reset timestamp"
+    },
+    "SLOT": {
+      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "PROBE", "SCHED_MS", "ACTUAL_MS", "LATE_MS", "STATUS", "REF_SEQ"],
+      "rules": "PROBE in 1..MAX_PROBES strictly monotonic; STATUS in {OK,QUIET,MISSED,AMBIGUOUS_REPEAT,HARD_STOP}"
+    },
+    "SEAL": {
+      "required_fields": ["TYPE", "ROLE", "RUN", "EPOCH", "REASON", "FIRST_SEQ", "LAST_SEQ", "REF_COUNT", "SLOT_COUNT", "MISSED_SLOTS", "AMBIG_REPEATS", "BRK_COUNT", "STOP_HOST_MS", "MASTER_CRC"],
+      "rules": "Must be final record; REASON in {HARD_STOP,COMPLETE}; counters must exactly match emitted records; MASTER_CRC is chained CRC32 over all preceding record payloads"
+    }
+  },
+  "prospective_availability_rules": {
+    "E_definition": "Actual host-bracketed receipt/match instant at S when a valid complete framed R record is read from transfer stream before decision D",
+    "required_causal_order": "R_low <= E_high (no backdating E to R) AND E_high <= D_low (must be available before D)",
+    "block_conditions": [
+      "truncated_frame",
+      "crc_mismatch",
+      "unknown_schema_or_type",
+      "wrong_role",
+      "duplicate_or_nonmonotonic_seq",
+      "seq_gap",
+      "stale_epoch",
+      "ref_unavailable_at_D",
+      "ref_after_D",
+      "impossible_backdated_E",
+      "cache_renewal_rejected",
+      "invalid_clock_bracket",
+      "hard_stop_exceeded"
+    ]
+  },
+  "custody_and_transport": {
+    "r_master_path": "MQL5/Files/EAX_AR03_A0_R/r_master.frm (portable R root only; no FILE_COMMON)",
+    "transfer_path": "EAX_AR03_A0_R2S/ref_stream.frm (native FILE_COMMON only after verifying TERMINAL_COMMONDATA_PATH is isolated from active stores; R opens FILE_WRITE|FILE_SHARE_READ + FileFlush per frame; S opens FILE_READ|FILE_SHARE_READ|FILE_SHARE_WRITE strictly read-only)",
+    "same_principal_disclosure": "Under a single Windows user account, FILE_COMMON provides process/root/code/framing separation, NOT adversarial OS DACL enforcement. Private R master seal before join and Claude independent review remain mandatory."
+  }
+}

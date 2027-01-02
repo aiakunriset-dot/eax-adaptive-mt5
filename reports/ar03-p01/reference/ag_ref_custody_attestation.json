@@ -1,0 +1,53 @@
+{
+  "schema_version": "eax-ar03-p01-ag-ref-attestation-v1",
+  "task_id": "EAX-AR03-F4-A0-P01",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "attested_at_wib": "2027-01-02T23:33:35+07:00",
+  "owner_authorization": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8311315401",
+  "architecture_desk_mandate": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8311287362",
+  "prior_ag_ack_comment": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8311222919",
+  "canonical_main_commit": "aac2856e5a58d298e43b1045c10fdd3bcccfe8aa",
+  "pr16_baseline_commit": "43972c2fbb2a361ddc19c75371e86dfc32e78d9c",
+  "pr14_accepted_ar02_commit": "d5636e8ac7209301e9dbaed72f0a0294d67ece87",
+  "pr15_immutable_oracle_commit": "a561d25bb12d735901325f83c2b282ac1b0b3810",
+  "sop_ack": "SOP-EAX-20270101-01 explicitly applied; zero concurrent writes to Codex PR #16 branch or PR #15 immutable oracle.",
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+  "compiled_reference_services": {
+    "AR03RefObserverRed": {
+      "result_line": "Result: 0 errors, 0 warnings, 2334 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 15044,
+      "raw_log_sha256": "f9c972e7e8f644ea61a60255376696d27dbb402401ccd186e605ebdb2ab9b0bf",
+      "redacted_log_sha256": "104aa7b9aeb4b4a134a79572b79e41175ccef7e6428611aa39f856c4a91133e8",
+      "source_sha256": "a2e688c379f0f8da25b31211e94a6579f5b7396148877dc8ad21438575efd475",
+      "ex5_sha256": "ff2b2238df348dbc1e598ff422942a1e6936d95394ce9a724be4cbe1d6277ef9"
+    },
+    "AR03RefObserver": {
+      "result_line": "Result: 0 errors, 0 warnings, 2407 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 19374,
+      "raw_log_sha256": "9b852f97aa0d121a4f64d4db2ac115135b841b4400c7e66d4d22fc6cc50e9140",
+      "redacted_log_sha256": "1d978fb631e0b25368efaa3c297b76ed77c1d8a47354bb348fc0d2304bca1d62",
+      "source_sha256": "d1800705b93672460b2338af945250571409626fc2648d8986a619cff630e144",
+      "ex5_sha256": "77c08787c5db0c2d56d789a29a722b5c02a7e63bd2145670ff3982519dd34731"
+    }
+  },
+  "prohibited_api_static_hits": 0,
+  "mql5_service_model_enforced": "OnStart() only; zero OnTick(); zero SymbolInfoTick in P-01; OBS_KIND=FIRST_OBSERVED_POLL",
+  "custody_and_transfer_guarantees": {
+    "zero_subject_derived_arrival_timestamps": true,
+    "separate_private_r_master_log": "MQL5/Files/EAX_AR03_A0_R/r_master.frm (no FILE_COMMON)",
+    "separate_framed_transfer_stream": "EAX_AR03_A0_R2S/ref_stream.frm (FILE_COMMON only after TERMINAL_COMMONDATA_PATH isolation guard passes; FileFlush per frame; S read-only)",
+    "prospective_availability_rule": "R_low <= E_high (no backdating) AND E_high <= D_low (must be available before D)",
+    "same_principal_limitation_disclosed": "Same Windows principal is NOT adversarial OS DACL enforcement; private R master seal before join and Claude independent review remain mandatory."
+  },
+  "runtime_boundary_honored": {
+    "ag_launched_terminal64": false,
+    "reason": "Owner authorization #8311315401 Clause 2 prohibits launching terminal64.exe under a network-capable context or modifying firewall/Windows account rules during P-01. Antigravity runs under a network-capable user context; Codex executes synthetic-only native MT5 runtime inside already-verified CodexSandboxOffline context using these verified R sources/EX5 hashes.",
+    "broker_login": false,
+    "market_data_access": false,
+    "firewall_or_account_changes": false,
+    "active_terminal_pid_6956_touched": false,
+    "ex5_committed_to_git": false
+  }
+}

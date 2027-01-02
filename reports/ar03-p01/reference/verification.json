@@ -1,0 +1,55 @@
+{
+  "task_id": "EAX-AR03-F4-A0-P01-AG-REFERENCE",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "schema_version": "A0V1",
+  "schema_sha256": "299e24a068e176517c86370ffd5da368fcab0b9663922e950ec9274a5065403c",
+  "static_dependency_audit": {
+    "AR03A0Frame.mqh": {
+      "bytes": 6147,
+      "sha256": "f905ddfa2a61ed33881e1c1e810ddc46501157235c03a9ab58c20e4ef3703e5d",
+      "prohibited_hits": 0
+    },
+    "AR03RefObserver.mq5": {
+      "bytes": 9960,
+      "sha256": "d1800705b93672460b2338af945250571409626fc2648d8986a619cff630e144",
+      "prohibited_hits": 0
+    },
+    "AR03RefObserverRed.mq5": {
+      "bytes": 3961,
+      "sha256": "a2e688c379f0f8da25b31211e94a6579f5b7396148877dc8ad21438575efd475",
+      "prohibited_hits": 0
+    }
+  },
+  "compile_audit": {
+    "AR03RefObserver.compile.txt": {
+      "bytes": 1474,
+      "sha256": "1d978fb631e0b25368efaa3c297b76ed77c1d8a47354bb348fc0d2304bca1d62",
+      "clean": true
+    },
+    "AR03RefObserverRed.compile.txt": {
+      "bytes": 1483,
+      "sha256": "104aa7b9aeb4b4a134a79572b79e41175ccef7e6428611aa39f856c4a91133e8",
+      "clean": true
+    }
+  },
+  "red_green_cases_passed": [
+    "01_valid_complete_stream_and_prospective_E_before_D",
+    "02_reject_truncated_frame",
+    "03_reject_corrupted_crc",
+    "04_reject_unknown_schema_or_type",
+    "05_reject_wrong_role_identity",
+    "06_reject_duplicate_seq",
+    "07_reject_seq_gap",
+    "08_reject_stale_epoch",
+    "09_block_ref_unavailable_at_D",
+    "10_block_ref_arriving_after_D",
+    "11_reject_backdated_E_before_R",
+    "12_reject_cache_reread_timestamp_renewal",
+    "13_reject_inverted_clock_bracket",
+    "14_reject_hard_stop_or_max_probes_exceeded"
+  ],
+  "red_green_case_count": 14,
+  "manifest_verified": true,
+  "native_offline_runtime_by_ag": "NOT_EXECUTED_BY_AG (no network-capable launch or firewall/account changes permitted in P-01; compiled EX5 handed off to Codex for CodexSandboxOffline synthetic runtime)",
+  "live_broker_capture": "BLOCKED"
+}

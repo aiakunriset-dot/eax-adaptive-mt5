@@ -1,0 +1,133 @@
+{
+  "schema_version": "eax-ar03-p01-delta-r2-followup-ag-ref-attestation-v1",
+  "task_id": "EAX-AR03-F4-A0-P01-DELTA-01-R2-FOLLOWUP",
+  "role": "Antigravity (Independent Reference Custodian R)",
+  "attested_at_wib": "2027-01-03T03:35:30+07:00",
+  "owner_authorization": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8314946291",
+  "codex_custody_requests": [
+    "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8315625112",
+    "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8315739651"
+  ],
+  "prior_r2_handoff": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/16#issuecomment-8315185839",
+  "unchanged_source_pins": {
+    "a0_schema_v2.json": "25b5e23ef13ded61c718d78637f65f676e48ecc22becfb8dd6a9fc945cfa0095",
+    "AR03A0FrameV2.mqh": "d1bcc8d6afaceeab5e0f57f4c08b6242daddbaf292d2cec3b49525a890742ceb",
+    "AR03RefKernelV2.mqh": "5b25416b85a5eb6ad2583ed151faecc51828fb459d470776b1bf5fdaa84a2d5d"
+  },
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+  "private_build_dir_pattern": "%TEMP%\\EAX-AR03-P01-DELTA-R2-FOLLOWUP-AG-RefBuild\\<slot>\\<wrapper>.ex5",
+  "private_pairs_dir_pattern": "reports/eax-ar03-p01-delta-r2-followup-ag-ref-handoff/private_pairs/<slot>/{R_binding.mqh,R_request.txt,S_binding.mqh,binding.json}",
+  "compiled_followup_builds": {
+    "23_observer_codex_req": {
+      "slot": "23_observer_codex_req",
+      "wrapper": "AR03RefObserverV2",
+      "scenario": "Observer",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38",
+      "r_binding_sha256": "185e5d44c2799eac33f1d1a7dde127b1b1aec2cdcb60e6ee0e321ff655685826",
+      "s_binding_sha256": "5e808151ce33fb6940bffc0616d6b54adb1f94e4abeea2dd8d15b2c18e7867dc",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 3605 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 29130,
+      "ex5_sha256": "3097291dec7e483013d0662ed97e1234bae7dbfe3b75d7aca2a5ceca9a2ce508",
+      "raw_log_sha256": "b59826b8f3780b13de68268f208de716cf7af50012ea0ff26bbc95998f1cff99",
+      "redacted_log_sha256": "c3b334f6d7ffe460517fe4f24b595aec116644e2aaeabb9d4ed6ff1284275684"
+    },
+    "24_observer_reserve_1": {
+      "slot": "24_observer_reserve_1",
+      "wrapper": "AR03RefObserverV2",
+      "scenario": "Observer",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38",
+      "r_binding_sha256": "e446c1234a56b225a74fb22446ba836d277c48680a9a7b07f17ed5c938a072ba",
+      "s_binding_sha256": "4a7d84b983333dd87b5646e62de672f28fc7f9907a121101a4eab06aa1dcc9a3",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4287 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 28426,
+      "ex5_sha256": "2c7101a87e80b8e055ed272aa97c6a7cc5bcf5b0faa2f631bdacfcb4c1e677e1",
+      "raw_log_sha256": "3b9c52f2bb8cad8a99103951e7d1ae1bbac9cbb26e087f98b5895f880db86305",
+      "redacted_log_sha256": "bc64dd42b3d350baf08a8603afe5045d5909793472710e607e7b67d0b2888996"
+    },
+    "25_observer_reserve_2": {
+      "slot": "25_observer_reserve_2",
+      "wrapper": "AR03RefObserverV2",
+      "scenario": "Observer",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38",
+      "r_binding_sha256": "a48fb872751e47e3ea0a9daf0029e17b506002ee2cb3dc47293939d90c8ba3a4",
+      "s_binding_sha256": "b5654e0e76153a6f0e93b892493afc12be0a0f677c1bee7c4290fabd50fef669",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 2968 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 28110,
+      "ex5_sha256": "73ba92786dbaff85ae6326e467275add20a5a7778456c1b0e2f53cc755894494",
+      "raw_log_sha256": "6ab14a547ac954808b36cbbe29d448ec542c35ca8637115f4b27f2f036aa470e",
+      "redacted_log_sha256": "e8c3e98bfca3e406dfd39546cf225cdca261affa032d9ad378e4f0eaafbe547e"
+    },
+    "26_split_append_1": {
+      "slot": "26_split_append_1",
+      "wrapper": "AR03RefSplitAppendV2",
+      "scenario": "SplitAppend",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "3b8dd3f7d8b25d325c386c163828e9ac1bec238eb763fe5ccf7f796ef26a7772",
+      "r_binding_sha256": "c96c66dbd3acae9fcff50a40928cf2478415ecb7f6a7a7fabd7ec87ed204e54c",
+      "s_binding_sha256": "edbd5ac8966e42b131819a531cf8c0b974e20e0abb54e176fcfe287111803e9f",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 2950 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 29892,
+      "ex5_sha256": "eec9aff5880b8e1be485c59c57b1fed6ebac6ecaa8d2284a4200aa2b08a721d6",
+      "raw_log_sha256": "45039c3adc0ed76d1e7eaf0f13aebcabcf6a9ac76b1e5be94a5ea22c941bdbbd",
+      "redacted_log_sha256": "0f01f88625b52bb0461264e0952ecf657c429133c5f3a05447be6a5d2d55e885"
+    },
+    "27_split_append_2": {
+      "slot": "27_split_append_2",
+      "wrapper": "AR03RefSplitAppendV2",
+      "scenario": "SplitAppend",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "3b8dd3f7d8b25d325c386c163828e9ac1bec238eb763fe5ccf7f796ef26a7772",
+      "r_binding_sha256": "d47f4cfc01d06adce97195d9129bc1ded7496a282944d919730aecbbdec6a303",
+      "s_binding_sha256": "801747351af021a90b75fb30070702daf79c8f289c340045a1111cf21e8bc3c5",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 2461 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 29344,
+      "ex5_sha256": "b7de82ae94d8b35b618b2c0853d240c6b3ef212e91710ea3efda6e6237ce26a3",
+      "raw_log_sha256": "8af8d9fac23878907f80c9a4ee4e80c3e31075fd1af38b05844e37a4030a4ad1",
+      "redacted_log_sha256": "62c4037f904d0bb4a4db321ff53a7f6eb4d769de54a8be7fb83ec50c4e4c2784"
+    },
+    "28_missed_slot_1": {
+      "slot": "28_missed_slot_1",
+      "wrapper": "AR03RefMissedSlotV2",
+      "scenario": "MissedSlot",
+      "s_fault": "S_NONE",
+      "wrapper_sha256": "aedad24f31270b646e6d13fb793258fb958959c279add98a75326b3e4ca5bcec",
+      "r_binding_sha256": "242c6773a397ba7e8f6c514e7bc728511141dfb7ef8ba9354859774e90814b5b",
+      "s_binding_sha256": "fead902ac5c6cf27b6e912b44b34f607f192bff0fa134fb905e7c551924cf338",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 2869 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 28116,
+      "ex5_sha256": "a1eb6de1e4f19eab7bb8dfcf7162d66cb6d15e4c24b08839c4ebb63dd0430771",
+      "raw_log_sha256": "34b82d3e23a08f721ed8f509f3c411b80e8d7699852089641e2e8b88af712f28",
+      "redacted_log_sha256": "77a3f34bc68f087856a7270939f79cff972a30a1eae5353ea5d1327fc254200f"
+    },
+    "29_s_renew_1": {
+      "slot": "29_s_renew_1",
+      "wrapper": "AR03RefObserverV2",
+      "scenario": "Observer",
+      "s_fault": "S_RENEW",
+      "wrapper_sha256": "da3ed50367d50c8dc852c72021006f160208718354beadfa3f86e11344fb2e38",
+      "r_binding_sha256": "81bf1dd9d2ee2155becf981597684ec40788c455c0e370e0c71843e6296167da",
+      "s_binding_sha256": "f9b305761d20b892fa3b5c7976c5a99313fc5f3698dd257fb7a7f3051d219fda",
+      "exit_code": 1,
+      "result_line": "Result: 0 errors, 0 warnings, 4933 ms elapsed, cpu='X64 Regular'",
+      "ex5_bytes": 28780,
+      "ex5_sha256": "c8814d7d1746adff83e4fa14693aa3c38bc444874a60cef9ad33eab3ea907d6e",
+      "raw_log_sha256": "7e10ede3a20a8707bdc3adedba8ee9beec9e557e28db18bbdb96f1c221a0edda",
+      "redacted_log_sha256": "0de3fb028ff4bf98241ffbb9eb703520b614953b70a383216cbc30670538225e"
+    }
+  },
+  "runtime_boundary_honored": {
+    "ag_launched_terminal64": false,
+    "firewall_or_account_changes": false,
+    "pr16_branch_writes": false,
+    "plaintext_private_run_ids_published": false
+  }
+}
