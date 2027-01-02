@@ -1,0 +1,126 @@
+{
+  "schema_version": "eax-ar02-native-synth-subject-manifest-v1",
+  "note": "Exact LF byte counts and SHA-256 digests of all immutable native-synth-subject artifacts. Run `python -B -I verify_subject.py` to reproduce verification.json.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "AR02SubjectGreen.compile.txt": {
+      "bytes": 2575,
+      "sha256": "7c0ef5dfb901ad7a2757fe1b56ab65f5ab20a3bf72a6d3c0e5226a7d88e1a07f"
+    },
+    "AR02SubjectGreen.mq5": {
+      "bytes": 176,
+      "sha256": "cad9cd85e31ec423a3159e723b94ef0c37dd55e6af2744ad1dd7c8de1052caf1"
+    },
+    "AR02SubjectKernel.mqh": {
+      "bytes": 38928,
+      "sha256": "cc1aff5115a38b6d825f31a7662e6fa1f73d42d6f30944e0e5d94e3353498572"
+    },
+    "AR02SubjectRed.compile.txt": {
+      "bytes": 2484,
+      "sha256": "0f4718bf58e6490b73ed436e564f7e4dd3d4e1a60c585473d116b72683130b3f"
+    },
+    "AR02SubjectRed.mq5": {
+      "bytes": 34400,
+      "sha256": "fb3233bf781721fcc02a0d1a9a22a1d30e96ff6343cfa829e2a14faa9c46d118"
+    },
+    "AR02SubMutAuth.compile.txt": {
+      "bytes": 2569,
+      "sha256": "d9b556153334961a7006537b8af64f4a6285b8fa5dbbacfc3adddf411369cbf9"
+    },
+    "AR02SubMutAuth.mq5": {
+      "bytes": 181,
+      "sha256": "5b5d1906e0f7400102771f7a55c34295f52f8a0f3a006541551527c221ebc888"
+    },
+    "AR02SubMutBaseline.compile.txt": {
+      "bytes": 2581,
+      "sha256": "2f57df40866339baa3e9d94a68ff86e619270fc0f3c8288d1ca4560be39290d3"
+    },
+    "AR02SubMutBaseline.mq5": {
+      "bytes": 189,
+      "sha256": "0cc560c552c4356849118129210dd9ae9ee5a508665882caed8153c043f0468f"
+    },
+    "AR02SubMutCommit.compile.txt": {
+      "bytes": 2575,
+      "sha256": "28f74a53e9752c17772f9ed444fab552509e606a6f681429450fec1b633da1b2"
+    },
+    "AR02SubMutCommit.mq5": {
+      "bytes": 185,
+      "sha256": "c09a037ef94707ddf9031643ae989ce13a0dbf15080b8e343621881285859ab7"
+    },
+    "AR02SubMutOwner.compile.txt": {
+      "bytes": 2572,
+      "sha256": "3352717bb789b49cdaae18cabd9a9e7d9796216d6636fc55b410f392ef4beeb9"
+    },
+    "AR02SubMutOwner.mq5": {
+      "bytes": 187,
+      "sha256": "e55c64dfc4ca0d55c40e1064c0cabeef022edfc78097d94d30be86634bff659a"
+    },
+    "AR02SubMutReadiness.compile.txt": {
+      "bytes": 2584,
+      "sha256": "58b5b8bad3b852ac81282f09310e45a37846182cb578d987237659fe5ba312cb"
+    },
+    "AR02SubMutReadiness.mq5": {
+      "bytes": 191,
+      "sha256": "b4c35d24d80c16c56c47ffa8bafbaf75bb8670843df1d1d211fb69cfe6e41317"
+    },
+    "AR02SubMutReconfirm.compile.txt": {
+      "bytes": 2584,
+      "sha256": "6dfb5c72f7cc8e37d30291db5956bd112165e42723866507984842ddf0de2f39"
+    },
+    "AR02SubMutReconfirm.mq5": {
+      "bytes": 191,
+      "sha256": "ffb3fe3ae892034dc98769a36dda9dff3caf2f3f50c5ec4ab580b6374c5b0207"
+    },
+    "green.native.txt": {
+      "bytes": 61269,
+      "sha256": "50b4f6722ad59835457951fcec73f18ae403c71d5d03ff47296d906084ca5a39"
+    },
+    "green.terminal.txt": {
+      "bytes": 14259,
+      "sha256": "6248ddf12f46f1fa15555ec2c1979c9d475c0e234f4271097d13ba7dcf58ae76"
+    },
+    "mutants.native.txt": {
+      "bytes": 184385,
+      "sha256": "3741e76a52e7af30d70cc9e16a241a88f47c5753a8157b81c40845239d68c75c"
+    },
+    "mutants.terminal.txt": {
+      "bytes": 43329,
+      "sha256": "954f47380ae65c15b32c9a384861152746a43b0d97cb4c95ad7168ff5ae94adb"
+    },
+    "oracle_ref.json": {
+      "bytes": 842,
+      "sha256": "1d5b4550f56a9f8ffba8603eebfb27f514d06b723ef72b8982e14aae0ed35413"
+    },
+    "provenance.json": {
+      "bytes": 16817,
+      "sha256": "7d30e489f8acc45ac8d484ae92c86096a4659a39b5889a42f1cb81a53e125ebd"
+    },
+    "red-to-green.diff": {
+      "bytes": 20192,
+      "sha256": "554c89d173670d446f0280766920e5be15f4b845e89b38d1b63610627ee817c9"
+    },
+    "red.native.txt": {
+      "bytes": 59176,
+      "sha256": "6de989061ebb3b02c55c438f966c876e7584207fd6446af458c866f4f0f1fe14"
+    },
+    "red.terminal.txt": {
+      "bytes": 14298,
+      "sha256": "2da7de2667f15f3f9d824c0afb779e575a68a4d82d5ccf78ea08f71c913b6550"
+    },
+    "restored_green.native.txt": {
+      "bytes": 61269,
+      "sha256": "0ffbd0b3e83a80680890a7ff1c3a18c28215e0b18d7ee43f1740172792efa1f3"
+    },
+    "restored_green.terminal.txt": {
+      "bytes": 14259,
+      "sha256": "df2b01852caa86f81de168bac151662d6f7e8a5c5fa07175e1f735ed979acb3a"
+    },
+    "verify_subject.py": {
+      "bytes": 24485,
+      "sha256": "91f6f9bbd738a653e0940002d0b7b33fb553157a3e1007ec3afb8d8943d6fc9e"
+    }
+  }
+}

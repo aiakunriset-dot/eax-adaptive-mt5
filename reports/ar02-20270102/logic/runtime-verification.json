@@ -1,0 +1,67 @@
+{
+  "scope": "synthetic MQL5 services only",
+  "runs": [
+    {
+      "service": "Red",
+      "checks": 13,
+      "failed": [
+        "B1_preserve",
+        "B2_replay"
+      ],
+      "released": 13,
+      "kept": 0
+    },
+    {
+      "service": "Green",
+      "checks": 51,
+      "failed": [],
+      "released": 50,
+      "kept": 6
+    },
+    {
+      "service": "Identity",
+      "checks": 51,
+      "failed": [
+        "identity_only"
+      ],
+      "released": 50,
+      "kept": 6
+    },
+    {
+      "service": "Generation",
+      "checks": 51,
+      "failed": [
+        "generation_only"
+      ],
+      "released": 50,
+      "kept": 6
+    },
+    {
+      "service": "Ledger",
+      "checks": 51,
+      "failed": [
+        "B2_replay",
+        "provider_direction_replay",
+        "old_consumed_key"
+      ],
+      "released": 50,
+      "kept": 6
+    },
+    {
+      "service": "Green",
+      "checks": 51,
+      "failed": [],
+      "released": 50,
+      "kept": 6
+    }
+  ],
+  "rejected_controls": [
+    "truncated",
+    "duplicate",
+    "inventory",
+    "malformed",
+    "release"
+  ],
+  "artifacts": 20,
+  "B3_B4": "BLOCKED"
+}

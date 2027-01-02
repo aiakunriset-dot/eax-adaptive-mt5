@@ -1,0 +1,485 @@
+--- AR02SubjectRed.mq5
++++ AR02SubjectKernel.mqh
+@@ -1,15 +1,7 @@
+-#property strict
+-#property service
+-#define SUB_TAG "AR02SubRed|"
+-#define SUB_MODE_NAME "RED"
+-#define SUB_MUTANT 0
+-#define SUB_CAPTURE_90 1
+-
+-// Original uncorrected AR02 native subject (baseline before F-01/F-02/F-05 fixes).
+-// Preserves Codex AR02Logic.mqh semantics verbatim on real MT5 native handles:
+-//  1) F-01 gap: Deliver() public, startup/restart baseline left 0 until rebind.
+-//  2) F-02 gap: Same-config Configure() unconditionally sets authorized=true without active re-probe.
+-//  3) F-05 gap: Unbounded ledger ArrayResize without fail-closed capacity guard.
++// Isolated native AR02 subject kernel (GREEN + discriminating F-01..F-06 mutants).
++// Uses real MT5 native handles (iCustom/iMACD), IndicatorParameters, CopyRates,
++// BarsCalculated, CopyBuffer, IndicatorRelease on manufactured custom symbol only.
++// No trading, no market data, no production EA includes, no reference bypass.
+ 
+ #include "Manufactured.mqh"
+ 
+@@ -83,6 +75,7 @@
+    bool   live;
+ };
+ 
++// Global run telemetry
+ int      g_failures         = 0;
+ int      g_checks           = 0;
+ int      g_rows_emitted     = 0;
+@@ -237,7 +230,7 @@
+    }
+    g_reg[idx].owners--;
+    int rem = g_reg[idx].owners;
+-   if(rem > 0)
++   if(rem > 0 && SUB_MUTANT != 6)
+    {
+       g_kept++;
+       PrintFormat(SUB_TAG + "KEEP run=%s phase=%d slot=%d tf=%d gen=%d handle=%d owners=%d reason=%s",
+@@ -279,16 +272,19 @@
+    if(p == PROV_A)
+    {
+       dir_out = SubSide(x0);
++      if(SUB_MUTANT == 4) return true;
+       return (x0 == (double)dir_out && y0 == 1001.05);
+    }
+    if(p == PROV_B)
+    {
+       dir_out = SubSide(x0);
++      if(SUB_MUTANT == 4) return true;
+       return (x0 == (double)dir_out && y0 == 2002.050025);
+    }
+    if(p == PROV_J20 || p == PROV_J205)
+    {
+       dir_out = SubSide(x0);
++      if(SUB_MUTANT == 4) return true;
+       return (y0 == (double)dir_out);
+    }
+    dir_out = (x0 > y0) ? 1 : ((x0 < y0) ? -1 : 0);
+@@ -335,14 +331,17 @@
+ 
+    if(f != INJ_NONE)
+    {
+-      PrintFormat(SUB_TAG + "FAULT class=INJECTED kind=%d tf=%d call=ProbeHandle handle=%d err=%d bc=%d copied=%d obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=1",
+-                  (int)f, w, h, err, bc, nx, (long)obs_open, (long)exp_open, x[0], y[0]);
+-      return false;
+-   }
+-
+-   if(nx != 1 || ny != 1 || bc != n) return false;
+-   if(obs_open != exp_open) return false;
+-
++      bool ok_bypass = (SUB_MUTANT == 4);
++      PrintFormat(SUB_TAG + "FAULT class=INJECTED kind=%d tf=%d call=ProbeHandle handle=%d err=%d bc=%d copied=%d obs_open=%I64d exp_open=%I64d valA=%.6f valB=%.6f rejected=%d",
++                  (int)f, w, h, err, bc, nx, (long)obs_open, (long)exp_open, x[0], y[0], (int)(!ok_bypass));
++      if(!ok_bypass) return false;
++   }
++
++   if(SUB_MUTANT != 4)
++   {
++      if(nx != 1 || ny != 1 || bc != n) return false;
++      if(obs_open != exp_open) return false;
++   }
+    int dir = 0;
+    if(!SubValidateBuffers(p, x[0], y[0], dir)) return false;
+ 
+@@ -374,9 +373,42 @@
+ 
+ class NativeBinding
+ {
++private:
++   SubConsumed m_ledger[];
++   int         m_ledger_cap;
++
++   // Private internal delivery: sole public delivery path is Entry() per F-01.
++   bool DeliverInternal(const SubSample &s, bool fresh)
++   {
++      if((SUB_MUTANT != 3 && !m_authorized) || !fresh || !Accept(s) || s.dir == 0)
++         return false;
++      int n = ArraySize(m_ledger);
++      for(int i = 0; i < n; i++)
++      {
++         if(m_ledger[i].instance_id == m_instance_id && m_ledger[i].symbol == SYN
++            && m_ledger[i].slot == m_slot && m_ledger[i].tf == s.tf && m_ledger[i].open == s.open)
++            return false;
++      }
++      // F-05 bounded signed-grid capacity guard: fail closed on capacity loss.
++      if(n >= m_ledger_cap)
++      {
++         m_authorized = false;
++         return false;
++      }
++      if(ArrayResize(m_ledger, n + 1) != n + 1)
++      {
++         m_authorized = false;
++         return false;
++      }
++      m_ledger[n].instance_id = m_instance_id;
++      m_ledger[n].symbol = SYN;
++      m_ledger[n].slot = m_slot;
++      m_ledger[n].tf = s.tf;
++      m_ledger[n].open = s.open;
++      return true;
++   }
++
+ public:
+-   SubConsumed     m_ledger[];
+-   int             m_ledger_cap;
+    int             m_instance_id;
+    int             m_slot;
+    int             m_generation;
+@@ -447,9 +479,27 @@
+       m_phase_last = phase_last;
+       m_cutoff_min = cut_min;
+ 
+-      // ORIGINAL AR02Logic.mqh line 113 behavior (F-02 defect): unconditional reconfirm without active re-probe!
++      // F-02: Same-config reconfirm MUST re-probe every active handle, params, and causal readiness.
+       if(m_bound && m_identity == key)
+       {
++         if(SUB_MUTANT == 2)
++         {
++            m_authorized = true;
++            return true;
++         }
++         for(int i = 0; i < 3; i++)
++         {
++            int w = PeriodSeconds(m_frames[i]) / 60;
++            SubSample probe;
++            if(m_handles[i] == INVALID_HANDLE
++               || !SubVerifyParams(m_handles[i], m_provider, m_param_d, m_param_i, run_lbl, phase_last, m_slot, w, false)
++               || !SubProbeHandle(m_handles[i], m_provider, m_frames[i], i, phase_last, cut_min, m_generation, m_identity, probe, true))
++            {
++               PrintFormat(SUB_TAG + "ABORT run=%s phase=%d slot=%d gen=%d tf_index=%d fault=%d class=INJECTED",
++                           run_lbl, phase_last, m_slot, m_generation, i, (int)g_inj_fault);
++               return false;
++            }
++         }
+          m_authorized = true;
+          return true;
+       }
+@@ -478,6 +528,14 @@
+          bool ready = (pending[i] != INVALID_HANDLE)
+                       && SubProbeHandle(pending[i], next_p, req[i], i, phase_last, cut_min, m_generation + 1, key, probe, true);
+ 
++         // F-04 MUTANT=5: premature partial publish before all-TF commit barrier on replacement.
++         if(SUB_MUTANT == 5 && m_bound && ready && i == 0)
++         {
++            m_handles[0] = pending[0];
++            m_provider = next_p;
++            m_identity = key;
++         }
++
+          if(!ready)
+          {
+             for(int j = 0; j <= i; j++)
+@@ -491,6 +549,7 @@
+          }
+       }
+ 
++      // Atomic all-TF commit barrier
+       int old[3];
+       ENUM_TIMEFRAMES old_tf[3];
+       for(int i = 0; i < 3; i++)
+@@ -499,12 +558,8 @@
+          old_tf[i] = m_frames[i];
+          m_handles[i] = pending[i];
+          m_frames[i] = req[i];
+-         // ORIGINAL F-01 defect: baseline only updated on rebind (m_generation > 0), left 0 on initial/restart!
+-         if(m_generation > 0)
+-         {
+-            int sec = PeriodSeconds(m_frames[i]);
+-            m_baseline[i] = (datetime)(epoch + (long)cut_min * 60 - (long)sec);
+-         }
++         int sec = PeriodSeconds(m_frames[i]);
++         m_baseline[i] = (datetime)(epoch + (long)cut_min * 60 - (long)sec);
+       }
+       int old_gen = m_generation;
+       m_generation++;
+@@ -546,38 +601,18 @@
+       return true;
+    }
+ 
+-   // ORIGINAL AR02Logic.mqh defect (F-01/F-05): public Deliver() & unbounded ledger resize!
+-   bool Deliver(const SubSample &s, bool fresh)
+-   {
+-      if(!m_authorized || !fresh || !Accept(s) || s.dir == 0)
+-         return false;
+-      int n = ArraySize(m_ledger);
+-      for(int i = 0; i < n; i++)
+-      {
+-         if(m_ledger[i].instance_id == m_instance_id && m_ledger[i].symbol == SYN
+-            && m_ledger[i].slot == m_slot && m_ledger[i].tf == s.tf && m_ledger[i].open == s.open)
+-            return false;
+-      }
+-      if(ArrayResize(m_ledger, n + 1) != n + 1)
+-         return false;
+-      m_ledger[n].instance_id = m_instance_id;
+-      m_ledger[n].symbol = SYN;
+-      m_ledger[n].slot = m_slot;
+-      m_ledger[n].tf = s.tf;
+-      m_ledger[n].open = s.open;
+-      return true;
+-   }
+-
++   // F-01: SOLE public delivery path (enforces strict baseline > check).
+    bool Entry(const SubSample &s, bool fresh)
+    {
+       if(!Accept(s)) return false;
+-      if(s.open <= m_baseline[s.tf_index]) return false;
+-      return Deliver(s, fresh);
+-   }
+-
++      if(SUB_MUTANT != 1 && s.open <= m_baseline[s.tf_index]) return false;
++      return DeliverInternal(s, fresh);
++   }
++
++   // F-01: Isolated ledger test seam strictly for duplicate-suppression isolation tests.
+    bool TestSeamDeliver(const SubSample &s, bool fresh)
+    {
+-      return Deliver(s, fresh);
++      return DeliverInternal(s, fresh);
+    }
+ };
+ 
+@@ -597,6 +632,22 @@
+    g_rows_emitted++;
+ }
+ 
++bool EnsureFixtureReady(int target_phase)
++{
++   bool custom = false;
++   if(!SymbolExist(SYN, custom))
++   {
++      if(!CreateFixture()) return false;
++      if(!PutRows(0, PREFIX)) return false;
++      if(target_phase == FINAL)
++         if(!PutRows(PREFIX + 1, FINAL)) return false;
++      return true;
++   }
++   if(!custom || !SymbolSelect(SYN, true)) return false;
++   MqlRates r[];
++   return SubLoadRates(target_phase, PERIOD_M1, r);
++}
++
+ bool Capture90OracleRows()
+ {
+    NativeBinding subj;
+@@ -612,7 +663,8 @@
+       {
+          if(!PutRows(PREFIX + 1, FINAL)) return false;
+       }
+-      SubSample captured[3][5][5];
++      // Capture through stateful 3-TF NativeBinding across all 5 providers
++      SubSample captured[3][5][5]; // [tf_idx][provider][cut_idx]
+       int cut_count = (phase_last - PREFIX) / 15 + 1;
+       for(int p = 0; p < 5; p++)
+       {
+@@ -637,6 +689,7 @@
+             }
+          }
+       }
++      // Emit in canonical comparator order: (phase, tf, provider, cut)
+       for(int tfi = 0; tfi < 3; tfi++)
+          for(int p = 0; p < 5; p++)
+             for(int ci = 0; ci < cut_count; ci++)
+@@ -648,6 +701,7 @@
+ 
+ void RunGenuineFaultProbes()
+ {
++   // 1. Genuine missing provider EX5 (never executes an unpinned binary)
+    ResetLastError();
+    int h_miss = iCustom(SYN, PERIOD_M1, PMISSING, 5);
+    int err_miss = GetLastError();
+@@ -655,6 +709,7 @@
+                h_miss, err_miss, (int)(h_miss == INVALID_HANDLE));
+    SubCheck("F03_genuine_missing_provider", h_miss == INVALID_HANDLE && err_miss != 0);
+ 
++   // 2. Genuine built-in iMACD invalid OnInit parameter (fast_ema_period=0)
+    ResetLastError();
+    int h_init = iMACD(SYN, PERIOD_M1, 0, 26, 9, PRICE_CLOSE);
+    int err_init = GetLastError();
+@@ -662,6 +717,7 @@
+                h_init, err_init, (int)(h_init == INVALID_HANDLE));
+    SubCheck("F03_genuine_oninit_builtin", h_init == INVALID_HANDLE && err_init != 0);
+ 
++   // 3. Genuine CopyBuffer short/error on real pinned A handle (invalid buffer & out-of-range shift)
+    int hA = SubAcquireClaim("F03_A_PROBE", PROV_A, 0.0, 5, PERIOD_M1, "f03", FINAL, 9, 1, "f03_a");
+    SubSample sA;
+    bool a_ok = (hA != INVALID_HANDLE) && SubProbeHandle(hA, PROV_A, PERIOD_M1, 0, FINAL, 1485, 1, "F03_A_PROBE", sA, false);
+@@ -678,6 +734,7 @@
+                hA, e_oor, sA.bars_calc, c_oor, (long)sA.open, (long)sA.open, (int)(c_oor != 1));
+    SubCheck("F03_genuine_copybuffer_short", a_ok && c_bad_buf == -1 && c_oor == -1 && e_bad_buf != 0 && e_oor != 0);
+ 
++   // 4. Genuine wrong closed bar timestamp from real CopyRates adjacent bar
+    MqlRates r[];
+    bool rates_ok = SubLoadRates(FINAL, PERIOD_M1, r);
+    datetime exp_open = (datetime)(epoch + (long)1485 * 60 - 60);
+@@ -687,6 +744,7 @@
+                hA, sA.bars_calc, (long)adj_open, (long)exp_open, sA.valA, sA.valB, (int)wrong_bar_rejected);
+    SubCheck("F03_genuine_wrong_closed_bar", rates_ok && wrong_bar_rejected);
+ 
++   // 5. Genuine wrong marker using real pinned B (2002.050025) validated against A contract (1001.05)
+    int hB = SubAcquireClaim("F03_B_PROBE", PROV_B, 0.25, 5, PERIOD_M1, "f03", FINAL, 9, 1, "f03_b");
+    SubSample sB;
+    bool b_ok = (hB != INVALID_HANDLE) && SubProbeHandle(hB, PROV_B, PERIOD_M1, 0, FINAL, 1485, 1, "F03_B_PROBE", sB, false);
+@@ -696,6 +754,7 @@
+                hB, sB.bars_calc, (long)sB.open, (long)sB.open, sB.valA, sB.valB, (int)marker_rejected);
+    SubCheck("F03_genuine_wrong_marker", b_ok && marker_rejected);
+ 
++   // 6. Genuine initial BarsCalculated probe immediately after native iCustom(J20, M15)
+    int hJ = SubAcquireClaim("F03_J_PROBE", PROV_J20, 20.0, 81, PERIOD_M15, "f03", FINAL, 9, 1, "f03_j");
+    int bc0 = (hJ != INVALID_HANDLE) ? BarsCalculated(hJ) : -2;
+    PrintFormat(SUB_TAG + "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=%d err=%d bc=%d copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=%d",
+@@ -713,9 +772,11 @@
+    e.Reset(1, 1, SUB_LEDGER_DEFAULT_CAP);
+    peer.Reset(1, 2, SUB_LEDGER_DEFAULT_CAP);
+ 
++   // Setup peer & active on real native MACD (shared live handles in registry -> owners=2)
+    SubCheck("setup_peer_macd", peer.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "reg", FINAL, 1470));
+    SubCheck("setup_active_macd", e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "reg", FINAL, 1470));
+ 
++   // --- F-01: Sole public Entry path, pre-baseline, equal-baseline, post-baseline once, restart/reinit ---
+    SubSample bar1455, bar1470, bar1485, bar1500;
+    bool r1455 = e.ReadClosedBar(0, FINAL, 1455, bar1455);
+    bool r1470 = e.ReadClosedBar(0, FINAL, 1470, bar1470);
+@@ -743,6 +804,7 @@
+    SubCheck("F01_restart_reinit_baseline", restart_ok);
+    restarted.Drop("reinit", FINAL);
+ 
++   // --- F-02: Failed replacement preserves active & peer, blocks delivery; reconfirm re-probes ---
+    int old_gen = e.m_generation;
+    int old_h0 = e.m_handles[0];
+    SubSample prior, peer_obs;
+@@ -759,16 +821,19 @@
+    }
+    SubCheck("F02_failed_replace_preserves", f02_abort_ok);
+ 
++   // Reconfirm while active TF1 (M5) is unready -> MUST block and keep authorized=false
+    g_inj_fault = INJ_NOT_READY;
+    g_inj_tf_idx = 1;
+    bool bad_reconf = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f02", FINAL, 1485);
+    SubCheck("F02_reconfirm_unready_blocks", !bad_reconf && !e.m_authorized && e.m_generation == old_gen && e.m_handles[0] == old_h0);
+ 
++   // Clear fault -> same-config reconfirm re-probes all 3 active handles and restores without gen churn
+    g_inj_fault = INJ_NONE;
+    g_inj_tf_idx = -1;
+    bool good_reconf = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f02", FINAL, 1485);
+    SubCheck("F02_reconfirm_reprobe_restores", good_reconf && e.m_authorized && e.m_generation == old_gen && e.m_handles[0] == old_h0 && e.Accept(prior));
+ 
++   // --- F-03: Genuine native fault probes + injected 5x3 fault matrix ---
+    RunGenuineFaultProbes();
+ 
+    bool inj_matrix_ok = true;
+@@ -787,6 +852,7 @@
+    g_inj_tf_idx = -1;
+    SubCheck("F03_injected_fault_matrix", inj_matrix_ok);
+ 
++   // --- F-04: Static invalid request denies fresh unused post-baseline key; commit barrier atomicity ---
+    bool reconf_f04 = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f04", FINAL, 1485);
+    bool inv_p = !e.Configure(PROV_J20, 1.0, 81, PERIOD_M15, "f04", FINAL, 1485);
+    bool inv_tf = !e.Configure(PROV_J20, 20.0, 81, PERIOD_M5, "f04", FINAL, 1485);
+@@ -795,10 +861,12 @@
+    bool denied_before = !e.Entry(bar1500, true);
+    int ledger_before = e.LedgerSize();
+    bool reconf_after = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f04", FINAL, 1500);
++   // Baseline stays at 1470 (unchanged by reconfirm) so cut=1500 is post-baseline and unused.
+    bool delivered_after = e.Entry(bar1500, true) && !e.Entry(bar1500, true);
+    SubCheck("F04_invalid_static_denies_fresh",
+             reconf_f04 && inv_p && inv_tf && r1500 && denied_before && ledger_before == l_before_f04 && reconf_after && delivered_after);
+ 
++   // Commit barrier atomicity: fail at tf_index=1 after tf_index=0 succeeded -> m_handles[0] must stay untouched!
+    int pre_barrier_h0 = e.m_handles[0];
+    int pre_barrier_gen = e.m_generation;
+    g_inj_fault = INJ_INIT_FAIL;
+@@ -808,8 +876,10 @@
+    g_inj_tf_idx = -1;
+    SubCheck("F04_commit_barrier_atomic",
+             !barrier_chg && e.m_handles[0] == pre_barrier_h0 && e.m_generation == pre_barrier_gen && e.m_provider == PROV_MACD);
++   // Clean reconfirm after barrier test
+    e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f04bar", FINAL, 1500);
+ 
++   // --- F-05: Ownership guard (peer still reads real MT5 CopyBuffer), typed J20->J20.5, A->B->A ledger, capacity fail-closed ---
+    bool sw_j20 = e.Configure(PROV_J20, 20.0, 81, PERIOD_M15, "f05", FINAL, 1500);
+    SubSample peer_live_read, j20_s;
+    bool peer_still_reads = peer.ReadClosedBar(0, FINAL, 1500, peer_live_read) && peer.Accept(peer_live_read);
+@@ -825,23 +895,27 @@
+             sw_j205 && j205_reads && e.m_generation == gen_j20 + 1 && e.m_identity != id_j20
+             && !e.Accept(j20_s) && j205_s.bitsA != j20_s.bitsA);
+ 
++   // Return to MACD (MACD -> J20 -> J20.5 -> MACD): cut=1500 M1 already consumed by e!
+    bool sw_back = e.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "f05", FINAL, 1500);
+    SubSample back_s;
+    bool back_read = e.ReadClosedBar(0, FINAL, 1500, back_s) && e.Accept(back_s);
+    SubCheck("F05_ledger_aba_no_renew", sw_back && back_read && !e.TestSeamDeliver(back_s, true));
+ 
++   // Direction/value flip on same consumed key never renews
+    SubSample flipped = back_s;
+    flipped.dir = -back_s.dir;
+    flipped.valA = (flipped.dir > 0) ? 1.0 : -1.0;
+    flipped.valB = 0.0;
+    SubCheck("F05_ledger_dir_change_no_renew", e.Accept(flipped) && !e.TestSeamDeliver(flipped, true));
+ 
++   // Independent slot (peer) and independent TF (e M5) each deliver once
+    SubSample e_m5;
+    bool m5_ok = e.ReadClosedBar(1, FINAL, 1500, e_m5);
+    SubCheck("F05_ledger_slot_tf_independent",
+             peer.Entry(peer_live_read, true) && !peer.Entry(peer_live_read, true)
+             && m5_ok && e.TestSeamDeliver(e_m5, true) && !e.TestSeamDeliver(e_m5, true));
+ 
++   // Bounded ledger capacity fail-closed & recovery via reinit + trusted re-probe
+    NativeBinding cap_b;
+    cap_b.Reset(3, 4, 2);
+    bool c_init = cap_b.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "cap", FINAL, 1470);
+@@ -852,6 +926,7 @@
+    bool d0 = cap_b.Entry(c0, true);
+    bool d1 = cap_b.Entry(c1, true);
+    bool d2_blocked = !cap_b.Entry(c2, true) && !cap_b.m_authorized;
++   // Recovery requires explicit reinit baseline + trusted reprobe
+    cap_b.Drop("cap", FINAL);
+    cap_b.Reset(4, 4, 4);
+    bool c_rec = cap_b.Configure(PROV_MACD, 20.0, 81, PERIOD_M15, "caprec", FINAL, 1485);
+@@ -861,6 +936,7 @@
+             c_init && cr0 && cr1 && cr2 && d0 && d1 && d2_blocked && c_rec && cr_after);
+    cap_b.Drop("caprec", FINAL);
+ 
++   // Final cleanup of active & peer bindings
+    e.Drop("reg", FINAL);
+    peer.Drop("reg", FINAL);
+ 
+@@ -877,14 +953,28 @@
+ {
+    PrintFormat(SUB_TAG + "BEGIN mode=%s symbol=%s mutant=%d capture90=%d",
+                SUB_MODE_NAME, SYN, SUB_MUTANT, SUB_CAPTURE_90);
+-   bool ok90 = Capture90OracleRows();
+-   SubCheck("oracle90_capture_complete", ok90);
+-   if(!ok90)
+-   {
+-      PrintFormat(SUB_TAG + "END mode=%s rows=%d checks=%d failures=%d acquired=%d kept=%d released=%d acks=%d rejected_acks=%d",
+-                  SUB_MODE_NAME, g_rows_emitted, g_checks, g_failures,
+-                  g_claims_acquired, g_kept, g_released, g_acks, g_rejected_acks);
+-      return;
++   if(SUB_CAPTURE_90 == 1)
++   {
++      bool ok90 = Capture90OracleRows();
++      SubCheck("oracle90_capture_complete", ok90);
++      if(!ok90)
++      {
++         PrintFormat(SUB_TAG + "END mode=%s rows=%d checks=%d failures=%d acquired=%d kept=%d released=%d acks=%d rejected_acks=%d",
++                     SUB_MODE_NAME, g_rows_emitted, g_checks, g_failures,
++                     g_claims_acquired, g_kept, g_released, g_acks, g_rejected_acks);
++         return;
++      }
++   }
++   else
++   {
++      if(!EnsureFixtureReady(FINAL))
++      {
++         SubCheck("fixture_ready", false);
++         PrintFormat(SUB_TAG + "END mode=%s rows=%d checks=%d failures=%d acquired=%d kept=%d released=%d acks=%d rejected_acks=%d",
++                     SUB_MODE_NAME, g_rows_emitted, g_checks, g_failures,
++                     g_claims_acquired, g_kept, g_released, g_acks, g_rejected_acks);
++         return;
++      }
+    }
+    RunRegressionSuite();
+    PrintFormat(SUB_TAG + "END mode=%s rows=%d checks=%d failures=%d acquired=%d kept=%d released=%d acks=%d rejected_acks=%d",

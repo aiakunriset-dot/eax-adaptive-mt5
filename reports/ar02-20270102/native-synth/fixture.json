@@ -1,0 +1,92 @@
+{
+  "parameters": {
+    "name": "EAX_SYN_AR02_70102",
+    "origin": null,
+    "epoch": 978307200,
+    "time_unit": "synthetic seconds",
+    "price_scale": 100,
+    "trade": "disabled",
+    "quote": "00:00-24:00 all days",
+    "contract": 1,
+    "phases": [
+      1440,
+      1500
+    ],
+    "cutoffs": [
+      1440,
+      1455,
+      1470,
+      1485,
+      1500
+    ],
+    "warmup_min_closed": {
+      "A": 7,
+      "B": 7,
+      "J": 82,
+      "MACD": 35
+    },
+    "columns": "seconds,O,H,L,C,ticks,spread,real_volume"
+  },
+  "parameters_sha256": "21d0a2724153de19ed53fdfb8f4989744f9120fc033749a6fe0a7185a2bb2e56",
+  "m1_sha256": "bda96c2c8381a1477b8a175b80693734d60d4c39cff22d33932b558376f7c3d0",
+  "sources": {
+    "Manufactured.mqh": "9bc779cdca2cf35239615f0de02587c78116a2c4ce35367504240d19ba6a93b5",
+    "fixture.py": "1b8a2add52f99692ec4a8bfa5606df852fc010b1d9925919c64b2f96fd85dde7"
+  },
+  "grids": [
+    {
+      "phase": 1440,
+      "tf": 1,
+      "closed": 1440,
+      "first": 978307200,
+      "last_closed": 978393540,
+      "context": 978393600,
+      "sha256": "563e1ae79c5da7d9bca002c6d6603913840da119f35c0de0b77651301730502d"
+    },
+    {
+      "phase": 1440,
+      "tf": 5,
+      "closed": 288,
+      "first": 978307200,
+      "last_closed": 978393300,
+      "context": 978393600,
+      "sha256": "26529c3f2f9f3aac716ce6888a6a4b60e6cc78cb6a6d4f9cfefc14d23515fb8d"
+    },
+    {
+      "phase": 1440,
+      "tf": 15,
+      "closed": 96,
+      "first": 978307200,
+      "last_closed": 978392700,
+      "context": 978393600,
+      "sha256": "96b91be83dfb7dc64f899b0261a4d9e3f9e9e86e09d5afe1b74d261acbd0743d"
+    },
+    {
+      "phase": 1500,
+      "tf": 1,
+      "closed": 1500,
+      "first": 978307200,
+      "last_closed": 978397140,
+      "context": 978397200,
+      "sha256": "bda96c2c8381a1477b8a175b80693734d60d4c39cff22d33932b558376f7c3d0"
+    },
+    {
+      "phase": 1500,
+      "tf": 5,
+      "closed": 300,
+      "first": 978307200,
+      "last_closed": 978396900,
+      "context": 978397200,
+      "sha256": "bab32687f1fa6697271fefa821e493057dc7ddf3e08336e9b7313a0e5ee57157"
+    },
+    {
+      "phase": 1500,
+      "tf": 15,
+      "closed": 100,
+      "first": 978307200,
+      "last_closed": 978396300,
+      "context": 978397200,
+      "sha256": "f0bffbfa4edb7080fc9edebe187b7a1c496d8e91c64a2385b4e327b62a9b26b2"
+    }
+  ]
+}

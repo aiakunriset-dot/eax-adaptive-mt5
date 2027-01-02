@@ -1,0 +1,187 @@
+{
+  "builds": {
+    "DeltaAuth": {
+      "source": "e8ea6fd1c33d65ad3bfe763b6d0b27d68ddd2a6e05e3152ab9befdbf713be101",
+      "raw_log": "128aae5708f67c3fdd841b3630fae4f211615380e0b21a545087bce240d9a5b0",
+      "ex5": "b95af9ae57b86c27aad2c1ab4c88e91ad76905e09d9fadb551c00fa4890f29ac",
+      "exit": 1
+    },
+    "DeltaBaseline": {
+      "source": "651677f0b2a8031b56d4234138fdf67d6e7df59b7ebee075ea23c834fd561762",
+      "raw_log": "7bcc055ecb9d5c71261565e9d169cc561e7a9d41f12531630ffdf0d839e4c861",
+      "ex5": "5dc9470beda7486b4ff513930b23b446c139e46ccfabef065af30706e7a2367e",
+      "exit": 1
+    },
+    "DeltaCausal": {
+      "source": "5c696877767a8430ce59cbf3151d960f891b7ee77c3eee5cf313e73bf9c27c28",
+      "raw_log": "b6250414eb84cf8eca13e73270644bbc6d1125bf2b5a40471826d9ca82c4feb8",
+      "ex5": "125fff3f723ce84e552f84c21695318cc035ab7528058ed699e40c87fdea1c74",
+      "exit": 1
+    },
+    "DeltaCommit": {
+      "source": "85eecd392c4bf96b22a309aef341390989c1038a022a91a834360f4aa0e0bae8",
+      "raw_log": "f59ac5aa0555fa2479c780ff8762f1f07b45e9da26975e60a2f42299a6984bb7",
+      "ex5": "0eec9131aa14067e49e661ec5202756fa3b7609f2f6d56e09827b606cb3d8794",
+      "exit": 1
+    },
+    "DeltaForbidden": {
+      "source": "c36248ff69925cc3e053396271f96f3df20be43dfb887a3863c2d2806a95832e",
+      "raw_log": "71f6353a6900f2a5bda3c3b895e1587825ca94c10d02cf3b9416db8bd4909ed5",
+      "ex5": null,
+      "exit": 0
+    },
+    "DeltaForget": {
+      "source": "593ee3a8ddd3663edd5ac8fb7da330bc003970febcd4a5ffa65ede647046d3ba",
+      "raw_log": "8dbad60ad4fef0bfc9489517bbc71cb7d716e8711ceb68b5084732a799695f39",
+      "ex5": "ff5da9c8eb477e89b4602fd1510105924aa7b2278dd1721808f63c318c876142",
+      "exit": 1
+    },
+    "DeltaGreen": {
+      "source": "9a49144ccb0e2647350c40cee82659e7250d4c8da20942167d521606d2cfcf5b",
+      "raw_log": "08d7fb0b739ce3e561f7faceacd206d5f0f207381f602ed1b5b98e6491856985",
+      "ex5": "9f24b139cbd3879d60952f8dabd76e56cd836e86b882367de7eb7f37db59f921",
+      "exit": 1
+    },
+    "DeltaLedger": {
+      "source": "931534c00287627cd74b34f66d1c147029ea6479c28ca6e9198c7883d0370a14",
+      "raw_log": "a43dc28e605cb0772d2ad01c5c39c52cbf466a81ed2db4345b54cce285c83db2",
+      "ex5": "aa2e08ce1169c4b96ae66f4893c598fa2e45833b54f3adb7a893070d56aa218c",
+      "exit": 1
+    },
+    "DeltaOwner": {
+      "source": "0cee3ccd96b6e6d9f10946cdffb3db76af9dec1b5400354e8825e30216dc8b2b",
+      "raw_log": "56a2debf56856479e8262535d2db17aafe684bfc92ed95b6ffc61acc89076114",
+      "ex5": "40f4b5893ab1ac46b0b72d33b44d16278af7125c16734972a07e584bca1c08c2",
+      "exit": 1
+    },
+    "DeltaReady": {
+      "source": "6b1965db07deae99ca552faebe1caa2064c98325500650e06e55162737f8516d",
+      "raw_log": "a7d61f3fd6ffb98d2d6e7f4ece3c494b34c63d0df91df5b1ae61e47b6232dcc8",
+      "ex5": "034c455935b8cf00213e941f6f155ebce89cbc775b23c50dc2ba5e0ef13a8b30",
+      "exit": 1
+    },
+    "DeltaReconfirm": {
+      "source": "41db0d8f4d0cca6bd27bbdd3a822583a0c7466ee6d0e6f635c6ccefa4d12cd3e",
+      "raw_log": "d564025207c69f046098172c04e5fa9004691cfaa676c5b04cbcd209e6571403",
+      "ex5": "252693d4177c7cbdbc9f2b980a2bc8a7d3f294a5589e5cd940fd850a7511b67d",
+      "exit": 1
+    },
+    "DeltaRed": {
+      "source": "f48c8aaadbd1913f432e4a9faafb77bbb42f4886be0c867106092fae093688ad",
+      "raw_log": "69c87d7c3901986ea3cecd642ab2af7e963b10278328f7544064fa019ddf2c37",
+      "ex5": "399dde5807d6cb1019c39c059bc89d0a5aab4310c56f12c50c1ea7a5468107d5",
+      "exit": 1
+    },
+    "DeltaRestart": {
+      "source": "071b882afeca150bdc7700cd2497c3d1270557641cee4a45b7a24793742a0efd",
+      "raw_log": "5486d467c25f0445c88ff94fa1324d5bc9d1d797db8be452fa63321a0a0f5378",
+      "ex5": "ba2c1301ce5ec84bb1f41d01105abea98d0cb6fea616ac392cbae5576c1355e8",
+      "exit": 1
+    }
+  },
+  "sessions": {
+    "ND01": {
+      "pid": 11004,
+      "created_unix": 1798902377.0668852,
+      "termination_observed_unix": 1798902610.4167924,
+      "exit": 0,
+      "services": [
+        "DeltaRed"
+      ],
+      "raw_native": "f46f1052204e970cffc32dc9a07b4450637d334c146eee30b5b9ce760e474a1c",
+      "raw_terminal": "a2499117ab88f8b9a85e9b25c3b8c79f921220f37e8946009a4b2d0ad147f1cc",
+      "hashes": {
+        "terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+        "TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+        "TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+        "JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+        "DeltaRed.ex5": "399dde5807d6cb1019c39c059bc89d0a5aab4310c56f12c50c1ea7a5468107d5"
+      },
+      "accounts_dat": 0,
+      "charts": 0,
+      "algo_checked": false
+    },
+    "ND02": {
+      "pid": 11236,
+      "created_unix": 1798902775.2431505,
+      "termination_observed_unix": 1798902852.6091025,
+      "exit": 0,
+      "services": [
+        "DeltaGreen"
+      ],
+      "raw_native": "4bd7e1ea01a9ae05fcb0eae019efcaa9e34bbb94d266d0fb963b5de311f8ea63",
+      "raw_terminal": "dab35e33170d8e0d47a957a13e02bb1fa91d6e06abcde70230622e9605b51cc3",
+      "hashes": {
+        "terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+        "TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+        "TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+        "JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+        "DeltaGreen.ex5": "9f24b139cbd3879d60952f8dabd76e56cd836e86b882367de7eb7f37db59f921"
+      },
+      "accounts_dat": 0,
+      "charts": 0,
+      "algo_checked": false
+    },
+    "ND03": {
+      "pid": 3940,
+      "created_unix": 1798902890.0728588,
+      "termination_observed_unix": 1798903060.547418,
+      "exit": 0,
+      "services": [
+        "DeltaRestart",
+        "DeltaBaseline",
+        "DeltaReconfirm",
+        "DeltaAuth",
+        "DeltaReady",
+        "DeltaCommit",
+        "DeltaOwner",
+        "DeltaCausal",
+        "DeltaLedger",
+        "DeltaForget"
+      ],
+      "raw_native": "a90b2d02a2d12a2cc110fb934c1cdc47d45d5814e460ed53055e8bbdbb8cd020",
+      "raw_terminal": "713a0523597fa23ea91ca6ae27b1633c68b4b08c5450726c5b4f383a0fab8375",
+      "hashes": {
+        "terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+        "TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+        "TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+        "JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+        "DeltaRestart.ex5": "ba2c1301ce5ec84bb1f41d01105abea98d0cb6fea616ac392cbae5576c1355e8",
+        "DeltaBaseline.ex5": "5dc9470beda7486b4ff513930b23b446c139e46ccfabef065af30706e7a2367e",
+        "DeltaReconfirm.ex5": "252693d4177c7cbdbc9f2b980a2bc8a7d3f294a5589e5cd940fd850a7511b67d",
+        "DeltaAuth.ex5": "b95af9ae57b86c27aad2c1ab4c88e91ad76905e09d9fadb551c00fa4890f29ac",
+        "DeltaReady.ex5": "034c455935b8cf00213e941f6f155ebce89cbc775b23c50dc2ba5e0ef13a8b30",
+        "DeltaCommit.ex5": "0eec9131aa14067e49e661ec5202756fa3b7609f2f6d56e09827b606cb3d8794",
+        "DeltaOwner.ex5": "40f4b5893ab1ac46b0b72d33b44d16278af7125c16734972a07e584bca1c08c2",
+        "DeltaCausal.ex5": "125fff3f723ce84e552f84c21695318cc035ab7528058ed699e40c87fdea1c74",
+        "DeltaLedger.ex5": "aa2e08ce1169c4b96ae66f4893c598fa2e45833b54f3adb7a893070d56aa218c",
+        "DeltaForget.ex5": "ff5da9c8eb477e89b4602fd1510105924aa7b2278dd1721808f63c318c876142"
+      },
+      "accounts_dat": 0,
+      "charts": 0,
+      "algo_checked": false
+    },
+    "ND04": {
+      "pid": 10636,
+      "created_unix": 1798903090.6621447,
+      "termination_observed_unix": 1798903200.1617432,
+      "exit": 0,
+      "services": [
+        "DeltaGreen"
+      ],
+      "raw_native": "f179bd833e3af9f55f4d81e29daf7229316767630dbed8fc479372460f18be2e",
+      "raw_terminal": "42f0a2d83629c8fd51025432a1e1a59fdd1bf64dea25ad3d12698b1fa81748aa",
+      "hashes": {
+        "terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+        "TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+        "TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+        "JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+        "DeltaGreen.ex5": "9f24b139cbd3879d60952f8dabd76e56cd836e86b882367de7eb7f37db59f921"
+      },
+      "accounts_dat": 0,
+      "charts": 0,
+      "algo_checked": false
+    }
+  },
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01"
+}

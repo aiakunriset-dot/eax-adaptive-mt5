@@ -1,0 +1,237 @@
+--- a/AR02Red.mq5
++++ b/AR02Logic.mqh
+@@ -1,3 +0,0 @@
+-#property strict
+-#property service
+-#define TAG "AR02Red|"
+@@ -9 +6 @@
+-const datetime cutoff=D'2026.12.16 10:16:00';
++datetime cutoff=D'2026.12.16 10:16:00';
+@@ -37 +34,18 @@
+-int AcquireSynthetic(){return ++nextHandle;}
++enum Fault { OK_DATA, INIT_FAIL, NOT_READY, SHORT_COPY, WRONG_BAR, BAD_MARKER };
++Fault injected=OK_DATA;
++int badIndex=-1,aliasHandle[3]={-1,-1,-1};
++int AcquireSynthetic(int i)
++{
++   if(i==badIndex && injected==INIT_FAIL)return INVALID_HANDLE;
++   return aliasHandle[i]>=0 ? aliasHandle[i] : ++nextHandle;
++}
++bool Ready(int i,ENUM_TIMEFRAMES tf)
++{
++   Fault f=i==badIndex ? injected : OK_DATA;
++   int seconds=PeriodSeconds(tf);
++   datetime expected=(datetime)((long)cutoff/seconds*seconds-seconds);
++   datetime observed=f==WRONG_BAR ? expected-seconds : expected;
++   int calculated=f==NOT_READY ? 0 : 1;
++   int copied=f==SHORT_COPY ? 0 : 1;
++   return calculated>0 && copied==1 && observed==expected && f!=BAD_MARKER;
++}
+@@ -39,3 +53,3 @@
+-
+-bool PeerOwns(int slot,int handle);
+-void Release(int slot,int handle)
++struct Consumed { ENUM_TIMEFRAMES tf; datetime open; };
++bool Owned(int handle);
++void Release(int slot,int handle,bool shared)
+@@ -44 +58 @@
+-   if(MODE!=6&&PeerOwns(slot,handle))
++   if(shared || Owned(handle))
+@@ -63 +77,4 @@
+-   datetime delivered[3];
++   // One Binding per logical slot for this single-symbol fixture instance.
++   Consumed ledger[];
++   bool authorized;
++   datetime baseline[3];
+@@ -66,7 +83,6 @@
+-      slot=id;generation=0;bound=false;
+-      for(int i=0;i<3;i++){handles[i]=INVALID_HANDLE;delivered[i]=0;}
+-   }
+-   void Drop()
+-   {
+-      bound=false;
+-      identity="";
++      slot=id;generation=0;bound=false;authorized=false;
++      ArrayFree(ledger);
++      for(int i=0;i<3;i++){handles[i]=INVALID_HANDLE;baseline[i]=0;}
++   }
++   void Retire(int &batch[])
++   {
+@@ -75,2 +91,5 @@
+-         int handle=handles[i];handles[i]=INVALID_HANDLE;delivered[i]=0;
+-         if(handle!=INVALID_HANDLE)Release(slot,handle);
++         int h=batch[i];batch[i]=INVALID_HANDLE;
++         if(h==INVALID_HANDLE)continue;
++         bool shared=false;
++         for(int j=i+1;j<3;j++)if(batch[j]==h)shared=true;
++         Release(slot,h,shared);
+@@ -77,0 +97,5 @@
++   }
++   void Drop()
++   {
++      authorized=false;bound=false;identity="";
++      Retire(handles);
+@@ -83 +107,2 @@
+-      if(MODE!=1&&!valid)return false;
++      authorized=false;
++      if(!valid)return false;
+@@ -88,4 +113 @@
+-      if(bound&&identity==key&&fault<0)return true;
+-      generation++;
+-      Drop();
+-      if(!valid)return false;
++      if(bound&&identity==key&&fault<0){authorized=true;return true;}
+@@ -96 +118,3 @@
+-         if(i!=fault)
++         if(i!=fault)pending[i]=AcquireSynthetic(i);
++         if(pending[i]!=INVALID_HANDLE)created++;
++         if(pending[i]==INVALID_HANDLE || !Ready(i,requested[i]))
+@@ -98,6 +122,2 @@
+-            pending[i]=AcquireSynthetic();
+-         }
+-         if(pending[i]==INVALID_HANDLE)
+-         {
+-            for(int j=0;j<i;j++)Release(slot,pending[j]);
+-            PrintFormat(TAG+"ABORT slot=%d g=%d failed_tf=%d",slot,generation,i);
++            Retire(pending);
++            PrintFormat(TAG+"ABORT slot=%d g=%d tf_index=%d fault=%d",slot,generation,i,injected);
+@@ -106,2 +125,0 @@
+-         created++;
+-         PrintFormat(TAG+"HANDLE slot=%d provider=%d g=%d tf=%d id=%d",slot,next,generation,(int)requested[i],pending[i]);
+@@ -109,2 +127,11 @@
+-      for(int i=0;i<3;i++){handles[i]=pending[i];frames[i]=requested[i];}
+-      provider=next;identity=key;rms=next_rms;bound=true;
++      int old[3];
++      for(int i=0;i<3;i++)
++      {
++         old[i]=handles[i];handles[i]=pending[i];frames[i]=requested[i];
++         int sec=PeriodSeconds(frames[i]);
++         baseline[i]=(datetime)((long)cutoff/sec*sec-sec);
++      }
++      generation++;
++      if(MUTANT==3)ArrayFree(ledger);
++      provider=next;identity=key;rms=next_rms;bound=true;authorized=true;
++      Retire(old);
+@@ -116 +143 @@
+-         ||s.tf!=frames[s.index]||s.identity!=identity||s.open<=0
++         ||s.tf!=frames[s.index]||(MUTANT!=1&&s.identity!=identity)||s.open<=0
+@@ -120 +147 @@
+-      return (MODE==3||s.generation==generation)
++      return (MUTANT==2||s.generation==generation)
+@@ -125,2 +152,6 @@
+-      if(!fresh||!Accept(s)||s.direction==0||(MODE!=4&&delivered[s.index]==s.open))return false;
+-      delivered[s.index]=s.open;
++      if(!authorized||!fresh||!Accept(s)||s.direction==0)return false;
++      int n=ArraySize(ledger);
++      for(int i=0;i<n;i++)
++         if(ledger[i].tf==s.tf&&ledger[i].open==s.open)return false;
++      if(ArrayResize(ledger,n+1)!=n+1)return false;
++      ledger[n].tf=s.tf;ledger[n].open=s.open;
+@@ -128,0 +160,5 @@
++   // Consumer tests call Deliver directly to isolate duplicate suppression.
++   bool Entry(const Sample &s,bool fresh)
++   {
++      return Accept(s)&&s.open>baseline[s.index]&&Deliver(s,fresh);
++   }
+@@ -132 +168 @@
+-bool PeerOwns(int slot,int handle)
++bool Owned(int handle)
+@@ -135 +171 @@
+-      if((slot!=e.slot&&e.handles[i]==handle)||(slot!=peer.slot&&peer.handles[i]==handle))return true;
++      if(e.handles[i]==handle||peer.handles[i]==handle)return true;
+@@ -146 +182 @@
+-void EventFor(Binding &binding,Sample &out)
++void EventFor(Binding &binding,Sample &out,int index=0)
+@@ -149,2 +185,2 @@
+-   out.index=0;
+-   out.tf=binding.frames[0];
++   out.index=index;
++   out.tf=binding.frames[index];
+@@ -153,2 +189,3 @@
+-   out.close=cutoff;
+-   out.open=cutoff-PeriodSeconds(out.tf);
++   int sec=PeriodSeconds(out.tf);
++   out.close=(datetime)((long)cutoff/sec*sec);
++   out.open=out.close-sec;
+@@ -159,0 +197,70 @@
++void Regression(const Sample &prior,const Sample &stale)
++{
++   Sample wrong;
++   EventFor(peer,wrong,2);
++   wrong.identity+=":wrong";
++   Check("identity_only",!peer.Deliver(wrong,true));
++   Check("generation_only",!peer.Deliver(stale,true));
++   int g=e.generation,h=e.handles[0];
++   Check("static_period",!e.Configure(JACK,1,81,PERIOD_M15)&&e.Accept(prior));
++   Check("static_duplicate_tf",!e.Configure(JACK,20,81,PERIOD_M5)&&e.Accept(prior));
++   Sample now;
++   EventFor(peer,now);
++   for(int f=INIT_FAIL;f<=BAD_MARKER;f++)
++      for(int i=0;i<3;i++)
++      {
++         injected=(Fault)f;badIndex=i;
++         int start=created-released;
++         bool changed=e.Configure(JACK,20,81,PERIOD_M15);
++         Check(StringFormat("abort_%d_tf%d",f,i),!changed&&e.generation==g&&e.handles[0]==h
++            &&e.Accept(prior)&&!e.Deliver(prior,true)&&peer.Accept(now)&&created-released==start);
++      }
++   injected=OK_DATA;badIndex=-1;
++   int k=kept;
++   aliasHandle[0]=h;aliasHandle[1]=peer.handles[1];
++   Check("abort_alias",!e.Configure(JACK,20,81,PERIOD_M15,2)&&kept==k+2&&e.Accept(prior)&&peer.Accept(now));
++   aliasHandle[0]=nextHandle+1;aliasHandle[1]=nextHandle+1;
++   nextHandle++;
++   k=kept;
++   int a=acks;
++   Check("abort_candidate_alias",!e.Configure(JACK,20,81,PERIOD_M15,2)&&kept==k+1&&acks==a+1);
++   ArrayInitialize(aliasHandle,-1);
++   Check("reconfirm",e.Configure(MACD,20,81,PERIOD_M15)&&e.generation==g&&e.handles[0]==h);
++   Sample bad=prior;
++   bad.direction=-1;
++   Check("invalid",!e.Deliver(bad,true));
++   bad.direction=0;bad.a=0.0;
++   Check("none",e.Accept(bad)&&!e.Deliver(bad,true));
++   Check("stale_freshness",!e.Deliver(prior,false));
++   Check("independent_slot",ArraySize(e.ledger)==0&&e.Deliver(prior,true));
++   Sample five;
++   cutoff+=240; // M5 closes four minutes after M1 at this same open
++   EventFor(e,five,1);
++   Check("independent_tf",five.open==prior.open&&e.Deliver(five,true)&&!e.Deliver(five,true));
++   cutoff-=240;
++   aliasHandle[0]=h;aliasHandle[1]=peer.handles[1];aliasHandle[2]=e.handles[2];
++   k=kept;
++   Check("commit_alias",e.Configure(JACK,20,81,PERIOD_M15)&&e.generation==g+1&&kept==k+2
++      &&!e.Accept(prior)&&peer.Accept(now));
++   ArrayInitialize(aliasHandle,-1);
++   Sample opposite;
++   EventFor(e,opposite);
++   opposite.direction=-1;opposite.a=-1;opposite.b=-1;
++   Check("provider_direction_replay",e.Accept(opposite)&&!e.Deliver(opposite,true));
++   k=kept;
++   Check("typed_change",e.Configure(JACK,20.5,81,PERIOD_M15)&&e.generation==g+2
++      &&!e.Accept(opposite)&&kept==k+1&&peer.Accept(now));
++   Sample first;
++   EventFor(e,first);
++   Check("commit_baseline",!e.Entry(first,true));
++   cutoff+=60;
++   Sample next;
++   EventFor(e,next);
++   Check("new_bar_once",e.Entry(next,true)&&!e.Entry(next,true));
++   Check("old_causal_replay",!e.Deliver(first,true));
++   cutoff-=60; // isolate ledger rejection even if the old event is again causal
++   Check("old_consumed_key",e.Accept(first)&&!e.Deliver(first,true));
++   e.Drop();
++   Check("drop_peer",!e.Accept(first)&&peer.Accept(now));
++}
++
+@@ -162 +269 @@
+-   Print(TAG+"BEGIN synthetic lifecycle RED");
++   Print(TAG+"BEGIN synthetic lifecycle GREEN");
+@@ -177,0 +285,5 @@
++   Check("failed_request_blocked",!e.Deliver(prior,true));
++   Check("noop_restore",e.Configure(MACD,20.0,81,PERIOD_M15)&&e.generation==oldGen);
++   Check("baseline",!e.Entry(prior,true)&&ArraySize(e.ledger)==0);
++   Sample stale;
++   EventFor(peer,stale,1);
+@@ -193,0 +306 @@
++   Regression(prior,stale);

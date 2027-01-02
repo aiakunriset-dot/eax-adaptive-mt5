@@ -1,0 +1,354 @@
+{
+  "schema_version": "eax-ar02-native-synth-subject-provenance-v1",
+  "task_id": "EAX-AR02-NATIVE-SYNTH-SUBJECT-01",
+  "writer": "Antigravity (temporary sole subject writer while Codex quota-paused; D01 preserved)",
+  "independent_auditor_required": "Claude (AG is sequential operator of frozen oracle and subject, not independent final auditor)",
+  "owner_authorization": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/14#issuecomment-8307428651",
+  "architecture_desk_mandate": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/14#issuecomment-8307406230",
+  "native_proof_scope": "https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/14#issuecomment-8305643983",
+  "canonical_main_commit": "aac2856e5a58d298e43b1045c10fdd3bcccfe8aa",
+  "pr14_entry_commit": "633922ad50fe4fe28fb362f5adfe31420f953efc",
+  "pr15_immutable_oracle_commit": "a561d25bb12d735901325f83c2b282ac1b0b3810",
+  "upstream_pinned_sha256": {
+    "fixture.json": "4e067d780bc14cddac1e34af337895597aa259ed30fc07fe0cb73648d78b116a",
+    "Manufactured.mqh": "9bc779cdca2cf35239615f0de02587c78116a2c4ce35367504240d19ba6a93b5",
+    "staging.json": "8c8489448cc73e3b0e0da90967ce85086830f3838f97e395f3b3de3178687613",
+    "oracle_seal_payload": "471171ca799a67d50e3796b44d737dbc45892df9909675c0f1e1e050b1d56264",
+    "comparator.json": "23a1dc8f743c3f147ccf749f3478ac9ac0c3f152aeaa603fd08725834f19584c",
+    "oracle_rows.json": "d07c0a3f29cd653a44b9b9a4880eb3be222ca60cfb96c16c6e16e210795280e5"
+  },
+  "kernel_source_sha256": "cc1aff5115a38b6d825f31a7662e6fa1f73d42d6f30944e0e5d94e3353498572",
+  "red_to_green_diff_sha256": "554c89d173670d446f0280766920e5be15f4b845e89b38d1b63610627ee817c9",
+  "compiler_sha256": "197dc3a0bf13409832efc229530c9d834e8259c75ea31adbdf989901fb704b01",
+  "compiled_services": {
+    "AR02SubjectRed": {
+      "result_line": "Result: 0 errors, 0 warnings, 3260 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 46310,
+      "raw_log_sha256": "b470eb566886626ac6e0cb47ab14fe1e96579ae31b760c72f83964189ebab81b",
+      "redacted_log_sha256": "0f4718bf58e6490b73ed436e564f7e4dd3d4e1a60c585473d116b72683130b3f",
+      "source_sha256": "fb3233bf781721fcc02a0d1a9a22a1d30e96ff6343cfa829e2a14faa9c46d118",
+      "ex5_sha256": "410822b05aa3789eadccbf67dc076bdb688cbdbfef52cd526e6a31957727af2d"
+    },
+    "AR02SubMutCommit": {
+      "result_line": "Result: 0 errors, 0 warnings, 3209 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 43902,
+      "raw_log_sha256": "9fa59f945d0199bf285c61ea7390d01b5e70c20c3e0ad83da3c5ccc9d290527b",
+      "redacted_log_sha256": "28f74a53e9752c17772f9ed444fab552509e606a6f681429450fec1b633da1b2",
+      "source_sha256": "c09a037ef94707ddf9031643ae989ce13a0dbf15080b8e343621881285859ab7",
+      "ex5_sha256": "643c0854c5d225ec5ea0fd3c7df2087604ac93cb9ad54fdea16fc021bd9b212d"
+    },
+    "AR02SubMutOwner": {
+      "result_line": "Result: 0 errors, 0 warnings, 3043 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 42144,
+      "raw_log_sha256": "4f75ee6408e174014c4e57dcc14f77d9e011712739f04671d1b5412887acbf67",
+      "redacted_log_sha256": "3352717bb789b49cdaae18cabd9a9e7d9796216d6636fc55b410f392ef4beeb9",
+      "source_sha256": "e55c64dfc4ca0d55c40e1064c0cabeef022edfc78097d94d30be86634bff659a",
+      "ex5_sha256": "188341d15fd5d256ab1defed61a73f9038df0002e03c8f6c39d40a69eacd8f82"
+    },
+    "AR02SubMutBaseline": {
+      "result_line": "Result: 0 errors, 0 warnings, 5130 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 42768,
+      "raw_log_sha256": "1e1d6d804dc619e24058f8b64bee945e2092913b08b00d79771959f0e1362692",
+      "redacted_log_sha256": "2f57df40866339baa3e9d94a68ff86e619270fc0f3c8288d1ca4560be39290d3",
+      "source_sha256": "0cc560c552c4356849118129210dd9ae9ee5a508665882caed8153c043f0468f",
+      "ex5_sha256": "959fedf2f9e703c2f1cee54ae800096e111157662f90325af84ba5f3f6cc8538"
+    },
+    "AR02SubMutAuth": {
+      "result_line": "Result: 0 errors, 0 warnings, 3154 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 43038,
+      "raw_log_sha256": "32048bd930ae367441bd75ac2859ab93076a937ad90b93dc6b93f99d1ae2cdf8",
+      "redacted_log_sha256": "d9b556153334961a7006537b8af64f4a6285b8fa5dbbacfc3adddf411369cbf9",
+      "source_sha256": "5b5d1906e0f7400102771f7a55c34295f52f8a0f3a006541551527c221ebc888",
+      "ex5_sha256": "7674ccb88f853f46c5ccfb6cc383b7a7f17432527e16051459a030df1c9e7feb"
+    },
+    "AR02SubjectGreen": {
+      "result_line": "Result: 0 errors, 0 warnings, 3373 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 48492,
+      "raw_log_sha256": "8a483cd1e56c74221319d9bcf5b2b1e29965d918fa39dcf65a63720d7316cedf",
+      "redacted_log_sha256": "7c0ef5dfb901ad7a2757fe1b56ab65f5ab20a3bf72a6d3c0e5226a7d88e1a07f",
+      "source_sha256": "cad9cd85e31ec423a3159e723b94ef0c37dd55e6af2744ad1dd7c8de1052caf1",
+      "ex5_sha256": "80fe7d111f1b4c426ec849490cb3ff18516ccfdc47ecca0391b4481d911b417f"
+    },
+    "AR02SubMutReconfirm": {
+      "result_line": "Result: 0 errors, 0 warnings, 5767 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 42842,
+      "raw_log_sha256": "febe43d344f2248518bb9c6f1c212daeac748295a49644aac5fae2df2349d4a1",
+      "redacted_log_sha256": "6dfb5c72f7cc8e37d30291db5956bd112165e42723866507984842ddf0de2f39",
+      "source_sha256": "ffb3fe3ae892034dc98769a36dda9dff3caf2f3f50c5ec4ab580b6374c5b0207",
+      "ex5_sha256": "02b3231ada3b8c6962124e78128c76f447725a779d428177add7a6e19ea5c3d7"
+    },
+    "AR02SubMutReadiness": {
+      "result_line": "Result: 0 errors, 0 warnings, 3083 ms elapsed, cpu='X64 Regular'",
+      "exit_code": 1,
+      "ex5_bytes": 42734,
+      "raw_log_sha256": "73aa119d1f0d540adcf6925324338899cf322a53918784b081ddcc064ecca055",
+      "redacted_log_sha256": "58b5b8bad3b852ac81282f09310e45a37846182cb578d987237659fe5ba312cb",
+      "source_sha256": "b4c35d24d80c16c56c47ffa8bafbaf75bb8670843df1d1d211fb69cfe6e41317",
+      "ex5_sha256": "f66f4086c195eb300ad01c0630aa48fa61308de75d4dc43490cd93733f50085b"
+    }
+  },
+  "immutable_binaries_verified_pre_and_post": {
+    "redistributed_in_git": false,
+    "terminal64.exe": {
+      "bytes": 121120528,
+      "sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+      "nss0_pre_and_post_match": true
+    },
+    "TPV_PinProviderA.ex5": {
+      "bytes": 8448,
+      "sha256": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+      "readonly": true,
+      "orig_and_nss0_pre_and_post_match": true
+    },
+    "TPV_PinProviderB.ex5": {
+      "bytes": 8324,
+      "sha256": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+      "readonly": true,
+      "orig_and_nss0_pre_and_post_match": true
+    },
+    "JackJill(bar)_MTF.ex5": {
+      "bytes": 43802,
+      "sha256": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "readonly": true,
+      "orig_and_nss0_pre_and_post_match": true
+    }
+  },
+  "nsreject01_pre_dispatch_negative_control": {
+    "path_digest": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+    "actual_bytes": 8324,
+    "actual_sha256": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+    "terminal_exists": false,
+    "firewall_rule_needed": false,
+    "decision": "REJECTED_BEFORE_DISPATCH",
+    "launched": false
+  },
+  "firewall_and_isolation": {
+    "reparse_points_on_nss0_path": 0,
+    "allow_rules_matching_terminal64": 0,
+    "pre_outbound_block_count": 3,
+    "temp_rule_prefix": "EAX_TMP_AR02_SUBJECT_NSS0_",
+    "temp_rules_created": [
+      "EAX_TMP_AR02_SUBJECT_NSS0_OUT",
+      "EAX_TMP_AR02_SUBJECT_NSS0_IN",
+      "EAX_TMP_AR02_SUBJECT_NSS0_LOOP_TCP",
+      "EAX_TMP_AR02_SUBJECT_NSS0_LOOP_UDP"
+    ],
+    "active_store_temp_rule_count_during_run": 4,
+    "wfp_total_filters_for_nss0": 36,
+    "wfp_block_filters_connect_and_recv_accept": 24,
+    "wfp_standard_bind_listen_permits_for_inbound_block": 12,
+    "wfp_layers": [
+      "FWPM_LAYER_ALE_AUTH_CONNECT_V4",
+      "FWPM_LAYER_ALE_AUTH_CONNECT_V6",
+      "FWPM_LAYER_ALE_AUTH_LISTEN_V4",
+      "FWPM_LAYER_ALE_AUTH_LISTEN_V6",
+      "FWPM_LAYER_ALE_AUTH_RECV_ACCEPT_V4",
+      "FWPM_LAYER_ALE_AUTH_RECV_ACCEPT_V6",
+      "FWPM_LAYER_ALE_RESOURCE_ASSIGNMENT_V4",
+      "FWPM_LAYER_ALE_RESOURCE_ASSIGNMENT_V6"
+    ],
+    "wfp_kernel_app_id_suffix": "\\disposable-mt5-fixture\\nss0\\terminal64.exe",
+    "shgetfolderpathw_redirected_to_nss0_profile": true,
+    "windows_global_wfp_event_auditing_5152_5157": "No Auditing (left unchanged per no-global-policy-change rule)",
+    "total_live_tcp_polls_across_4_sessions": 479,
+    "total_remote_established_tcp_observed": 0,
+    "total_child_processes_observed": 0,
+    "fixture_processes_alive_before_rule_removal": 0,
+    "post_temp_rule_count": 0,
+    "post_outbound_block_count": 3,
+    "codex_rules_preserved": [
+      "codex_sandbox_offline_block_loopback_udp [{F2D86FE4-9974-46D3-95AD-F5C04F12EB85}]",
+      "codex_sandbox_offline_block_loopback_tcp [{7F46EBDB-7017-4B5B-BE32-C44B8F25A068}]",
+      "codex_sandbox_offline_block_outbound [{D2774828-A230-409A-95F9-70EE1D1FC4D7}]"
+    ],
+    "profiles_unchanged": {
+      "Domain": {
+        "enabled": true,
+        "default_inbound": "NotConfigured",
+        "default_outbound": "NotConfigured"
+      },
+      "Private": {
+        "enabled": true,
+        "default_inbound": "NotConfigured",
+        "default_outbound": "NotConfigured"
+      },
+      "Public": {
+        "enabled": true,
+        "default_inbound": "NotConfigured",
+        "default_outbound": "NotConfigured"
+      }
+    }
+  },
+  "sessions": {
+    "RED": {
+      "file_prefix": "red",
+      "pid": 9756,
+      "tcp_samples": 47,
+      "services": [
+        "AR02SubjectRed"
+      ],
+      "allow_algo_trading": false,
+      "child_processes_observed": 0,
+      "remote_established_tcp_observed": 0,
+      "max_udp_endpoints_observed": 0,
+      "service_instances_after_cleanup": 0,
+      "process_exit_code": 0,
+      "accounts_dat_count": 0,
+      "chr_files_count": 0,
+      "synthetic_store_files": [
+        "bases/Custom/history/EAX_SYN_AR02_70102/2001.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/2027.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M1.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M15.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M5.hc"
+      ],
+      "custom_indicator_loads": 67,
+      "custom_indicator_removals": 67,
+      "custom_indicator_names_loaded": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ],
+      "raw_mql_log_bytes": 119240,
+      "raw_mql_log_sha256": "1a7b2a3f1eeea4a1450e9335060197cda33eda34397ae6a7e48c585c8d8b2525",
+      "raw_terminal_log_bytes": 30000,
+      "raw_terminal_log_sha256": "b532f2e3ea195402aecdf2baef28a99216f2748e95d8ed66f6a5bb7927507e92",
+      "normalized_native_file": "red.native.txt",
+      "normalized_native_sha256": "6de989061ebb3b02c55c438f966c876e7584207fd6446af458c866f4f0f1fe14",
+      "normalized_terminal_file": "red.terminal.txt",
+      "normalized_terminal_sha256": "2da7de2667f15f3f9d824c0afb779e575a68a4d82d5ccf78ea08f71c913b6550"
+    },
+    "GREEN": {
+      "file_prefix": "green",
+      "pid": 9952,
+      "tcp_samples": 57,
+      "services": [
+        "AR02SubjectGreen"
+      ],
+      "allow_algo_trading": false,
+      "child_processes_observed": 0,
+      "remote_established_tcp_observed": 0,
+      "max_udp_endpoints_observed": 0,
+      "service_instances_after_cleanup": 0,
+      "process_exit_code": 0,
+      "accounts_dat_count": 0,
+      "chr_files_count": 0,
+      "synthetic_store_files": [
+        "bases/Custom/history/EAX_SYN_AR02_70102/2001.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/2027.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M1.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M15.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M5.hc"
+      ],
+      "custom_indicator_loads": 67,
+      "custom_indicator_removals": 67,
+      "custom_indicator_names_loaded": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ],
+      "raw_mql_log_bytes": 123430,
+      "raw_mql_log_sha256": "0bb0e608ecc9a41674662afc1f44aabb919d121bec79e836522dd694ec79fdba",
+      "raw_terminal_log_bytes": 29602,
+      "raw_terminal_log_sha256": "55e3659a79c5b00d97e5b974d45bfbd7be05b1278b0c6724300e8133048c37cb",
+      "normalized_native_file": "green.native.txt",
+      "normalized_native_sha256": "50b4f6722ad59835457951fcec73f18ae403c71d5d03ff47296d906084ca5a39",
+      "normalized_terminal_file": "green.terminal.txt",
+      "normalized_terminal_sha256": "6248ddf12f46f1fa15555ec2c1979c9d475c0e234f4271097d13ba7dcf58ae76"
+    },
+    "MUTANTS": {
+      "file_prefix": "mutants",
+      "pid": 11132,
+      "tcp_samples": 315,
+      "services": [
+        "AR02SubMutBaseline",
+        "AR02SubMutReconfirm",
+        "AR02SubMutAuth",
+        "AR02SubMutReadiness",
+        "AR02SubMutCommit",
+        "AR02SubMutOwner"
+      ],
+      "allow_algo_trading": false,
+      "child_processes_observed": 0,
+      "remote_established_tcp_observed": 0,
+      "max_udp_endpoints_observed": 0,
+      "service_instances_after_cleanup": 0,
+      "process_exit_code": 0,
+      "accounts_dat_count": 0,
+      "chr_files_count": 0,
+      "synthetic_store_files": [
+        "bases/Custom/history/EAX_SYN_AR02_70102/2001.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/2027.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M1.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M15.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M5.hc"
+      ],
+      "custom_indicator_loads": 205,
+      "custom_indicator_removals": 205,
+      "custom_indicator_names_loaded": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ],
+      "raw_mql_log_bytes": 371468,
+      "raw_mql_log_sha256": "71e8cd327342f74f3a901053270fc185067b25d711c38dbaa0a6b083f1ed7c70",
+      "raw_terminal_log_bytes": 88326,
+      "raw_terminal_log_sha256": "b694ed0569e3a80b6b9328dbd7b61b6e72ece646822f512facba2477dffc52ba",
+      "normalized_native_file": "mutants.native.txt",
+      "normalized_native_sha256": "3741e76a52e7af30d70cc9e16a241a88f47c5753a8157b81c40845239d68c75c",
+      "normalized_terminal_file": "mutants.terminal.txt",
+      "normalized_terminal_sha256": "954f47380ae65c15b32c9a384861152746a43b0d97cb4c95ad7168ff5ae94adb"
+    },
+    "RESTORED_GREEN": {
+      "file_prefix": "restored_green",
+      "pid": 10248,
+      "tcp_samples": 60,
+      "services": [
+        "AR02SubjectGreen"
+      ],
+      "allow_algo_trading": false,
+      "child_processes_observed": 0,
+      "remote_established_tcp_observed": 0,
+      "max_udp_endpoints_observed": 0,
+      "service_instances_after_cleanup": 0,
+      "process_exit_code": 0,
+      "accounts_dat_count": 0,
+      "chr_files_count": 0,
+      "synthetic_store_files": [
+        "bases/Custom/history/EAX_SYN_AR02_70102/2001.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/2027.hcc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M1.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M15.hc",
+        "bases/Custom/history/EAX_SYN_AR02_70102/cache/M5.hc"
+      ],
+      "custom_indicator_loads": 67,
+      "custom_indicator_removals": 67,
+      "custom_indicator_names_loaded": [
+        "JackJill(bar)_MTF",
+        "TPV_PinProviderA",
+        "TPV_PinProviderB"
+      ],
+      "raw_mql_log_bytes": 123430,
+      "raw_mql_log_sha256": "cecb914a43e272f3920d2404bc74b0c83f50bb92601c2b294366eed1459b7532",
+      "raw_terminal_log_bytes": 29602,
+      "raw_terminal_log_sha256": "80d7a16f760644eea25d5c91f1b00346fcbbda47398c0f9fed4158e7203568dc",
+      "normalized_native_file": "restored_green.native.txt",
+      "normalized_native_sha256": "0ffbd0b3e83a80680890a7ff1c3a18c28215e0b18d7ee43f1740172792efa1f3",
+      "normalized_terminal_file": "restored_green.terminal.txt",
+      "normalized_terminal_sha256": "df2b01852caa86f81de168bac151662d6f7e8a5c5fa07175e1f735ed979acb3a"
+    }
+  },
+  "non_verified_and_scope_limits": {
+    "custom_ex5_oninit_rejection": "NOT VERIFIED (genuine built-in iMACD fast=0 init rejection verified err=4002; no unpinned fault EX5 executed)",
+    "physical_mt5_memory_reclamation": "NOT CLAIMED (logical owner counts and service IndicatorRelease acknowledgement tracked separately)",
+    "full_afterprime_fd01_b_and_tester_parity": "BLOCKED / NOT VERIFIED (manufactured synthetic custom symbol EAX_SYN_AR02_70102 only)",
+    "independent_operator_separation": "Antigravity sequentially operated frozen oracle (PR #15) and subject (PR #14); Claude independent audit required before acceptance"
+  }
+}

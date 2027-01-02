@@ -1,0 +1,491 @@
+{
+  "subject": "48e520b3e6f6bcd0aa8cbc6ad6d4f50ea3890599",
+  "fixture": "633922ad50fe4fe28fb362f5adfe31420f953efc",
+  "oracle": "a561d25bb12d735901325f83c2b282ac1b0b3810",
+  "python": "3.14.11",
+  "archive": {
+    "zip_sha256": "371d2ff3153c43551bf9ef33c54046029099880d9e4f20796c464ae4905851e5",
+    "size": 140359,
+    "raw_checksums": 53,
+    "git_blob_matches": {
+      "fixture": 5,
+      "subject": 32,
+      "oracle": 12,
+      "journal": 1
+    }
+  },
+  "provenance": {
+    "seal": "471171ca799a67d50e3796b44d737dbc45892df9909675c0f1e1e050b1d56264",
+    "red": "fb3233bf781721fcc02a0d1a9a22a1d30e96ff6343cfa829e2a14faa9c46d118",
+    "kernel": "cc1aff5115a38b6d825f31a7662e6fa1f73d42d6f30944e0e5d94e3353498572",
+    "diff": "554c89d173670d446f0280766920e5be15f4b845e89b38d1b63610627ee817c9",
+    "clean_compile_logs": 8,
+    "recorded_compiler_exit_codes": [
+      1
+    ]
+  },
+  "offline": {
+    "commands": {
+      "audit_offline.py": {
+        "exit": 0,
+        "stdout_sha256": "74ea9317826c07bf52876a26368166e6bd2ea074c68442f6839530d31644c35e",
+        "stdout_lf_sha256": "f6f272025a2e3fec4045f70275a63dc8173b609ac127946e3842dcdbc7829af4"
+      },
+      "oracle/verify_oracle.py": {
+        "exit": 0,
+        "stdout_sha256": "8fe732da6aae58dc087bb156a57998b63cd138e121e17aa99d952690c820b36f",
+        "stdout_lf_sha256": "eafd0047eb598edd1fa586edb330ff848703ba9cbce6d0c354ab821ca747a2db"
+      },
+      "subject/verify_subject.py": {
+        "exit": 0,
+        "stdout_sha256": "6ab5d3641c0ceba1d7bcb7e0b47909890aaa9f926522edbaed07110141a3c1b8",
+        "stdout_lf_sha256": "a868775edce4f0079f89a4b57ecfdfa039b7b264d2c464d7e17da4bd8e57ed4d"
+      }
+    },
+    "wrapper": {
+      "bundle_checksums_verified": 53,
+      "oracle_status": "SEALED",
+      "oracle_rows": 180,
+      "oracle_negatives": 10,
+      "subject_status": "VERIFIED_WITHIN_SYNTHETIC_SCOPE_PENDING_CLAUDE_INDEPENDENT_AUDIT",
+      "subject_green_oracle_match": 90,
+      "subject_restored_green_oracle_match": 90,
+      "subject_f06_negatives": 10,
+      "full_afterprime_B3_B4": "BLOCKED"
+    },
+    "both_verification_json_equal": true
+  },
+  "sessions": {
+    "RED": {
+      "start": "20:14:30.076",
+      "end": "20:14:38.197",
+      "rows": 90,
+      "checks": 26,
+      "failed": [
+        "F01_pre_baseline_rejected",
+        "F01_equal_baseline_rejected",
+        "F01_restart_reinit_baseline",
+        "F02_reconfirm_unready_blocks",
+        "F05_ledger_capacity_fail_closed"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 19
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      }
+    },
+    "GREEN": {
+      "start": "20:27:45.682",
+      "end": "20:27:53.700",
+      "rows": 90,
+      "checks": 26,
+      "failed": [],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      }
+    },
+    "AR02SubMutBaseline": {
+      "start": "20:29:01.982",
+      "end": "20:29:06.624",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F01_pre_baseline_rejected",
+        "F01_equal_baseline_rejected",
+        "F01_restart_reinit_baseline"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "AR02SubMutReconfirm": {
+      "start": "20:30:02.100",
+      "end": "20:30:06.831",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_reconfirm_unready_blocks"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 19
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "AR02SubMutAuth": {
+      "start": "20:31:02.872",
+      "end": "20:31:07.701",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F04_invalid_static_denies_fresh"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 61,
+          "COMMIT": 8,
+          "KEEP": 15,
+          "RELEASE": 46,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 37,
+        "issues": {}
+      }
+    },
+    "AR02SubMutReadiness": {
+      "start": "20:32:05.075",
+      "end": "20:32:07.378",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_unready_blocks",
+        "F02_reconfirm_reprobe_restores",
+        "F03_genuine_wrong_marker",
+        "F03_injected_fault_matrix"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 43,
+          "COMMIT": 12,
+          "KEEP": 21,
+          "RELEASE": 22,
+          "ABORT": 4
+        },
+        "aliases": 21,
+        "numeric_reuses": 13,
+        "issues": {}
+      }
+    },
+    "AR02SubMutCommit": {
+      "start": "20:33:06.200",
+      "end": "20:33:07.955",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F03_injected_fault_matrix",
+        "F04_commit_barrier_atomic",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 40,
+          "COMMIT": 10,
+          "KEEP": 23,
+          "RELEASE": 17,
+          "ABORT": 20
+        },
+        "aliases": 23,
+        "numeric_reuses": 9,
+        "issues": {
+          "unexplained abort prefix": {
+            "count": 13,
+            "first": [
+              39,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "retire_old": {
+            "count": 2,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "owners": {
+            "count": 5,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "last owner": {
+            "count": 3,
+            "first": [
+              120,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=13 owners=0 ack=1 reason=retire_old"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 1,
+            "first": [
+              125,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=5 handle=13 owners=1 reason=new_cand"
+            ]
+          }
+        }
+      }
+    },
+    "AR02SubMutOwner": {
+      "start": "20:34:07.018",
+      "end": "20:34:11.953",
+      "rows": 0,
+      "checks": 25,
+      "failed": [
+        "F02_failed_replace_preserves",
+        "F02_reconfirm_reprobe_restores",
+        "F03_injected_fault_matrix",
+        "F04_invalid_static_denies_fresh",
+        "F05_ownership_peer_reads",
+        "F05_typed_change_j20_to_j205",
+        "F05_ledger_aba_no_renew",
+        "F05_ledger_dir_change_no_renew",
+        "F05_ledger_slot_tf_independent",
+        "F05_ledger_capacity_fail_closed",
+        "logical_and_native_balance"
+      ],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=12 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 55,
+          "COMMIT": 5,
+          "RELEASE": 55,
+          "ABORT": 27
+        },
+        "aliases": 9,
+        "numeric_reuses": 43,
+        "issues": {
+          "last owner": {
+            "count": 52,
+            "first": [
+              23,
+              "RELEASE run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 ack=1 reason=drop"
+            ]
+          },
+          "live numeric reuse": {
+            "count": 43,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "owners": {
+            "count": 86,
+            "first": [
+              27,
+              "HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=10 owners=1 reason=new_cand"
+            ]
+          },
+          "unexplained abort prefix": {
+            "count": 5,
+            "first": [
+              51,
+              "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED"
+            ]
+          },
+          "alias": {
+            "count": 3,
+            "first": [
+              221,
+              "HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=3 reason=reuse_cand"
+            ]
+          },
+          "ack": {
+            "count": 9,
+            "first": [
+              222,
+              "RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=10 owners=2 ack=0 reason=abort"
+            ]
+          }
+        }
+      }
+    },
+    "RESTORED_GREEN": {
+      "start": "20:35:33.008",
+      "end": "20:35:41.096",
+      "rows": 90,
+      "checks": 26,
+      "failed": [],
+      "probe": "FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1",
+      "replay": {
+        "events": {
+          "HANDLE": 91,
+          "COMMIT": 18,
+          "RELEASE": 76,
+          "KEEP": 15,
+          "ABORT": 20
+        },
+        "aliases": 15,
+        "numeric_reuses": 67,
+        "issues": {}
+      }
+    }
+  },
+  "green_parser_counterexamples": [
+    {
+      "index_1based": 16,
+      "before": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old",
+      "after": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=99999 owners=0 ack=1 reason=retire_old",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "retire_old"
+    },
+    {
+      "index_1based": 8,
+      "before": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12",
+      "after": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=99999 h1=11 h2=12",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "commit"
+    },
+    {
+      "index_1based": 3,
+      "before": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+      "after": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=9 reason=new_cand",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "owners"
+    },
+    {
+      "index_1based": 214,
+      "before": "KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop",
+      "after": "KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=10 owners=2 reason=drop",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "drop"
+    },
+    {
+      "index_1based": 221,
+      "before": "ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED",
+      "after": "ABORT run=f02 phase=1500 slot=1 gen=99 tf_index=0 fault=2 class=INJECTED",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "abort"
+    },
+    {
+      "index_1based": 3,
+      "before": "HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+      "after": "HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "context"
+    },
+    {
+      "index_1based": 16,
+      "before": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old",
+      "after": "RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=2 handle=10 owners=0 ack=1 reason=retire_old",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "retire_old"
+    },
+    {
+      "index_1based": 8,
+      "before": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12",
+      "after": "COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=4 h0=10 h1=11 h2=12",
+      "original_parser_same_result": true,
+      "replay_first_rejection": "commit"
+    }
+  ],
+  "local": {
+    "matches": 46,
+    "sha256": {
+      "build/AR02SubjectRed.log": "b470eb566886626ac6e0cb47ab14fe1e96579ae31b760c72f83964189ebab81b",
+      "build/AR02SubjectRed.mq5": "fb3233bf781721fcc02a0d1a9a22a1d30e96ff6343cfa829e2a14faa9c46d118",
+      "build/AR02SubjectRed.ex5": "410822b05aa3789eadccbf67dc076bdb688cbdbfef52cd526e6a31957727af2d",
+      "build/AR02SubMutCommit.log": "9fa59f945d0199bf285c61ea7390d01b5e70c20c3e0ad83da3c5ccc9d290527b",
+      "build/AR02SubMutCommit.mq5": "c09a037ef94707ddf9031643ae989ce13a0dbf15080b8e343621881285859ab7",
+      "build/AR02SubMutCommit.ex5": "643c0854c5d225ec5ea0fd3c7df2087604ac93cb9ad54fdea16fc021bd9b212d",
+      "build/AR02SubMutOwner.log": "4f75ee6408e174014c4e57dcc14f77d9e011712739f04671d1b5412887acbf67",
+      "build/AR02SubMutOwner.mq5": "e55c64dfc4ca0d55c40e1064c0cabeef022edfc78097d94d30be86634bff659a",
+      "build/AR02SubMutOwner.ex5": "188341d15fd5d256ab1defed61a73f9038df0002e03c8f6c39d40a69eacd8f82",
+      "build/AR02SubMutBaseline.log": "1e1d6d804dc619e24058f8b64bee945e2092913b08b00d79771959f0e1362692",
+      "build/AR02SubMutBaseline.mq5": "0cc560c552c4356849118129210dd9ae9ee5a508665882caed8153c043f0468f",
+      "build/AR02SubMutBaseline.ex5": "959fedf2f9e703c2f1cee54ae800096e111157662f90325af84ba5f3f6cc8538",
+      "build/AR02SubMutAuth.log": "32048bd930ae367441bd75ac2859ab93076a937ad90b93dc6b93f99d1ae2cdf8",
+      "build/AR02SubMutAuth.mq5": "5b5d1906e0f7400102771f7a55c34295f52f8a0f3a006541551527c221ebc888",
+      "build/AR02SubMutAuth.ex5": "7674ccb88f853f46c5ccfb6cc383b7a7f17432527e16051459a030df1c9e7feb",
+      "build/AR02SubjectGreen.log": "8a483cd1e56c74221319d9bcf5b2b1e29965d918fa39dcf65a63720d7316cedf",
+      "build/AR02SubjectGreen.mq5": "cad9cd85e31ec423a3159e723b94ef0c37dd55e6af2744ad1dd7c8de1052caf1",
+      "build/AR02SubjectGreen.ex5": "80fe7d111f1b4c426ec849490cb3ff18516ccfdc47ecca0391b4481d911b417f",
+      "build/AR02SubMutReconfirm.log": "febe43d344f2248518bb9c6f1c212daeac748295a49644aac5fae2df2349d4a1",
+      "build/AR02SubMutReconfirm.mq5": "ffb3fe3ae892034dc98769a36dda9dff3caf2f3f50c5ec4ab580b6374c5b0207",
+      "build/AR02SubMutReconfirm.ex5": "02b3231ada3b8c6962124e78128c76f447725a779d428177add7a6e19ea5c3d7",
+      "build/AR02SubMutReadiness.log": "73aa119d1f0d540adcf6925324338899cf322a53918784b081ddcc064ecca055",
+      "build/AR02SubMutReadiness.mq5": "b4c35d24d80c16c56c47ffa8bafbaf75bb8670843df1d1d211fb69cfe6e41317",
+      "build/AR02SubMutReadiness.ex5": "f66f4086c195eb300ad01c0630aa48fa61308de75d4dc43490cd93733f50085b",
+      "build/AR02SubjectKernel.mqh": "cc1aff5115a38b6d825f31a7662e6fa1f73d42d6f30944e0e5d94e3353498572",
+      "build/Manufactured.mqh": "9bc779cdca2cf35239615f0de02587c78116a2c4ce35367504240d19ba6a93b5",
+      "NSR1/terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+      "NSR1/AR02Reference.ex5": "4f81dbad8fcb9b94610f2023b7f1bc75c2ee470f2b95800c27b8f4deb44bf68b",
+      "NSR1/TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+      "NSR1/TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+      "NSR1/JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "NSR1/terminal": "795499af0aa2cd3d0aff823d4cc73bd6e0134cf06f1323230d716f3f9a5691d5",
+      "NSR1/mql": "b7a88ddb4d60d9cba8637887295565f7bde820f033e197a3e9504434e5a26b6d",
+      "NSR2/terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+      "NSR2/AR02Reference.ex5": "4f81dbad8fcb9b94610f2023b7f1bc75c2ee470f2b95800c27b8f4deb44bf68b",
+      "NSR2/TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+      "NSR2/TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+      "NSR2/JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "NSR2/terminal": "408997c5aa13be7c82cada5d3e56cbfd527137f154894e77ea4bfcc6900556ed",
+      "NSR2/mql": "dc58adde3f33bc52aa01521dd85a2dbceccf1e2268ab11b119e7d241fde47daf",
+      "NSS0/terminal64.exe": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+      "NSS0/TPV_PinProviderA.ex5": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+      "NSS0/TPV_PinProviderB.ex5": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+      "NSS0/JackJill(bar)_MTF.ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "NSS0/terminal": "80d7a16f760644eea25d5c91f1b00346fcbbda47398c0f9fed4158e7203568dc",
+      "NSS0/mql": "cecb914a43e272f3920d2404bc74b0c83f50bb92601c2b294366eed1459b7532"
+    },
+    "build_mtimes_wib": {
+      "AR02SubjectRed.log": "2027-01-02T20:12:19.961554+07:00",
+      "AR02SubjectRed.mq5": "2027-01-02T20:12:14.497989+07:00",
+      "AR02SubjectRed.ex5": "2027-01-02T20:12:19.958563+07:00",
+      "AR02SubMutCommit.log": "2027-01-02T20:27:16.479514+07:00",
+      "AR02SubMutCommit.mq5": "2027-01-02T20:12:14.516297+07:00",
+      "AR02SubMutCommit.ex5": "2027-01-02T20:27:16.474125+07:00",
+      "AR02SubMutOwner.log": "2027-01-02T20:27:20.624537+07:00",
+      "AR02SubMutOwner.mq5": "2027-01-02T20:12:14.520933+07:00",
+      "AR02SubMutOwner.ex5": "2027-01-02T20:27:20.621526+07:00",
+      "AR02SubMutBaseline.log": "2027-01-02T20:26:55.298018+07:00",
+      "AR02SubMutBaseline.mq5": "2027-01-02T20:12:14.513287+07:00",
+      "AR02SubMutBaseline.ex5": "2027-01-02T20:26:55.295015+07:00",
+      "AR02SubMutAuth.log": "2027-01-02T20:27:07.790657+07:00",
+      "AR02SubMutAuth.mq5": "2027-01-02T20:12:14.506279+07:00",
+      "AR02SubMutAuth.ex5": "2027-01-02T20:27:07.786161+07:00",
+      "AR02SubjectGreen.log": "2027-01-02T20:26:48.079626+07:00",
+      "AR02SubjectGreen.mq5": "2027-01-02T20:12:14.489989+07:00",
+      "AR02SubjectGreen.ex5": "2027-01-02T20:26:48.076614+07:00",
+      "AR02SubMutReconfirm.log": "2027-01-02T20:27:02.688932+07:00",
+      "AR02SubMutReconfirm.mq5": "2027-01-02T20:12:14.527485+07:00",
+      "AR02SubMutReconfirm.ex5": "2027-01-02T20:27:02.681923+07:00",
+      "AR02SubMutReadiness.log": "2027-01-02T20:27:12.079288+07:00",
+      "AR02SubMutReadiness.mq5": "2027-01-02T20:12:14.523494+07:00",
+      "AR02SubMutReadiness.ex5": "2027-01-02T20:27:12.076280+07:00"
+    }
+  }
+}

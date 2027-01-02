@@ -1,0 +1,46 @@
+
+
+DeltaLedger.mq5 : information: compiling DeltaLedger.mq5
+DeltaLedger.mq5 : information: including DeltaKernel.mqh
+DeltaKernel.mqh : information: including Manufactured.mqh
+DeltaKernel.mqh : information: including DeltaChecks.mqh
+ : information: generating code
+ : information: generating code 3%
+ : information: generating code 6%
+ : information: generating code 9%
+ : information: generating code 12%
+ : information: generating code 15%
+ : information: generating code 18%
+ : information: generating code 21%
+ : information: generating code 24%
+ : information: generating code 27%
+ : information: generating code 30%
+ : information: generating code 33%
+ : information: generating code 36%
+ : information: generating code 39%
+ : information: generating code 42%
+ : information: generating code 45%
+ : information: generating code 48%
+ : information: generating code 51%
+ : information: generating code 54%
+ : information: generating code 57%
+ : information: generating code 60%
+ : information: generating code 63%
+ : information: generating code 66%
+ : information: generating code 69%
+ : information: generating code 72%
+ : information: generating code 75%
+ : information: generating code 78%
+ : information: generating code 81%
+ : information: generating code 84%
+ : information: generating code 87%
+ : information: generating code 90%
+ : information: generating code 93%
+ : information: generating code 95%
+ : information: generating code 100%
+ : information: code generated
+ : information: info property tester_indicator "\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02" has been implicitly added during compilation because the indicator is used in iCustom function
+ : information: info property tester_indicator "\Indicators\EAX_AR02\v1.02\66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6\JackJill(bar)_MTF" has been implicitly added during compilation because the indicator is used in iCustom function
+ : information: info property tester_indicator "\Indicators\EAX_AR02\v1.00\3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6\TPV_PinProviderA" has been implicitly added during compilation because the indicator is used in iCustom function
+ : information: info property tester_indicator "\Indicators\EAX_AR02\v2.00\c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9\TPV_PinProviderB" has been implicitly added during compilation because the indicator is used in iCustom function
+Result: 0 errors, 0 warnings, 4886 ms elapsed, cpu='X64 Regular'

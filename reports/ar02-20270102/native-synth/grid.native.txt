@@ -1,0 +1,17 @@
+EQ	0	18:29:36.430	AR02Grid	FIX|BEGIN EAX_SYN_AR02_70102
+RP	0	18:29:36.439	AR02Grid	FIX|PROPERTIES custom=1 digits=2 point=0.01 step=0.01 contract=1 trade=disabled sessions=7x24
+ML	0	18:29:36.465	AR02Grid	FIX|WRITE first=0 last=1440 count=1441 error=0
+IK	0	18:29:36.527	AR02Grid	FIX|GRID last=1440 tf=1 copied=1441 sync=1 err=0
+HE	0	18:29:36.527	AR02Grid	FIX|PASS last=1440 tf=1 first=978307200 closed=1440 last_closed=978393540 context=978393600
+GG	0	18:29:36.542	AR02Grid	FIX|GRID last=1440 tf=5 copied=289 sync=1 err=0
+MM	0	18:29:36.543	AR02Grid	FIX|PASS last=1440 tf=5 first=978307200 closed=288 last_closed=978393300 context=978393600
+RO	0	18:29:36.543	AR02Grid	FIX|GRID last=1440 tf=15 copied=97 sync=1 err=0
+HE	0	18:29:36.543	AR02Grid	FIX|PASS last=1440 tf=15 first=978307200 closed=96 last_closed=978392700 context=978393600
+JH	0	18:29:36.544	AR02Grid	FIX|WRITE first=1441 last=1500 count=60 error=0
+DN	0	18:29:36.555	AR02Grid	FIX|GRID last=1500 tf=1 copied=1501 sync=1 err=0
+FH	0	18:29:36.558	AR02Grid	FIX|PASS last=1500 tf=1 first=978307200 closed=1500 last_closed=978397140 context=978397200
+HD	0	18:29:36.558	AR02Grid	FIX|GRID last=1500 tf=5 copied=301 sync=1 err=0
+HS	0	18:29:36.558	AR02Grid	FIX|PASS last=1500 tf=5 first=978307200 closed=300 last_closed=978396900 context=978397200
+IO	0	18:29:36.561	AR02Grid	FIX|GRID last=1500 tf=15 copied=101 sync=1 err=0
+QI	0	18:29:36.561	AR02Grid	FIX|PASS last=1500 tf=15 first=978307200 closed=100 last_closed=978396300 context=978397200
+LE	0	18:29:36.561	AR02Grid	FIX|END grids=6

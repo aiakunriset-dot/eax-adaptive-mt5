@@ -1,0 +1,12 @@
+ES	0	17:22:02.515	Terminal	453 files updated
+GF	0	17:22:05.595	Terminal	MetaTrader 5 x64 build 6410 started for MetaQuotes Ltd.
+EK	3	17:22:05.740	MCP	bind error [loopback endpoint already in use]
+FF	3	17:22:05.741	Compiler	Please update your MetaEditor to the latest version
+QQ	2	17:22:08.100	MQL5.community	authorization failed
+HJ	2	17:22:46.042	MQL5.community	authorization failed
+CR	0	17:25:13.172	Services	service 'AR02Red' started
+FD	0	17:25:13.267	Services	service 'AR02Red' stopped
+FP	0	17:26:08.205	Services	service 'AR02Red' disabled
+NJ	0	17:26:15.676	Terminal	exit with code 0
+DH	0	17:26:15.924	Terminal	stopped with 0
+MS	0	17:26:16.176	Terminal	shutdown with 0

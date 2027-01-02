@@ -1,0 +1,517 @@
+GN	0	22:19:35.773	DeltaGreen	DeltaGreen|BEGIN mode=Green symbol=EAX_SYN_AR02_70102 mutant=0 capture90=1
+ME	0	22:19:35.800	DeltaGreen	FIX|WRITE first=0 last=1440 count=1441 error=0
+CM	0	22:19:35.833	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=0 kind=43 count=2 offset=1
+QP	0	22:19:35.833	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=0 gen=1 handle=10 owners=1 reason=new_cand
+GN	0	22:19:35.893	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=0 kind=43 count=2 offset=1
+JN	0	22:19:35.893	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=0 gen=1 handle=11 owners=1 reason=new_cand
+CS	0	22:19:35.900	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=0 kind=43 count=2 offset=1
+IO	0	22:19:35.900	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=0 gen=1 handle=12 owners=1 reason=new_cand
+IP	0	22:19:35.906	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=1 p=0 h0=10 h1=11 h2=12
+FD	0	22:19:35.933	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=1 kind=43 count=3 offset=1
+CH	0	22:19:35.933	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=1 gen=2 handle=13 owners=1 reason=new_cand
+DE	0	22:19:36.057	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=1 kind=43 count=3 offset=1
+DI	0	22:19:36.057	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=1 gen=2 handle=14 owners=1 reason=new_cand
+HD	0	22:19:36.159	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=1 kind=43 count=3 offset=1
+ID	0	22:19:36.159	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=1 gen=2 handle=15 owners=1 reason=new_cand
+OI	0	22:19:36.267	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=2 p=1 h0=13 h1=14 h2=15
+KH	0	22:19:36.267	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=1 handle=10 owners=0 ack=1 reason=retire_old
+RI	0	22:19:36.267	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=1 handle=11 owners=0 ack=1 reason=retire_old
+FI	0	22:19:36.267	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=1 handle=12 owners=0 ack=1 reason=retire_old
+IK	0	22:19:36.298	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=2 kind=43 count=17 offset=1
+OD	0	22:19:36.298	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=2 gen=3 handle=10 owners=1 reason=new_cand
+GI	0	22:19:36.409	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=2 kind=43 count=17 offset=1
+RE	0	22:19:36.409	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=2 gen=3 handle=11 owners=1 reason=new_cand
+JK	0	22:19:36.520	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=2 kind=43 count=17 offset=1
+LP	0	22:19:36.520	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=2 gen=3 handle=12 owners=1 reason=new_cand
+RM	0	22:19:36.627	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=3 p=2 h0=10 h1=11 h2=12
+KL	0	22:19:36.627	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+LM	0	22:19:36.627	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+JM	0	22:19:36.627	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+FO	0	22:19:36.632	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=3 kind=43 count=17 offset=1
+PP	0	22:19:36.632	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=3 gen=4 handle=13 owners=1 reason=new_cand
+RM	0	22:19:36.744	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=3 kind=43 count=17 offset=1
+IQ	0	22:19:36.744	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=3 gen=4 handle=14 owners=1 reason=new_cand
+MO	0	22:19:36.847	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=3 kind=43 count=17 offset=1
+GL	0	22:19:36.847	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=3 gen=4 handle=15 owners=1 reason=new_cand
+FQ	0	22:19:36.954	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=4 p=3 h0=13 h1=14 h2=15
+DP	0	22:19:36.954	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=3 handle=10 owners=0 ack=1 reason=retire_old
+IQ	0	22:19:36.954	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=3 handle=11 owners=0 ack=1 reason=retire_old
+MQ	0	22:19:36.954	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=3 handle=12 owners=0 ack=1 reason=retire_old
+QP	0	22:19:36.954	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=1 p=4 kind=23 count=4 offset=0
+HL	0	22:19:36.954	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=1 p=4 gen=5 handle=10 owners=1 reason=new_cand
+NR	0	22:19:37.064	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=5 p=4 kind=23 count=4 offset=0
+PJ	0	22:19:37.064	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=5 p=4 gen=5 handle=11 owners=1 reason=new_cand
+DP	0	22:19:37.171	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1440 slot=10 tf=15 p=4 kind=23 count=4 offset=0
+EH	0	22:19:37.171	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1440 slot=10 tf=15 p=4 gen=5 handle=12 owners=1 reason=new_cand
+GD	0	22:19:37.272	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1440 slot=10 gen=5 p=4 h0=10 h1=11 h2=12
+HD	0	22:19:37.272	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=1 gen=4 handle=13 owners=0 ack=1 reason=retire_old
+CE	0	22:19:37.272	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=5 gen=4 handle=14 owners=0 ack=1 reason=retire_old
+EE	0	22:19:37.272	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1440 slot=10 tf=15 gen=4 handle=15 owners=0 ack=1 reason=retire_old
+EK	0	22:19:37.272	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 1 978393540 978393600 1 0 1 4607182418800017408 4652016544738862694 1 1441 1 1
+EO	0	22:19:37.272	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 1 978393540 978393600 1 0 1 13830554455654793216 4656519924573858798 -1 1441 1 1
+PP	0	22:19:37.272	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 1 978393540 978393600 1 2 3 13796273032761950208 13830554455654793216 -1 1441 1 1
+DG	0	22:19:37.272	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 1 978393540 978393600 1 2 3 13796966258978537472 13830554455654793216 -1 1441 1 1
+FK	0	22:19:37.272	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 1 978393540 978393600 1 0 1 4594480039447230976 4595536026827367971 -1 1441 1 1
+IN	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 5 978393300 978393600 1 0 1 4607182418800017408 4652016544738862694 1 289 1 1
+GR	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 5 978393300 978393600 1 0 1 13830554455654793216 4656519924573858798 -1 289 1 1
+DP	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 5 978393300 978393600 1 2 3 4596710726039347712 4607182418800017408 1 289 1 1
+HD	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 5 978393300 978393600 1 2 3 4596210026806056448 4607182418800017408 1 289 1 1
+II	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 5 978393300 978393600 1 0 1 13813733935427962880 13822117704740684745 1 289 1 1
+LO	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 0 15 978392700 978393600 1 0 1 13830554455654793216 4652016544738862694 -1 97 1 1
+JR	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 1 15 978392700 978393600 1 0 1 4607182418800017408 4656519924573858798 1 97 1 1
+LE	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 2 15 978392700 978393600 1 2 3 13826900997683471104 13830554455654793216 -1 97 1 1
+FI	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 3 15 978392700 978393600 1 2 3 13826621604371215616 13830554455654793216 -1 97 1 1
+HI	0	22:19:37.273	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1440 1440 4 15 978392700 978393600 1 0 1 13812844424955354112 4583198181940106132 -1 97 1 1
+EP	0	22:19:37.274	DeltaGreen	FIX|WRITE first=1441 last=1500 count=60 error=0
+EF	0	22:19:37.276	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=0 kind=43 count=2 offset=1
+GF	0	22:19:37.276	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=0 gen=6 handle=13 owners=1 reason=new_cand
+PH	0	22:19:37.394	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=0 kind=43 count=2 offset=1
+CD	0	22:19:37.394	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=0 gen=6 handle=14 owners=1 reason=new_cand
+QI	0	22:19:37.503	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=0 kind=43 count=2 offset=1
+CF	0	22:19:37.503	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=0 gen=6 handle=15 owners=1 reason=new_cand
+PJ	0	22:19:37.610	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=6 p=0 h0=13 h1=14 h2=15
+KM	0	22:19:37.610	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=5 handle=10 owners=0 ack=1 reason=retire_old
+RN	0	22:19:37.610	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=5 handle=11 owners=0 ack=1 reason=retire_old
+NL	0	22:19:37.610	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=5 handle=12 owners=0 ack=1 reason=retire_old
+KK	0	22:19:37.614	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=1 kind=43 count=3 offset=1
+LS	0	22:19:37.614	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=1 gen=7 handle=10 owners=1 reason=new_cand
+IL	0	22:19:37.726	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=1 kind=43 count=3 offset=1
+EP	0	22:19:37.726	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=1 gen=7 handle=11 owners=1 reason=new_cand
+OM	0	22:19:37.835	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=1 kind=43 count=3 offset=1
+HM	0	22:19:37.835	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=1 gen=7 handle=12 owners=1 reason=new_cand
+EN	0	22:19:37.942	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=7 p=1 h0=10 h1=11 h2=12
+IQ	0	22:19:37.942	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=6 handle=13 owners=0 ack=1 reason=retire_old
+NR	0	22:19:37.942	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=6 handle=14 owners=0 ack=1 reason=retire_old
+LP	0	22:19:37.942	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=6 handle=15 owners=0 ack=1 reason=retire_old
+KL	0	22:19:37.957	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=2 kind=43 count=17 offset=1
+MO	0	22:19:37.957	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=2 gen=8 handle=13 owners=1 reason=new_cand
+DR	0	22:19:38.067	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=2 kind=43 count=17 offset=1
+GL	0	22:19:38.067	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=2 gen=8 handle=14 owners=1 reason=new_cand
+LR	0	22:19:38.176	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=2 kind=43 count=17 offset=1
+RI	0	22:19:38.176	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=2 gen=8 handle=15 owners=1 reason=new_cand
+IR	0	22:19:38.283	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=8 p=2 h0=13 h1=14 h2=15
+PE	0	22:19:38.283	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=7 handle=10 owners=0 ack=1 reason=retire_old
+IF	0	22:19:38.283	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=7 handle=11 owners=0 ack=1 reason=retire_old
+ID	0	22:19:38.283	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=7 handle=12 owners=0 ack=1 reason=retire_old
+QP	0	22:19:38.289	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=3 kind=43 count=17 offset=1
+QK	0	22:19:38.289	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=3 gen=9 handle=10 owners=1 reason=new_cand
+KF	0	22:19:38.393	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=3 kind=43 count=17 offset=1
+LH	0	22:19:38.393	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=3 gen=9 handle=11 owners=1 reason=new_cand
+QF	0	22:19:38.503	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=3 kind=43 count=17 offset=1
+QE	0	22:19:38.503	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=3 gen=9 handle=12 owners=1 reason=new_cand
+KF	0	22:19:38.611	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=9 p=3 h0=10 h1=11 h2=12
+QI	0	22:19:38.611	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=8 handle=13 owners=0 ack=1 reason=retire_old
+FJ	0	22:19:38.611	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=8 handle=14 owners=0 ack=1 reason=retire_old
+DH	0	22:19:38.611	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=8 handle=15 owners=0 ack=1 reason=retire_old
+MG	0	22:19:38.612	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=1 p=4 kind=23 count=4 offset=0
+MD	0	22:19:38.612	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=1 p=4 gen=10 handle=13 owners=1 reason=new_cand
+JI	0	22:19:38.721	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=5 p=4 kind=23 count=4 offset=0
+CF	0	22:19:38.721	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=5 p=4 gen=10 handle=14 owners=1 reason=new_cand
+LI	0	22:19:38.829	DeltaGreen	DeltaGreen|PARAM run=oracle90 phase=1500 slot=10 tf=15 p=4 kind=23 count=4 offset=0
+DR	0	22:19:38.829	DeltaGreen	DeltaGreen|HANDLE run=oracle90 phase=1500 slot=10 tf=15 p=4 gen=10 handle=15 owners=1 reason=new_cand
+PI	0	22:19:38.937	DeltaGreen	DeltaGreen|COMMIT run=oracle90 phase=1500 slot=10 gen=10 p=4 h0=13 h1=14 h2=15
+HM	0	22:19:38.937	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=9 handle=10 owners=0 ack=1 reason=retire_old
+EN	0	22:19:38.937	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=9 handle=11 owners=0 ack=1 reason=retire_old
+QL	0	22:19:38.937	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=9 handle=12 owners=0 ack=1 reason=retire_old
+IG	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 1 978393540 978393600 61 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+PD	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 1 978394440 978394500 46 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+GH	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 1 978395340 978395400 31 0 1 4607182418800017408 4652016544738862694 1 1501 1 1
+RL	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 1 978396240 978396300 16 0 1 13830554455654793216 4652016544738862694 -1 1501 1 1
+FS	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 1 978397140 978397200 1 0 1 13830554455654793216 4652016544738862694 -1 1501 1 1
+ED	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 1 978393540 978393600 61 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+HH	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 1 978394440 978394500 46 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+KO	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 1 978395340 978395400 31 0 1 13830554455654793216 4656519924573858798 -1 1501 1 1
+RR	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 1 978396240 978396300 16 0 1 4607182418800017408 4656519924573858798 1 1501 1 1
+RE	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 1 978397140 978397200 1 0 1 4607182418800017408 4656519924573858798 1 1501 1 1
+LI	0	22:19:38.941	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 1 978393540 978393600 61 2 3 13796273032761950208 13830554455654793216 -1 1501 1 1
+MO	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 1 978394440 978394500 46 2 3 4569190461816733696 4607182418800017408 1 1501 1 1
+QL	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 1 978395340 978395400 31 2 3 4581868313355280384 4607182418800017408 1 1501 1 1
+EP	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 1 978396240 978396300 16 2 3 4604558982368454144 4607182418800017408 1 1501 1 1
+OF	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 1 978397140 978397200 1 2 3 4593332291585937408 4607182418800017408 1 1501 1 1
+MK	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 1 978393540 978393600 61 2 3 13796966258978537472 13830554455654793216 -1 1501 1 1
+OM	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 1 978394440 978394500 46 2 3 4570488869671829504 4607182418800017408 1 1501 1 1
+QR	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 1 978395340 978395400 31 2 3 4582022573725065216 4607182418800017408 1 1501 1 1
+QF	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 1 978396240 978396300 16 2 3 4604656201240030976 4607182418800017408 1 1501 1 1
+MH	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 1 978397140 978397200 1 2 3 4593929527661741056 4607182418800017408 1 1501 1 1
+CJ	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 1 978393540 978393600 61 0 1 4594480039447230976 4595536026827367971 -1 1501 1 1
+FN	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 1 978394440 978394500 46 0 1 4591802650184110080 4592626360401576233 -1 1501 1 1
+LP	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 1 978395340 978395400 31 0 1 4590821585641865216 4590510355623026872 1 1501 1 1
+KE	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 1 978396240 978396300 16 0 1 4601270655875653632 4601092959285536899 1 1501 1 1
+QH	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 1 978397140 978397200 1 0 1 4597422562162900480 4598861770315170549 -1 1501 1 1
+LM	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 5 978393300 978393600 13 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+IQ	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 5 978394200 978394500 10 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+FG	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 5 978395100 978395400 7 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+CD	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 5 978396000 978396300 4 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+GI	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 5 978396900 978397200 1 0 1 4607182418800017408 4652016544738862694 1 301 1 1
+JO	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 5 978393300 978393600 13 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+OP	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 5 978394200 978394500 10 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+HG	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 5 978395100 978395400 7 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+EJ	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 5 978396000 978396300 4 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+MN	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 5 978396900 978397200 1 0 1 13830554455654793216 4656519924573858798 -1 301 1 1
+IO	0	22:19:38.946	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 5 978393300 978393600 13 2 3 4596710726039347712 4607182418800017408 1 301 1 1
+PS	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 5 978394200 978394500 10 2 3 4600280828765874432 4607182418800017408 1 301 1 1
+HE	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 5 978395100 978395400 7 2 3 4599683807139842560 4607182418800017408 1 301 1 1
+OJ	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 5 978396000 978396300 4 2 3 4603916364334269440 4607182418800017408 1 301 1 1
+DN	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 5 978396900 978397200 1 2 3 4607853732366172480 4607182418800017408 1 301 1 1
+JP	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 5 978393300 978393600 13 2 3 4596210026806056448 4607182418800017408 1 301 1 1
+JS	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 5 978394200 978394500 10 2 3 4600303923097715712 4607182418800017408 1 301 1 1
+FD	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 5 978395100 978395400 7 2 3 4599773834197778176 4607182418800017408 1 301 1 1
+DI	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 5 978396000 978396300 4 2 3 4603931545295561472 4607182418800017408 1 301 1 1
+NN	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 5 978396900 978397200 1 2 3 4607987157575008192 4607182418800017408 1 301 1 1
+KP	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 5 978393300 978393600 13 0 1 13813733935427962880 13822117704740684745 1 301 1 1
+MG	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 5 978394200 978394500 10 0 1 4582168776071712768 13817436109583394536 1 301 1 1
+HH	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 5 978395100 978395400 7 0 1 4592020785467784192 13804817254950909760 1 301 1 1
+PH	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 5 978396000 978396300 4 0 1 4600842266073509120 4593747618386585823 1 301 1 1
+OM	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 5 978396900 978397200 1 0 1 4603038222122154240 4599069290052018202 1 301 1 1
+JP	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 0 15 978392700 978393600 5 0 1 13830554455654793216 4652016544738862694 -1 101 1 1
+ME	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 0 15 978393600 978394500 4 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+KH	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 0 15 978394500 978395400 3 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+PL	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 0 15 978395400 978396300 2 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+KO	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 0 15 978396300 978397200 1 0 1 4607182418800017408 4652016544738862694 1 101 1 1
+RS	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 1 15 978392700 978393600 5 0 1 4607182418800017408 4656519924573858798 1 101 1 1
+EG	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 1 15 978393600 978394500 4 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+CK	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 1 15 978394500 978395400 3 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+HL	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 1 15 978395400 978396300 2 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+CP	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 1 15 978396300 978397200 1 0 1 13830554455654793216 4656519924573858798 -1 101 1 1
+FF	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 2 15 978392700 978393600 5 2 3 13826900997683471104 13830554455654793216 -1 101 1 1
+IJ	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 2 15 978393600 978394500 4 2 3 13826447394954645376 13830554455654793216 -1 101 1 1
+PN	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 2 15 978394500 978395400 3 2 3 13825317493136030976 13830554455654793216 -1 101 1 1
+MR	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 2 15 978395400 978396300 2 2 3 13822693431049944320 13830554455654793216 -1 101 1 1
+JQ	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 2 15 978396300 978397200 1 2 3 13813050926829004800 13830554455654793216 -1 101 1 1
+JE	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 3 15 978392700 978393600 5 2 3 13826621604371215616 13830554455654793216 -1 101 1 1
+RI	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 3 15 978393600 978394500 4 2 3 13826302537049411328 13830554455654793216 -1 101 1 1
+CM	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 3 15 978394500 978395400 3 2 3 13825288324259567616 13830554455654793216 -1 101 1 1
+KP	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 3 15 978395400 978396300 2 2 3 13823053569530584064 13830554455654793216 -1 101 1 1
+KD	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 3 15 978396300 978397200 1 2 3 13817844323231455744 13830554455654793216 -1 101 1 1
+FK	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1440 4 15 978392700 978393600 5 0 1 13812844424955354112 4583198181940106132 -1 101 1 1
+LO	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1455 4 15 978393600 978394500 4 0 1 13808547891262052352 4581679060606707945 -1 101 1 1
+KS	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1470 4 15 978394500 978395400 3 0 1 4571459586341879808 4580675715732357580 -1 101 1 1
+CE	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1485 4 15 978395400 978396300 2 0 1 4594095489046538240 4578839801357143618 1 101 1 1
+EH	0	22:19:38.947	DeltaGreen	DeltaGreen|ROW EAX_SYN_AR02_70102 1500 1500 4 15 978396300 978397200 1 0 1 4598222973832153344 4576246172976082498 1 101 1 1
+DF	0	22:19:38.947	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=1 gen=10 handle=13 owners=0 ack=1 reason=drop
+QQ	0	22:19:38.947	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=5 gen=10 handle=14 owners=0 ack=1 reason=drop
+MR	0	22:19:38.947	DeltaGreen	DeltaGreen|RELEASE run=oracle90 phase=1500 slot=10 tf=15 gen=10 handle=15 owners=0 ack=1 reason=drop
+EM	0	22:19:38.947	DeltaGreen	DeltaGreen|CHECK oracle90_capture_complete ok=1
+MD	0	22:19:38.948	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=2 tf=1 p=4 kind=23 count=4 offset=0
+PO	0	22:19:38.948	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=2 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+EQ	0	22:19:39.053	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=2 tf=5 p=4 kind=23 count=4 offset=0
+KL	0	22:19:39.053	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=2 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+GQ	0	22:19:39.164	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=2 tf=15 p=4 kind=23 count=4 offset=0
+RR	0	22:19:39.164	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=2 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+FN	0	22:19:39.283	DeltaGreen	DeltaGreen|COMMIT run=reg phase=1500 slot=2 gen=1 p=4 h0=10 h1=11 h2=12
+EJ	0	22:19:39.283	DeltaGreen	DeltaGreen|CHECK setup_peer_macd ok=1
+ON	0	22:19:39.283	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=2 reason=reuse_cand
+EN	0	22:19:39.284	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=2 reason=reuse_cand
+GM	0	22:19:39.284	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=2 reason=reuse_cand
+DQ	0	22:19:39.284	DeltaGreen	DeltaGreen|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+HN	0	22:19:39.284	DeltaGreen	DeltaGreen|CHECK setup_active_macd ok=1
+NG	0	22:19:39.284	DeltaGreen	DeltaGreen|CHECK F01_pre_baseline_rejected ok=1
+OQ	0	22:19:39.284	DeltaGreen	DeltaGreen|CHECK F01_equal_baseline_rejected ok=1
+DD	0	22:19:39.284	DeltaGreen	DeltaGreen|CHECK F01_post_baseline_once ok=1
+HG	0	22:19:39.284	DeltaGreen	DeltaGreen|HANDLE run=reinit phase=1500 slot=3 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+IG	0	22:19:39.284	DeltaGreen	DeltaGreen|HANDLE run=reinit phase=1500 slot=3 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+ID	0	22:19:39.284	DeltaGreen	DeltaGreen|HANDLE run=reinit phase=1500 slot=3 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+PI	0	22:19:39.285	DeltaGreen	DeltaGreen|COMMIT run=reinit phase=1500 slot=3 gen=1 p=4 h0=10 h1=11 h2=12
+PQ	0	22:19:39.285	DeltaGreen	DeltaGreen|CHECK F01_reinit_baseline ok=1
+LF	0	22:19:39.285	DeltaGreen	DeltaGreen|KEEP run=reinit phase=1500 slot=3 tf=1 gen=1 handle=10 owners=2 reason=drop
+ID	0	22:19:39.285	DeltaGreen	DeltaGreen|KEEP run=reinit phase=1500 slot=3 tf=5 gen=1 handle=11 owners=2 reason=drop
+EF	0	22:19:39.285	DeltaGreen	DeltaGreen|KEEP run=reinit phase=1500 slot=3 tf=15 gen=1 handle=12 owners=2 reason=drop
+HG	0	22:19:39.289	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+LI	0	22:19:39.289	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DE	0	22:19:39.391	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+JQ	0	22:19:39.391	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KQ	0	22:19:39.391	DeltaGreen	DeltaGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+IJ	0	22:19:39.394	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+NE	0	22:19:39.395	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+PG	0	22:19:39.504	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+IH	0	22:19:39.504	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+FE	0	22:19:39.612	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+RQ	0	22:19:39.612	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GP	0	22:19:39.612	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+LQ	0	22:19:39.612	DeltaGreen	DeltaGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+MJ	0	22:19:39.617	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+IE	0	22:19:39.617	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MG	0	22:19:39.730	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+DH	0	22:19:39.730	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+DG	0	22:19:39.835	DeltaGreen	DeltaGreen|PARAM run=f02 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+LL	0	22:19:39.835	DeltaGreen	DeltaGreen|HANDLE run=f02 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+FS	0	22:19:39.943	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+OF	0	22:19:39.943	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JF	0	22:19:39.943	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+RF	0	22:19:39.943	DeltaGreen	DeltaGreen|RELEASE run=f02 phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+RD	0	22:19:39.943	DeltaGreen	DeltaGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+GH	0	22:19:39.943	DeltaGreen	DeltaGreen|CHECK F02_failed_replace_preserves ok=1
+PP	0	22:19:39.943	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=11 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.398051 valB=0.127109 rejected=1
+OG	0	22:19:39.943	DeltaGreen	DeltaGreen|ABORT run=f02 phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+JG	0	22:19:39.943	DeltaGreen	DeltaGreen|CHECK F02_reconfirm_unready_blocks ok=1
+MM	0	22:19:39.944	DeltaGreen	DeltaGreen|CHECK F02_reconfirm_reprobe_restores ok=1
+RN	2	22:19:39.944	DeltaGreen	cannot load custom indicator '\Indicators\EAX_AR02\v0.00\0000000000000000000000000000000000000000000000000000000000000000\NonExistentAR02' (EAX_SYN_AR02_70102) [4802]
+CK	0	22:19:39.944	DeltaGreen	DeltaGreen|FAULT class=GENUINE kind=MISSING_PROVIDER tf=1 call=iCustom handle=-1 err=4802 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+OP	0	22:19:39.944	DeltaGreen	DeltaGreen|CHECK F03_genuine_missing_provider ok=1
+FF	2	22:19:39.944	DeltaGreen	cannot load indicator 'MACD' (EAX_SYN_AR02_70102) [4002]
+MQ	0	22:19:39.944	DeltaGreen	DeltaGreen|FAULT class=GENUINE kind=ONINIT_BUILTIN tf=1 call=iMACD_fast0 handle=-1 err=4002 bc=-1 copied=-1 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+DS	0	22:19:39.944	DeltaGreen	DeltaGreen|CHECK F03_genuine_oninit_builtin ok=1
+JE	0	22:19:39.945	DeltaGreen	DeltaGreen|PARAM run=f03 phase=1500 slot=9 tf=1 p=0 kind=43 count=2 offset=1
+PS	0	22:19:39.945	DeltaGreen	DeltaGreen|HANDLE run=f03 phase=1500 slot=9 tf=1 p=0 gen=1 handle=13 owners=1 reason=new_f03_a
+PP	0	22:19:40.054	DeltaGreen	DeltaGreen|FAULT class=GENUINE kind=COPYBUFFER_BAD_BUF tf=1 call=CopyBuffer99 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+HL	0	22:19:40.054	DeltaGreen	DeltaGreen|FAULT class=GENUINE kind=COPYBUFFER_SHORT_OOR tf=1 call=CopyBuffer2000 handle=13 err=4806 bc=1501 copied=-1 obs_open=978396240 exp_open=978396240 valA=0.000000 valB=0.000000 rejected=1
+OD	0	22:19:40.054	DeltaGreen	DeltaGreen|CHECK F03_genuine_copybuffer_short ok=1
+LF	0	22:19:40.054	DeltaGreen	DeltaGreen|FAULT class=CONTROLLED kind=WRONG_CLOSED_BAR tf=1 call=CopyRates_adj handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=-1.000000 valB=1001.050000 rejected=1
+FS	0	22:19:40.054	DeltaGreen	DeltaGreen|CHECK F03_controlled_wrong_closed_bar ok=1
+RH	0	22:19:40.055	DeltaGreen	DeltaGreen|PARAM run=f03 phase=1500 slot=9 tf=1 p=1 kind=43 count=3 offset=1
+GI	0	22:19:40.055	DeltaGreen	DeltaGreen|HANDLE run=f03 phase=1500 slot=9 tf=1 p=1 gen=1 handle=14 owners=1 reason=new_f03_b
+JG	0	22:19:40.190	DeltaGreen	DeltaGreen|FAULT class=CONTROLLED kind=WRONG_MARKER tf=1 call=ValidateB_as_A handle=14 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=1.000000 valB=2002.050025 rejected=1
+GE	0	22:19:40.190	DeltaGreen	DeltaGreen|CHECK F03_controlled_wrong_marker ok=1
+NM	0	22:19:40.197	DeltaGreen	DeltaGreen|PARAM run=f03 phase=1500 slot=9 tf=15 p=2 kind=43 count=17 offset=1
+KH	0	22:19:40.197	DeltaGreen	DeltaGreen|HANDLE run=f03 phase=1500 slot=9 tf=15 p=2 gen=1 handle=15 owners=1 reason=new_f03_j
+ID	0	22:19:40.197	DeltaGreen	DeltaGreen|FAULT class=GENUINE kind=BARS_CALC_INITIAL_PROBE tf=15 call=BarsCalculated_t0 handle=15 err=4806 bc=-1 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+JE	0	22:19:40.197	DeltaGreen	DeltaGreen|CHECK F03_genuine_bc_probe_logged ok=1
+EQ	0	22:19:40.197	DeltaGreen	DeltaGreen|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=13 owners=0 ack=1 reason=f03_done
+JQ	0	22:19:40.197	DeltaGreen	DeltaGreen|RELEASE run=f03 phase=1500 slot=9 tf=1 gen=1 handle=14 owners=0 ack=1 reason=f03_done
+HR	0	22:19:40.197	DeltaGreen	DeltaGreen|RELEASE run=f03 phase=1500 slot=9 tf=15 gen=1 handle=15 owners=0 ack=1 reason=f03_done
+QO	0	22:19:40.197	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=1 tf=1 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+HD	0	22:19:40.197	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=1 class=INJECTED
+QK	0	22:19:40.204	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GP	0	22:19:40.204	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+EL	0	22:19:40.313	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+PH	0	22:19:40.313	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+MI	0	22:19:40.313	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+EF	0	22:19:40.318	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+KE	0	22:19:40.318	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+QH	0	22:19:40.428	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+NG	0	22:19:40.428	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+HH	0	22:19:40.535	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=1 tf=15 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+PI	0	22:19:40.535	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+CH	0	22:19:40.535	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+JI	0	22:19:40.535	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=1 class=INJECTED
+HG	0	22:19:40.540	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JD	0	22:19:40.540	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+FF	0	22:19:40.641	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=1 call=ProbeHandle handle=13 err=0 bc=0 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+EM	0	22:19:40.642	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FL	0	22:19:40.642	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=2 class=INJECTED
+JP	0	22:19:40.647	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DO	0	22:19:40.647	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DE	0	22:19:40.759	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+CJ	0	22:19:40.759	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IH	0	22:19:40.860	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=5 call=ProbeHandle handle=14 err=0 bc=0 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+IP	0	22:19:40.860	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JP	0	22:19:40.860	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+GQ	0	22:19:40.860	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=2 class=INJECTED
+DN	0	22:19:40.865	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JM	0	22:19:40.865	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+NP	0	22:19:40.977	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+MO	0	22:19:40.977	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+PQ	0	22:19:41.083	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+RJ	0	22:19:41.083	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+HH	0	22:19:41.191	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=2 tf=15 call=ProbeHandle handle=15 err=0 bc=0 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+EQ	0	22:19:41.191	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+JQ	0	22:19:41.191	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+HR	0	22:19:41.191	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+FP	0	22:19:41.191	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=2 class=INJECTED
+GO	0	22:19:41.195	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+QL	0	22:19:41.195	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+CM	0	22:19:41.303	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=3 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=0 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+LJ	0	22:19:41.303	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+PK	0	22:19:41.303	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=3 class=INJECTED
+IH	0	22:19:41.308	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+GG	0	22:19:41.308	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+NJ	0	22:19:41.413	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+IQ	0	22:19:41.413	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+JS	0	22:19:41.516	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=3 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=0 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+LI	0	22:19:41.516	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+OI	0	22:19:41.516	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+MH	0	22:19:41.516	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=3 class=INJECTED
+HG	0	22:19:41.518	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RD	0	22:19:41.518	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DI	0	22:19:41.635	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+GF	0	22:19:41.635	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+IH	0	22:19:41.741	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+GS	0	22:19:41.741	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+FQ	0	22:19:41.850	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=3 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=0 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+GN	0	22:19:41.850	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HN	0	22:19:41.850	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+FM	0	22:19:41.850	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+GO	0	22:19:41.850	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=3 class=INJECTED
+FD	0	22:19:41.855	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+HK	0	22:19:41.855	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+DJ	0	22:19:41.956	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=4 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396180 exp_open=978396240 valA=0.708740 valB=1.000000 rejected=1
+PS	0	22:19:41.956	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+ER	0	22:19:41.956	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=4 class=INJECTED
+DQ	0	22:19:41.961	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+JN	0	22:19:41.961	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+ES	0	22:19:42.068	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+FH	0	22:19:42.068	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+HJ	0	22:19:42.175	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=4 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978395700 exp_open=978396000 valA=0.637395 valB=1.000000 rejected=1
+LF	0	22:19:42.175	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+KF	0	22:19:42.175	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+PG	0	22:19:42.175	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=4 class=INJECTED
+JL	0	22:19:42.179	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+DS	0	22:19:42.179	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LN	0	22:19:42.292	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+KM	0	22:19:42.292	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+NS	0	22:19:42.394	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+LL	0	22:19:42.394	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+QN	0	22:19:42.502	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=4 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978394500 exp_open=978395400 valA=-0.313625 valB=-1.000000 rejected=1
+FG	0	22:19:42.502	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+QG	0	22:19:42.502	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+OD	0	22:19:42.502	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+OF	0	22:19:42.502	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=4 class=INJECTED
+PM	0	22:19:42.506	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+RR	0	22:19:42.506	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+OQ	0	22:19:42.616	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=5 tf=1 call=ProbeHandle handle=13 err=0 bc=1501 copied=1 obs_open=978396240 exp_open=978396240 valA=0.708740 valB=-999.000000 rejected=1
+PI	0	22:19:42.616	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+FI	0	22:19:42.616	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=0 fault=5 class=INJECTED
+CG	0	22:19:42.620	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+ID	0	22:19:42.620	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+GI	0	22:19:42.725	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+HF	0	22:19:42.725	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+JG	0	22:19:42.832	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=5 tf=5 call=ProbeHandle handle=14 err=0 bc=301 copied=1 obs_open=978396000 exp_open=978396000 valA=0.637395 valB=-999.000000 rejected=1
+DL	0	22:19:42.832	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+GL	0	22:19:42.832	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+GM	0	22:19:42.832	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=1 fault=5 class=INJECTED
+IR	0	22:19:42.837	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+OI	0	22:19:42.837	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+LD	0	22:19:42.946	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+OK	0	22:19:42.946	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+HE	0	22:19:43.056	DeltaGreen	DeltaGreen|PARAM run=f03inj phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+JF	0	22:19:43.056	DeltaGreen	DeltaGreen|HANDLE run=f03inj phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+CD	0	22:19:43.157	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=5 tf=15 call=ProbeHandle handle=15 err=0 bc=101 copied=1 obs_open=978395400 exp_open=978395400 valA=-0.313625 valB=-999.000000 rejected=1
+GM	0	22:19:43.157	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+HM	0	22:19:43.157	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=5 gen=1 handle=14 owners=0 ack=1 reason=abort
+NN	0	22:19:43.157	DeltaGreen	DeltaGreen|RELEASE run=f03inj phase=1500 slot=1 tf=15 gen=1 handle=15 owners=0 ack=1 reason=abort
+ML	0	22:19:43.157	DeltaGreen	DeltaGreen|ABORT run=f03inj phase=1500 slot=1 gen=1 tf_index=2 fault=5 class=INJECTED
+EL	0	22:19:43.157	DeltaGreen	DeltaGreen|CHECK F03_injected_fault_matrix ok=1
+PD	0	22:19:43.158	DeltaGreen	DeltaGreen|CHECK F04_invalid_static_denies_fresh ok=1
+OM	0	22:19:43.161	DeltaGreen	DeltaGreen|PARAM run=f04bar phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+MR	0	22:19:43.161	DeltaGreen	DeltaGreen|HANDLE run=f04bar phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+MP	0	22:19:43.440	DeltaGreen	DeltaGreen|FAULT class=INJECTED kind=1 tf=5 call=AcquireClaim handle=-1 err=0 bc=0 copied=0 obs_open=0 exp_open=0 valA=0.000000 valB=0.000000 rejected=1
+ME	0	22:19:43.440	DeltaGreen	DeltaGreen|RELEASE run=f04bar phase=1500 slot=1 tf=1 gen=1 handle=13 owners=0 ack=1 reason=abort
+LD	0	22:19:43.440	DeltaGreen	DeltaGreen|ABORT run=f04bar phase=1500 slot=1 gen=1 tf_index=1 fault=1 class=INJECTED
+GE	0	22:19:43.440	DeltaGreen	DeltaGreen|CHECK F04_commit_barrier_atomic ok=1
+DN	0	22:19:43.447	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=1 p=2 kind=43 count=17 offset=1
+PQ	0	22:19:43.447	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=2 gen=2 handle=13 owners=1 reason=new_cand
+JK	0	22:19:43.555	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=5 p=2 kind=43 count=17 offset=1
+OD	0	22:19:43.555	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=2 gen=2 handle=14 owners=1 reason=new_cand
+DK	0	22:19:43.662	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=15 p=2 kind=43 count=17 offset=1
+HH	0	22:19:43.662	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=2 gen=2 handle=15 owners=1 reason=new_cand
+CD	0	22:19:43.766	DeltaGreen	DeltaGreen|COMMIT run=f05 phase=1500 slot=1 gen=2 p=2 h0=13 h1=14 h2=15
+HS	0	22:19:43.766	DeltaGreen	DeltaGreen|KEEP run=f05 phase=1500 slot=1 tf=1 gen=1 handle=10 owners=1 reason=retire_old
+CP	0	22:19:43.766	DeltaGreen	DeltaGreen|KEEP run=f05 phase=1500 slot=1 tf=5 gen=1 handle=11 owners=1 reason=retire_old
+ER	0	22:19:43.766	DeltaGreen	DeltaGreen|KEEP run=f05 phase=1500 slot=1 tf=15 gen=1 handle=12 owners=1 reason=retire_old
+CO	0	22:19:43.767	DeltaGreen	DeltaGreen|CHECK F05_ownership_peer_reads ok=1
+EI	0	22:19:43.771	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=1 p=3 kind=43 count=17 offset=1
+MJ	0	22:19:43.771	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=3 gen=3 handle=16 owners=1 reason=new_cand
+GF	0	22:19:43.892	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=5 p=3 kind=43 count=17 offset=1
+PI	0	22:19:43.892	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=3 gen=3 handle=17 owners=1 reason=new_cand
+GP	0	22:19:44.005	DeltaGreen	DeltaGreen|PARAM run=f05 phase=1500 slot=1 tf=15 p=3 kind=43 count=17 offset=1
+GO	0	22:19:44.005	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=3 gen=3 handle=18 owners=1 reason=new_cand
+GR	0	22:19:44.113	DeltaGreen	DeltaGreen|COMMIT run=f05 phase=1500 slot=1 gen=3 p=3 h0=16 h1=17 h2=18
+GM	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=2 handle=13 owners=0 ack=1 reason=retire_old
+DM	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=2 handle=14 owners=0 ack=1 reason=retire_old
+FN	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=2 handle=15 owners=0 ack=1 reason=retire_old
+GL	0	22:19:44.113	DeltaGreen	DeltaGreen|CHECK F05_typed_change_j20_to_j205 ok=1
+GE	0	22:19:44.113	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=1 p=4 gen=4 handle=10 owners=2 reason=reuse_cand
+HE	0	22:19:44.113	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=5 p=4 gen=4 handle=11 owners=2 reason=reuse_cand
+NI	0	22:19:44.113	DeltaGreen	DeltaGreen|HANDLE run=f05 phase=1500 slot=1 tf=15 p=4 gen=4 handle=12 owners=2 reason=reuse_cand
+ME	0	22:19:44.113	DeltaGreen	DeltaGreen|COMMIT run=f05 phase=1500 slot=1 gen=4 p=4 h0=10 h1=11 h2=12
+OD	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=1 gen=3 handle=16 owners=0 ack=1 reason=retire_old
+JD	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=5 gen=3 handle=17 owners=0 ack=1 reason=retire_old
+NG	0	22:19:44.113	DeltaGreen	DeltaGreen|RELEASE run=f05 phase=1500 slot=1 tf=15 gen=3 handle=18 owners=0 ack=1 reason=retire_old
+LG	0	22:19:44.114	DeltaGreen	DeltaGreen|CHECK return_macd ok=1
+LP	0	22:19:44.114	DeltaGreen	DeltaGreen|HANDLE run=cap phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+KP	0	22:19:44.114	DeltaGreen	DeltaGreen|HANDLE run=cap phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+IS	0	22:19:44.114	DeltaGreen	DeltaGreen|HANDLE run=cap phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+EO	0	22:19:44.114	DeltaGreen	DeltaGreen|COMMIT run=cap phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+GK	0	22:19:44.114	DeltaGreen	DeltaGreen|KEEP run=cap phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+HE	0	22:19:44.114	DeltaGreen	DeltaGreen|KEEP run=cap phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+ND	0	22:19:44.114	DeltaGreen	DeltaGreen|KEEP run=cap phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+PP	0	22:19:44.114	DeltaGreen	DeltaGreen|HANDLE run=caprec phase=1500 slot=4 tf=1 p=4 gen=1 handle=10 owners=3 reason=reuse_cand
+JG	0	22:19:44.115	DeltaGreen	DeltaGreen|HANDLE run=caprec phase=1500 slot=4 tf=5 p=4 gen=1 handle=11 owners=3 reason=reuse_cand
+JD	0	22:19:44.115	DeltaGreen	DeltaGreen|HANDLE run=caprec phase=1500 slot=4 tf=15 p=4 gen=1 handle=12 owners=3 reason=reuse_cand
+HH	0	22:19:44.115	DeltaGreen	DeltaGreen|COMMIT run=caprec phase=1500 slot=4 gen=1 p=4 h0=10 h1=11 h2=12
+MR	0	22:19:44.115	DeltaGreen	DeltaGreen|CHECK F05_ledger_capacity_fail_closed ok=1
+DQ	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=caprec phase=1500 slot=4 tf=1 gen=1 handle=10 owners=2 reason=drop
+QG	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=caprec phase=1500 slot=4 tf=5 gen=1 handle=11 owners=2 reason=drop
+EG	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=caprec phase=1500 slot=4 tf=15 gen=1 handle=12 owners=2 reason=drop
+GJ	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=reg phase=1500 slot=1 tf=1 gen=4 handle=10 owners=1 reason=drop
+HD	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=reg phase=1500 slot=1 tf=5 gen=4 handle=11 owners=1 reason=drop
+NE	0	22:19:44.115	DeltaGreen	DeltaGreen|KEEP run=reg phase=1500 slot=1 tf=15 gen=4 handle=12 owners=1 reason=drop
+MQ	0	22:19:44.115	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=2 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+HQ	0	22:19:44.115	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=2 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+LQ	0	22:19:44.115	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=2 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+ML	0	22:19:44.115	DeltaGreen	DeltaGreen|CHECK logical_and_native_balance ok=1
+MI	0	22:19:44.115	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=1 p=4 kind=23 count=4 offset=0
+PD	0	22:19:44.115	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+CE	0	22:19:44.225	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=5 p=4 kind=23 count=4 offset=0
+MI	0	22:19:44.225	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+IE	0	22:19:44.473	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=15 p=4 kind=23 count=4 offset=0
+PM	0	22:19:44.473	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+IR	0	22:19:44.580	DeltaGreen	DeltaGreen|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+PS	0	22:19:44.580	DeltaGreen	DeltaGreen|CHECK cache_1500 ok=1
+MD	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK latest_1500_m1 ok=1
+KS	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK stale_1500_m1 ok=1
+NJ	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK reverse_1500_m1 ok=1
+IL	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK future_1500_m1 ok=1
+KD	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK invalid_1500_m1 ok=1
+IS	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK once_1500_m1 ok=1
+OJ	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK latest_1500_m5 ok=1
+EL	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK stale_1500_m5 ok=1
+LD	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK reverse_1500_m5 ok=1
+GR	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK future_1500_m5 ok=1
+QF	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK invalid_1500_m5 ok=1
+CQ	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK once_1500_m5 ok=1
+NK	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK latest_1500_m15 ok=1
+JM	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK stale_1500_m15 ok=1
+IE	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK reverse_1500_m15 ok=1
+PD	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK future_1500_m15 ok=1
+DS	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK invalid_1500_m15 ok=1
+PE	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK once_1500_m15 ok=1
+OQ	0	22:19:44.581	DeltaGreen	DeltaGreen|CHECK monotonic_1500 ok=1
+QE	0	22:19:44.581	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+PF	0	22:19:44.581	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+HD	0	22:19:44.581	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+JF	0	22:19:44.581	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=1 p=4 kind=23 count=4 offset=0
+KM	0	22:19:44.581	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+GS	0	22:19:44.692	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=5 p=4 kind=23 count=4 offset=0
+QR	0	22:19:44.692	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+EO	0	22:19:44.800	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=15 p=4 kind=23 count=4 offset=0
+LD	0	22:19:44.800	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+JH	0	22:19:44.909	DeltaGreen	DeltaGreen|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+PJ	0	22:19:44.910	DeltaGreen	DeltaGreen|CHECK cache_1499 ok=1
+NM	0	22:19:44.910	DeltaGreen	DeltaGreen|CHECK latest_1499_m1 ok=1
+DE	0	22:19:44.910	DeltaGreen	DeltaGreen|CHECK stale_1499_m1 ok=1
+NM	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK reverse_1499_m1 ok=1
+IK	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK future_1499_m1 ok=1
+KM	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK invalid_1499_m1 ok=1
+IJ	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK once_1499_m1 ok=1
+OS	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK latest_1499_m5 ok=1
+EG	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK stale_1499_m5 ok=1
+DO	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK reverse_1499_m5 ok=1
+OH	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK future_1499_m5 ok=1
+QO	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK invalid_1499_m5 ok=1
+CH	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK once_1499_m5 ok=1
+FE	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK latest_1499_m15 ok=1
+RR	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK stale_1499_m15 ok=1
+IJ	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK reverse_1499_m15 ok=1
+HM	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK future_1499_m15 ok=1
+LI	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK invalid_1499_m15 ok=1
+HN	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK once_1499_m15 ok=1
+OJ	0	22:19:44.911	DeltaGreen	DeltaGreen|CHECK monotonic_1499 ok=1
+RL	0	22:19:44.911	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+GM	0	22:19:44.911	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+ON	0	22:19:44.911	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+QO	0	22:19:44.911	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=1 p=4 kind=23 count=4 offset=0
+LF	0	22:19:44.911	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=1 p=4 gen=1 handle=10 owners=1 reason=new_cand
+QH	0	22:19:45.020	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=5 p=4 kind=23 count=4 offset=0
+GK	0	22:19:45.020	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=5 p=4 gen=1 handle=11 owners=1 reason=new_cand
+NF	0	22:19:45.127	DeltaGreen	DeltaGreen|PARAM run=reg phase=1500 slot=1 tf=15 p=4 kind=23 count=4 offset=0
+CK	0	22:19:45.127	DeltaGreen	DeltaGreen|HANDLE run=reg phase=1500 slot=1 tf=15 p=4 gen=1 handle=12 owners=1 reason=new_cand
+HG	0	22:19:45.236	DeltaGreen	DeltaGreen|COMMIT run=reg phase=1500 slot=1 gen=1 p=4 h0=10 h1=11 h2=12
+KL	0	22:19:45.237	DeltaGreen	DeltaGreen|START cut=1470 slot=1 tf=1 open=978395340 gen=1 dir=1 equal=0 ledger=0
+CL	0	22:19:45.237	DeltaGreen	DeltaGreen|CHECK baseline_unused ok=1
+PG	0	22:19:45.237	DeltaGreen	DeltaGreen|NEXT cut=1485 slot=1 tf=1 open=978396240 dir=1 delivered=1 duplicate=0 ledger=1
+IE	0	22:19:45.238	DeltaGreen	DeltaGreen|CHECK next_once ok=1
+EM	0	22:19:45.238	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=1 gen=1 handle=10 owners=0 ack=1 reason=drop
+DN	0	22:19:45.238	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=5 gen=1 handle=11 owners=0 ack=1 reason=drop
+LM	0	22:19:45.238	DeltaGreen	DeltaGreen|RELEASE run=reg phase=1500 slot=1 tf=15 gen=1 handle=12 owners=0 ack=1 reason=drop
+GP	0	22:19:45.238	DeltaGreen	DeltaGreen|END mode=Green rows=90 checks=66 failures=0 acquired=100 kept=15 released=85 acks=85 rejected_acks=0

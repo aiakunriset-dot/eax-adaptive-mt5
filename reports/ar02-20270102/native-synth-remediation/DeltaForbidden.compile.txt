@@ -1,0 +1,12 @@
+
+
+DeltaForbidden.mq5 : information: compiling DeltaForbidden.mq5
+DeltaForbidden.mq5 : information: including DeltaKernel.mqh
+DeltaKernel.mqh : information: including Manufactured.mqh
+DeltaKernel.mqh : information: including DeltaChecks.mqh
+DeltaKernel.mqh(1003,19) : error 256: undeclared identifier 'TestSeamDeliver'
+DeltaKernel.mqh(1003,41) : error 149: ',' - unexpected token
+DeltaKernel.mqh(1003,35) : error 152: 'sample' - some operator expected
+DeltaKernel.mqh(1003,42) : error 149: 'true' - unexpected token
+DeltaKernel.mqh(1003,47) : error 149: ')' - unexpected token
+Result: 5 errors, 0 warnings
