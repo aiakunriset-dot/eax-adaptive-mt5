@@ -1,0 +1,41 @@
+{
+  "RED": {
+    "raw_experts_sha256": "3f8eab1d3d250ce9f295e4aeb6997ac97f76b1b6573810c55ded02b2a02cd168",
+    "raw_terminal_sha256": "a428cfe207fab0e7bf16f9f6e91c751dad89767922df668a5da564ea77725fbe",
+    "terminal_sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+    "history_chart_account_files": 0,
+    "ex5_verified": true
+  },
+  "GREEN": {
+    "raw_experts_sha256": "3ddc86d327fa5f8edfb3d9db2ba56c19371c42aac12f54a3de0a14679579dbd2",
+    "raw_terminal_sha256": "446d5a10a4fd426a3a3cdc97761a89d14a6b2fdc00551474cace7da46e9da637",
+    "terminal_sha256": "fd9bbf7214ed3583c49af6816f243ff68245c1754e054b7a3dfb7b82e544cd82",
+    "history_chart_account_files": 0
+  },
+  "compiled": {
+    "AR02Green": {
+      "exit_code": 1,
+      "compiler": "Result: 0 errors, 0 warnings, 4501 ms elapsed, cpu='X64 Regular'",
+      "raw_compiler_log_sha256": "7d0d62085a3e505b98084dabd5a93e26f60aad2e408d1d9445379014044f833d",
+      "ex5_build_and_dispatched_sha256": "e65ba2c2f28a075b633e8b56b02831598f9ee87f6cd599c1fed180334544772b"
+    },
+    "AR02Identity": {
+      "exit_code": 1,
+      "compiler": "Result: 0 errors, 0 warnings, 7549 ms elapsed, cpu='X64 Regular'",
+      "raw_compiler_log_sha256": "95387f94167f29a3c8c556053710fd116b7683d437c09292df19dcb018185d4c",
+      "ex5_build_and_dispatched_sha256": "c713deb32c6bff64b4371b9101af60d4060c7e00cd7a1315b65d8401f41d6760"
+    },
+    "AR02Generation": {
+      "exit_code": 1,
+      "compiler": "Result: 0 errors, 0 warnings, 7961 ms elapsed, cpu='X64 Regular'",
+      "raw_compiler_log_sha256": "6053560d8731f49e053e27908c327694c31aca67f5a7c7ec4df3425d4f9eed37",
+      "ex5_build_and_dispatched_sha256": "6fd87ed3915dd9d1f1f7ed90a5dec36d8cf9f55efd33e7a36e1d336739ccb934"
+    },
+    "AR02Ledger": {
+      "exit_code": 1,
+      "compiler": "Result: 0 errors, 0 warnings, 6645 ms elapsed, cpu='X64 Regular'",
+      "raw_compiler_log_sha256": "bd02eae202ee07ad2ced48e406f6661365128c5b98d1b24a0fb031b2880fa055",
+      "ex5_build_and_dispatched_sha256": "b503575cd0851f61018015bbdf9c108ad0436dbe5f16d88cacdf891d2df74683"
+    }
+  }
+}

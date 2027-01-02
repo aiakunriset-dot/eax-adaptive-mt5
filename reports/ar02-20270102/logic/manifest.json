@@ -1,0 +1,22 @@
+{
+  "AR02Generation.compile.txt": "bd698502fd3e733994206834589896091a5c1c90ac3471411c8d31ff796b8536",
+  "AR02Generation.mq5": "645c360bbde5ebc147a032f2b8b1f7d96b53ce3f68e456a2c4679ba014f802f0",
+  "AR02Green.compile.txt": "f9dd4049ea01c91b50fc87c4cd195a1761d3ac5458b6cfa7f038fbd2ff6f34f3",
+  "AR02Green.mq5": "e4c7682129416955809549fa518e1c73a0981c2f0efc6853213b4353c3a252f9",
+  "AR02Identity.compile.txt": "6c106fc17209d873e79c969a91163d2d8bc5a9a06aa5572c6bacfa0b3843254b",
+  "AR02Identity.mq5": "2724d151720a19dedc34e93dcb42de19e41cbb59ea08dfa2fd482264eba4cb7d",
+  "AR02Ledger.compile.txt": "db2487de430746c22e8bc27f5406c7168ef09bd33367a01a30ce86719dd65b8d",
+  "AR02Ledger.mq5": "165c31a1a25d4ddffdef6f49ce13dd0218f6dc4c31b1f4169191bbd6512a1e10",
+  "AR02Logic.mqh": "81cc28fe4aac2b68f2da2c0fc0af40c6f20b67c5921d832219393cff20147dcf",
+  "AR02Red.mq5": "f60818afa160de7486aef0f3243f8ac11449e4a2a9ec03dc28756bc51d47bc76",
+  "compile.log.txt": "d3238f6c4ccdde9d1593d94216d4f2f2e0f6325bba108d480d420f21b9cb1e50",
+  "GREEN.native.txt": "239de45da0a5cd6f17e90f1acb02b44d6f50ac6dd5c79044994512a0fc79abf2",
+  "GREEN.terminal.txt": "deb5ba1e4670babce5b7422d6c12fa165dc201b5482e560ea092aa1ec0e74c4e",
+  "original-to-red.diff": "023f80a036b653119e432bbeb6067f825621eee53d7d85e2e2b79672cabb82a8",
+  "red-to-green.diff": "ea59dc833df9eebe55286bd7d34379ca1beeda6face6199918d7c8bfaba21c8e",
+  "RED.native.txt": "9fc9c7de6162d18246ff4f5ebbda4388c119694beabfd2c8711b6cde18dbc8d6",
+  "RED.terminal.txt": "c3e11e7bc32512afdfa08260b215552bc6f2ffeb0dbab68d043deac9464e66df",
+  "runtime-provenance.json": "075c04e94e6ebd1dda9b4fb740dcab0e32a85989ce47ace08a8ceb8df7dd1558",
+  "verification.json": "ad35a57de5d2857a9a6c3084f7fabdde8e0b42ecd86352ba068dbbaf3792f1ad",
+  "verify_runtime.py": "5354ffbc6510e2951b2c4c5b187c4e4db57d512e46cd3bed21c82d7b867a9cbb"
+}

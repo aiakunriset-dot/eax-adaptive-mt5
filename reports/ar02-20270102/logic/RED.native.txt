@@ -1,0 +1,44 @@
+LL	0	17:25:13.266	AR02Red	AR02Red|BEGIN synthetic lifecycle RED
+IK	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=1 tf=1 id=101
+LR	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=1 tf=5 id=102
+DK	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=1 tf=15 id=103
+CM	0	17:25:13.266	AR02Red	AR02Red|CHECK peer_setup ok=1
+GG	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=1 provider=0 g=1 tf=1 id=104
+LN	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=1 provider=0 g=1 tf=5 id=105
+FG	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=1 provider=0 g=1 tf=15 id=106
+MI	0	17:25:13.266	AR02Red	AR02Red|CHECK active_setup ok=1
+OQ	0	17:25:13.266	AR02Red	AR02Red|CHECK B1_precondition ok=1
+CQ	0	17:25:13.266	AR02Red	AR02Red|RELEASE slot=1 handle=104 ack=1
+RN	0	17:25:13.266	AR02Red	AR02Red|RELEASE slot=1 handle=105 ack=1
+IF	0	17:25:13.266	AR02Red	AR02Red|RELEASE slot=1 handle=106 ack=1
+NS	0	17:25:13.266	AR02Red	AR02Red|HANDLE slot=1 provider=1 g=2 tf=1 id=107
+LD	0	17:25:13.266	AR02Red	AR02Red|RELEASE slot=1 handle=107 ack=1
+RP	0	17:25:13.267	AR02Red	AR02Red|ABORT slot=1 g=2 failed_tf=1
+JD	0	17:25:13.267	AR02Red	AR02Red|B1 switched=0 bound=0 gen=1->2 handle=104->-1 accepts=0
+CL	0	17:25:13.267	AR02Red	AR02Red|CHECK B1_fault_injected ok=1
+MG	0	17:25:13.267	AR02Red	AR02Red|CHECK B1_preserve ok=0
+PM	0	17:25:13.267	AR02Red	AR02Red|CHECK B1_peer ok=1
+EK	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_first ok=1
+FN	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_immediate_duplicate ok=1
+DE	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=101 ack=1
+KR	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=102 ack=1
+RJ	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=103 ack=1
+GO	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=1 g=2 tf=1 id=108
+LE	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=1 g=2 tf=5 id=109
+KO	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=1 g=2 tf=15 id=110
+QP	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_switch ok=1
+GF	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=108 ack=1
+RN	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=109 ack=1
+LG	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=110 ack=1
+KR	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=3 tf=1 id=111
+JH	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=3 tf=5 id=112
+RL	0	17:25:13.267	AR02Red	AR02Red|HANDLE slot=2 provider=0 g=3 tf=15 id=113
+EF	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_return ok=1
+OL	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_precondition ok=1
+CH	0	17:25:13.267	AR02Red	AR02Red|B2 open=1797416100 gen=1->3 identity_match=1 accepts=1 second_delivery=1
+QK	0	17:25:13.267	AR02Red	AR02Red|CHECK B2_replay ok=0
+OO	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=111 ack=1
+HG	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=112 ack=1
+ML	0	17:25:13.267	AR02Red	AR02Red|RELEASE slot=2 handle=113 ack=1
+JE	0	17:25:13.267	AR02Red	AR02Red|CHECK logical_balance ok=1
+RL	0	17:25:13.267	AR02Red	AR02Red|END failures=2 created=13 released=13 kept=0 synthetic_acks=13
