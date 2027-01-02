@@ -1,0 +1,9 @@
+{
+  "isError": false,
+  "content": [
+    {
+      "type": "text",
+      "text": "Compilation succeeded: 0 errors, 0 warnings found.\ninfo: C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\982ADF22C7D4C6550E6794872457D9FE\\MQL5\\Experts\\EAX_D05Delta_20270101\\D05DeltaR01.mq5\ninfo: generating code\ninfo: code generated\ninfo: 0 errors, 0 warnings, 5292 ms elapsed, cpu='AVX2 + FMA3'\n"
+    }
+  ]
+}

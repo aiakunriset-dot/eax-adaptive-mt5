@@ -1,0 +1,9 @@
+# EAX-D05-C · Isolated PIN compatibility
+
+SOP-EAX-20270101-01. Risk-critical proof logic. Owner authorized the JackJill v1.02 internal resource branch and native, non-trading confirmation. Requirement references are MDR-20270101-01/02, TS-03, and the [D05-B independent review](../../docs/notion-migration/d05-latest-review.md), C1–C4.
+
+1. Verify the latest resource tree, original bytes and private authorization. Record source vs EX5 provenance and static contracts. Reference inputs: current TF, close, double period 20.0, int RMS 81, canvas off. Test actual buffer 2/3 accessibility and signal domain. Use direct per-TF handles to avoid the forming-HTF projection path.
+2. RED: exercise invalid static requests against a valid binding, stale observations, an advanced decision quote and an earlier source bar. Confirm failures arise from the missing guards. GREEN: validate the static request before touching active ownership; invalidate on real binding changes; accept only current epoch, quote, identity and closed source bar. Add per-guard controls that exercise the same fixture.
+3. Run native MACD → JackJill → MACD with a live peer and native failure paths. Test real missing file and JackJill rejected OnInit, runtime partial rebind and rollback, duplicate acceptance, warmup and identity change. Verify release attempts separately from logical ownership and native ACK.
+4. Compare chart and Strategy Tester at fixed historical source bars. Capture early and late tester samples at an immutable cutoff and show a forming-bar control is detected. Record history first, bars, shift and numerical tolerance. Any left-history truncation or repaint scenario outside the observed prefix stays open.
+5. Package source, diff, commands, SHA-256, raw native journals and a strict offline verifier. Submit to Claude for independent audit via GitHub. Candidate scope stays separate from the adoption matrix.

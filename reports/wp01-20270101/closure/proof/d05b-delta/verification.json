@@ -1,0 +1,304 @@
+﻿{
+  "runs": {
+    "D05DeltaRed2-chart": {
+      "checks": 34,
+      "failed": [
+        "causal_data_required",
+        "controlled_unattested_positive_inputs",
+        "disconnect",
+        "drop_keeps_peer_alias",
+        "duplicate_frame",
+        "missing_directional_frame",
+        "missing_permission_frame",
+        "old_epoch",
+        "old_generation",
+        "peer_reads_after_drop_and_rollback",
+        "period_only_rebind",
+        "prior_bar_gap",
+        "restored_but_old_observation_rejected",
+        "rollback_keeps_peer_alias",
+        "tf_only_rebind",
+        "unsynchronized",
+        "wrong_attested_quote",
+        "wrong_tf_identity",
+        "wrong_typed_identity"
+      ],
+      "journal_rows": 49,
+      "resources": {
+        "failures": 19,
+        "stage": 2,
+        "attempts_release": 9,
+        "acks": 8,
+        "rejects": 1,
+        "kept": 0,
+        "created": 9,
+        "released": 9,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "c6a7f59ea39c7221b30a3e7f2ecf9bce4cb80e21b7ff4bbff85202dee6f5e1a5",
+        "mq5": "c6a7f59ea39c7221b30a3e7f2ecf9bce4cb80e21b7ff4bbff85202dee6f5e1a5",
+        "ex5": "b5e7b8e8f5cee907a006a75d2e9f71d5e1ccc9e0932db00c920bec8f5c2780f6"
+      },
+      "sample_rows": 7
+    },
+    "D05DeltaGreen-chart": {
+      "checks": 39,
+      "failed": [],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 0,
+        "stage": 4,
+        "attempts_release": 19,
+        "acks": 19,
+        "rejects": 0,
+        "kept": 2,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+        "mq5": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+        "ex5": "43c86118de9d94a659cc4d77c33a53f2fa9da5cc5b58cbc0bc551b5357f8d7f5"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaGreen-tester": {
+      "checks": 39,
+      "failed": [],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 0,
+        "stage": 4,
+        "attempts_release": 19,
+        "acks": 19,
+        "rejects": 0,
+        "kept": 2,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+        "mq5": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+        "ex5": "43c86118de9d94a659cc4d77c33a53f2fa9da5cc5b58cbc0bc551b5357f8d7f5"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaR01-chart": {
+      "checks": 39,
+      "failed": [
+        "native_changed_identity_read",
+        "period_only_rebind",
+        "restored_but_old_observation_rejected",
+        "tf_only_rebind"
+      ],
+      "journal_rows": 86,
+      "resources": {
+        "failures": 4,
+        "stage": 4,
+        "attempts_release": 10,
+        "acks": 10,
+        "rejects": 0,
+        "kept": 2,
+        "created": 12,
+        "released": 12,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "5bd9d4a80c8872fefbd8a7de4ee062fe2d109b4e87eb839721fd1e88a45c9838",
+        "mq5": "5bd9d4a80c8872fefbd8a7de4ee062fe2d109b4e87eb839721fd1e88a45c9838",
+        "ex5": "0ddb00e7c8bdae6b0caabe0d5a5ee0c3f57b8dd0534dd54af1059604d24b3ffe"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaR02-chart": {
+      "checks": 39,
+      "failed": [
+        "causal_data_required",
+        "controlled_unattested_positive_inputs",
+        "disconnect",
+        "old_epoch",
+        "old_generation",
+        "reconnect_rejects_old_r1_attestation",
+        "unsynchronized",
+        "wrong_attested_quote"
+      ],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 8,
+        "stage": 4,
+        "attempts_release": 19,
+        "acks": 19,
+        "rejects": 0,
+        "kept": 2,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "62d98a1b80c3cb86c18397457ad3de80dbf94057d4c497863aa632c43a4fac40",
+        "mq5": "62d98a1b80c3cb86c18397457ad3de80dbf94057d4c497863aa632c43a4fac40",
+        "ex5": "330b1d2a2a1a2e91d2d0d1ec943d319b3fcdc24d2a45a8e063c7d9e3597ec441"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaR03-chart": {
+      "checks": 39,
+      "failed": [
+        "drop_keeps_peer_alias",
+        "peer_reads_after_drop_and_rollback",
+        "rollback_keeps_peer_alias"
+      ],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 3,
+        "stage": 4,
+        "attempts_release": 21,
+        "acks": 20,
+        "rejects": 1,
+        "kept": 0,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "d300be7d992b62bd21faad93fb37083e354ea7fc75962a4fbf96f74ab8ebf3f0",
+        "mq5": "d300be7d992b62bd21faad93fb37083e354ea7fc75962a4fbf96f74ab8ebf3f0",
+        "ex5": "63c7e50de081aba8adc37ae6765859ec2448aada4e1e129e0e3a0f0de80b7e74"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaR04-chart": {
+      "checks": 39,
+      "failed": [
+        "duplicate_frame",
+        "missing_directional_frame",
+        "missing_permission_frame"
+      ],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 3,
+        "stage": 4,
+        "attempts_release": 19,
+        "acks": 19,
+        "rejects": 0,
+        "kept": 2,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "52dbb9f237231265b9371b7fc6bed059462f6e06c6b3ac1bdd8c3026c490777d",
+        "mq5": "52dbb9f237231265b9371b7fc6bed059462f6e06c6b3ac1bdd8c3026c490777d",
+        "ex5": "014e6cbc1c3171444b1f7f1fd791c2132cab4b4f6e6b4d6c4088c7104941a590"
+      },
+      "sample_rows": 13
+    },
+    "D05DeltaR06-chart": {
+      "checks": 39,
+      "failed": [
+        "prior_bar_gap"
+      ],
+      "journal_rows": 107,
+      "resources": {
+        "failures": 1,
+        "stage": 4,
+        "attempts_release": 19,
+        "acks": 19,
+        "rejects": 0,
+        "kept": 2,
+        "created": 21,
+        "released": 21,
+        "owned": 0
+      },
+      "hashes": {
+        "local": "8aa5368d5433ddb6a96c029d3a270c2240f9ad59b8581675535a6c1cab589081",
+        "mq5": "8aa5368d5433ddb6a96c029d3a270c2240f9ad59b8581675535a6c1cab589081",
+        "ex5": "c1acd5d18d24e794a8fc87c4b3def116664c9ca451860bbafd62074e7d9ade9c"
+      },
+      "sample_rows": 13
+    }
+  },
+  "parity": {
+    "rows": 13,
+    "unique_samples": 10,
+    "cutoffs": [
+      "1797416160"
+    ],
+    "max_buffer_delta": 5.400124791776761e-13,
+    "tolerance": 1e-10
+  },
+  "tester_report": {
+    "run_id": "7725799948364186203",
+    "generated_bars": 616,
+    "generated_ticks": 2438,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": 0.0,
+    "deals": 0,
+    "trades": 0
+  },
+  "sha256": {
+    "cases.mqh": "cba0ea962b8c160708a8f0b928a6e3116ceb0c0446fb594851f49bf89770ede1",
+    "D05DeltaGreen.mq5": "0349db0ce767971d6722edf2277fbb53fce406a789ffb503683eaa16e7520a17",
+    "D05DeltaR01.mq5": "5bd9d4a80c8872fefbd8a7de4ee062fe2d109b4e87eb839721fd1e88a45c9838",
+    "D05DeltaR02.mq5": "62d98a1b80c3cb86c18397457ad3de80dbf94057d4c497863aa632c43a4fac40",
+    "D05DeltaR03.mq5": "d300be7d992b62bd21faad93fb37083e354ea7fc75962a4fbf96f74ab8ebf3f0",
+    "D05DeltaR04.mq5": "52dbb9f237231265b9371b7fc6bed059462f6e06c6b3ac1bdd8c3026c490777d",
+    "D05DeltaR06.mq5": "8aa5368d5433ddb6a96c029d3a270c2240f9ad59b8581675535a6c1cab589081",
+    "D05DeltaRed.mq5": "829089ffe7c70fb5672698b60946c419058decbd4db60741b3aba1c6f82ba6f7",
+    "D05DeltaRed2.mq5": "c6a7f59ea39c7221b30a3e7f2ecf9bce4cb80e21b7ff4bbff85202dee6f5e1a5",
+    "driver.mqh": "a62697c7d352ecd70a638651bacf0a296512a6cd5da6f9bcf6cac06961e78e88",
+    "Green.mq5.in": "d3be662ccaa28a39404a103286b43252f159ffd88ab216f22b4ee8d0fa8d601b",
+    "logs/D05DeltaGreen-chart-chart.json": "1569185f724f716edc97dba5a2cfa90a507ae059e7b9c85bd5a3fdebeb56527a",
+    "logs/D05DeltaGreen-chart-closed.json": "b0e22477268f144b698b72ee8f2fb2e3950dc4270e571345f5a741a12feb10a0",
+    "logs/D05DeltaGreen-chart-compile.json": "0a52c04dd0b4b52894c35a1e5ff429167de6ed916962d8c77a7dc9b047bc45c4",
+    "logs/D05DeltaGreen-chart-hashes.json": "dc546d398772d05f2dfa3391c17caa9345c9ee7f361693a96b2eab8a057722de",
+    "logs/D05DeltaGreen-chart-journal.json": "40615905863dd4191fbdc21e8ccae3706fa5456c6efccdddd22516ae873e4104",
+    "logs/D05DeltaGreen-tester-hashes.json": "dc546d398772d05f2dfa3391c17caa9345c9ee7f361693a96b2eab8a057722de",
+    "logs/D05DeltaGreen-tester-journal.json": "becca020e8eba17a1c6e6335607b50d18f396f7dc1f3b5df6ab17c5ce84155c2",
+    "logs/D05DeltaGreen-tester-report.json": "b2f9325bcc02090d096f1703b95060606826e97c9aa8e77cd012f5842d2331af",
+    "logs/D05DeltaGreen-tester-run.json": "c49fc342bbce0d0c2917d6e59ee8ad6b771458c5f9b02af8591f4fdbfa597d04",
+    "logs/D05DeltaGreen-tester-wait.json": "62d25d38184af9548595dc20a4ae790d85b14a2b83680e1e67eb36e268cf300b",
+    "logs/D05DeltaR01-chart-chart.json": "c158f04673e45a2181f1a571955e374f7d040ea89bf217f7191e07c7f90c0b2c",
+    "logs/D05DeltaR01-chart-closed.json": "5ff7b4ae2e65e136ead0afdc02f75f761119cd3ce5c09a0af466cdf5f5c5ecfd",
+    "logs/D05DeltaR01-chart-compile.json": "c3d52cc9b7998f72a6db182e128fac1e562394c084b6bde7b20061aa47215a60",
+    "logs/D05DeltaR01-chart-hashes.json": "391395bb46f247f444a29bca760e5d2a4e3fce2e42f81584df56cef257836b39",
+    "logs/D05DeltaR01-chart-journal.json": "de215d3346b54323222113ef04c18601c6045cc0e9f3da7e33bf19870985828c",
+    "logs/D05DeltaR02-chart-chart.json": "1b14c37454b740e34a1b5700f2de81b3e771bd1d17160db07fc8fc9d2dc11fc9",
+    "logs/D05DeltaR02-chart-closed.json": "6adbd783aa28ec994846e84c0041e9076422971e83f4ee943366a342e61fa9c7",
+    "logs/D05DeltaR02-chart-compile.json": "18eb6277bbb16f1ec8e00caf0441dd7722a0bd174f0deb83bb9872008e12ccb2",
+    "logs/D05DeltaR02-chart-hashes.json": "629a3e25d48585356c357085e36d8317e88d5273b06b7f43345878380606b3c1",
+    "logs/D05DeltaR02-chart-journal.json": "28c395c5ddf0c2dcc5e2eb20b8aae6430b780516057b75875296519def5b0ec6",
+    "logs/D05DeltaR03-chart-chart.json": "3b6facf6fefca0b51472f1ab4366b1c56a79e77a78993316a0e68af00d2e6a46",
+    "logs/D05DeltaR03-chart-closed.json": "9f2a2779efa57c248742ce85c65134521fa1ee889fa03a87fd8160395200c232",
+    "logs/D05DeltaR03-chart-compile.json": "3a04af99e34708f29c097e44a66be195841965fea6fab2b2dd4a4e5d6eda80a4",
+    "logs/D05DeltaR03-chart-hashes.json": "e7668dbc73b927c98883de3f4bdab74f5b30756417a5667d98893d3a6c9f6066",
+    "logs/D05DeltaR03-chart-journal.json": "dfd99c07757076f86f8b81a945536719cf9a578069c0374360c899d3110935cd",
+    "logs/D05DeltaR04-chart-chart.json": "308453bb43bc1be7ef090b1ed2ccfcf9a8f9bc80a292d0ea94bf94b662c9340e",
+    "logs/D05DeltaR04-chart-closed.json": "db68985b8e8bc67da3d1d28149b703d9c8419ad8bb41a4ea7fb6d258debe97f8",
+    "logs/D05DeltaR04-chart-compile.json": "100db0d8eca3da9b516011469a2e8365ce9a73bfdbbb3a4aafa043c3ca8c6269",
+    "logs/D05DeltaR04-chart-hashes.json": "7aace7b1ff2842a8d3539a2179a43cc94bf37b26c5141ae92fbc0db5e15fd72a",
+    "logs/D05DeltaR04-chart-journal.json": "a6da96926c928834d83f527c981e184fd25bec6c51709caf5e6eeb70190207a2",
+    "logs/D05DeltaR06-chart-chart.json": "a59548206fa71fce683ea69a3310ae4559efacf47fea38b4e423bee92e24fd35",
+    "logs/D05DeltaR06-chart-closed.json": "80358c79e62c6d7d3361eafcace98b7ed59d86d77ec6b3963c14a6e31e87ae37",
+    "logs/D05DeltaR06-chart-compile.json": "a07f0725603e4c96bd1aec472c256e5482924e7424042f24124e6c6fa6766c4b",
+    "logs/D05DeltaR06-chart-hashes.json": "8c96a87c24417da92511ba178901f16a64233536ea3ee3c49c7609e1f1cdd9f0",
+    "logs/D05DeltaR06-chart-journal.json": "ae2ff80da46e553c8f8cfe2d79d500ec01801d8baf205b7cc2e46e956f4e486c",
+    "logs/D05DeltaRed-chart-compile.json": "54c4ea08ac6002ba0d732526ee3342836249e5502a159be960776dd3c7a31ee9",
+    "logs/D05DeltaRed2-chart-chart.json": "92e58611356ab907a05998566da3b105c7c1ddd82db554a398b1fb702c99e763",
+    "logs/D05DeltaRed2-chart-closed.json": "8b6b3de9938641190260b1878798eaf4612aea271b8ce304aae310542f0b79f7",
+    "logs/D05DeltaRed2-chart-compile.json": "7b1921b9c14194d930423babe8193e00bbb256bd4cb6ab936bd696f90b972ce2",
+    "logs/D05DeltaRed2-chart-hashes.json": "cdf5c034c3a234afd0afa47b1b6397ea96f28a44c73e5d5ee46744205f6ded01",
+    "logs/D05DeltaRed2-chart-journal.json": "b6dd8971e5adcc7464562473fa379c715f86990da35ec5b946e45bcbeecf06b7",
+    "RED-to-GREEN.diff": "693ada2162f47eea28ab174e72332a35cd38682a64c97ed2e4392805c41ee0f6",
+    "Red.mq5.in": "abed330ab2eee95e3bc20d3a8983fb70a646c117b977d8d10cc61f50c6a310b4",
+    "render_red.py": "e9788d27028d782ff54631dfa5b417838cc34df7a0618ec9946b9f7e803e8045",
+    "REPORT.md": "7e24017ba95ac4d46766812e9b4443eca3923e176501923acb124df58d39d5bb",
+    "run_native.py": "8bbc6bc3af163e433879abc7b3ccb9eed303b8861335ca15b5aac67084286e28",
+    "verify.py": "1c68c65d8923aef93028edbb7b7e0c3b7edc0691ea0f07f5c890a947cee7a446"
+  }
+}

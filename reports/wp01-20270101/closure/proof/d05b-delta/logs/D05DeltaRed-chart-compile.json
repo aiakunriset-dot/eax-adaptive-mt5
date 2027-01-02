@@ -1,0 +1,9 @@
+{
+  "isError": false,
+  "content": [
+    {
+      "type": "text",
+      "text": "Compilation succeeded: 0 errors, 1 warnings found.\ninfo: C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\982ADF22C7D4C6550E6794872457D9FE\\MQL5\\Experts\\EAX_D05Delta_20270101\\D05DeltaRed.mq5\nwarning: declaration of 'attempts' hides global variable, C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\982ADF22C7D4C6550E6794872457D9FE\\MQL5\\Experts\\EAX_D05Delta_20270101\\D05DeltaRed.mq5(236:8)\ninfo:    see previous declaration of 'attempts', C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\982ADF22C7D4C6550E6794872457D9FE\\MQL5\\Experts\\EAX_D05Delta_20270101\\D05DeltaRed.mq5(264:13)\ninfo: generating code\ninfo: code generated\ninfo: 0 errors, 1 warnings, 6717 ms elapsed, cpu='AVX2 + FMA3'\n"
+    }
+  ]
+}

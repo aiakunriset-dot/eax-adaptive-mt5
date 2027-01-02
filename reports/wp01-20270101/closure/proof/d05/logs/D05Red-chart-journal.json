@@ -1,0 +1,372 @@
+{
+  "records_count": 61,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|INIT build=6410 tester=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK same_tick_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK frozen got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK delayed_advances got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK backlog_wrong_attested_tick got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK disconnect got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK disconnect_with_prior_valid_proof got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reconnect_reject_old_epoch got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reconnect_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reinit_reject_old_epoch got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reinit_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reload_reject_old_generation got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK not_synchronized got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK noncausal got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK quote_at_close got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK quote_before_close got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK quote_from_future got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK crossed_quote got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK zero_bid got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK warmup_boundary got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK warmup_exact got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK short_copy got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK empty_buffer got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK valid_equal_none got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK valid_buy got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK valid_sell got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK mtf_buy got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK mtf_sell got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK mtf_disagree got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK mtf_none got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.339",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK mtf_invalid got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:01.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|BIND count=3 fast=12 generation=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE initial frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=15074 history_first=1709078400 bars=735776 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE initial frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=3035 history_first=1709078400 bars=150629 main=-0.000134478660577253 signal=-1.910716125280827e-05 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE initial frame=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 shift=1015 history_first=1709078400 bars=52947 main=-0.0004042595796063253 signal=-0.0004220730296783251 dir=1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|AND count=3 direction=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CLOCK tester=0 now=1798761599 estimated_server=1798798682000 quote=1798761469786 connected=1 sync=1 causal=1 attested=0 gate=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:02.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK operational_unattested_blocks got=1 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE reread frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=15074 history_first=1709078400 bars=735776 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE reread frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=3035 history_first=1709078400 bars=150629 main=-0.000134478660577253 signal=-1.910716125280827e-05 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE reread frame=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 shift=1015 history_first=1709078400 bars=52947 main=-0.0004042595796063253 signal=-0.0004220730296783251 dir=1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK identical_reload got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK invalid_reload got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|BIND count=1 fast=12 generation=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:03.340",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reload_one got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:04.362",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE one frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=15074 history_first=1709078400 bars=735776 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 gen=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:04.362",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK one_fresh_and_old_block got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:04.362",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|BIND count=2 fast=12 generation=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:04.362",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK reload_two got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:05.332",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE two frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=15074 history_first=1709078400 bars=735776 main=-0.0002414878460972325 signal=-0.0001598185190884898 dir=-1 gen=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:05.332",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|SAMPLE two frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=3035 history_first=1709078400 bars=150629 main=-0.000134478660577253 signal=-1.910716125280827e-05 dir=-1 gen=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:05.332",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|CHECK two_fresh got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:05.332",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|AND count=2 direction=-1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:18:05.332",
+      "source": "D05Red (EURUSD,M1)",
+      "message": "D05Red|END failures=7 stage=3"
+    }
+  ]
+}

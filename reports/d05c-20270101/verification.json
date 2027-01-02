@@ -1,0 +1,431 @@
+﻿{
+  "runs": {
+    "D05CProof-chart": {
+      "checks": 42,
+      "failed_assertions": [],
+      "journal_rows": 106,
+      "resources": {
+        "failures": "0",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "3cfb7a60847bed60764e97548bc805ca0fa8654036b2b62a0b7531c99e4035d7",
+        "ex5": "a1d953a2039b75f09b09709b1dffec1f8438996a14ec6c30ab55b0768689bc53",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CProof-tester": {
+      "checks": 38,
+      "failed_assertions": [],
+      "journal_rows": 91,
+      "resources": {
+        "failures": "0",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "3cfb7a60847bed60764e97548bc805ca0fa8654036b2b62a0b7531c99e4035d7",
+        "ex5": "a1d953a2039b75f09b09709b1dffec1f8438996a14ec6c30ab55b0768689bc53",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": "chart_only",
+      "invalid_initialization": "chart_only"
+    },
+    "D05CRed-chart": {
+      "checks": 36,
+      "failed_assertions": [
+        "duplicate_signal",
+        "duplicate_tf_preserved",
+        "freshness_advanced_quote",
+        "invalid_period_preserved",
+        "invalid_rms_preserved",
+        "old_native_rejected_after_restore",
+        "old_source_gap",
+        "stale_generation"
+      ],
+      "journal_rows": 88,
+      "resources": {
+        "failures": "8",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "a0df18ba463845e68788e65442308ffadd4be8efc6b43f90a7840a1f6b5963ce",
+        "ex5": "cd8e4874e6749198fb76d9cdd8f6b1e13134d3f72afa2ccfefded89f90e881bb",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CGreen-chart": {
+      "checks": 41,
+      "failed_assertions": [],
+      "journal_rows": 105,
+      "resources": {
+        "failures": "0",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "74bbf4f1b19c65300d41f476b78e0dffc7851cb0ad6dbe8d66d5bc5c09ba1843",
+        "ex5": "7aa636910badf3a39ddce044ba3b29454281d9fae4bc5ad3ad5c3c7526c0509e",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CStatic-chart": {
+      "checks": 41,
+      "failed_assertions": [
+        "duplicate_tf_preserved",
+        "invalid_period_preserved",
+        "invalid_rms_preserved"
+      ],
+      "journal_rows": 105,
+      "resources": {
+        "failures": "3",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "56d6768387cd10a8dbc5ef3ea6936388c84ba9fa3996f3fadcf0e81c6355cec1",
+        "ex5": "b9d08a016b830f38d75120b5ff5373952e549a49edab43da403a03ef88fd8e8d",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CFresh-chart": {
+      "checks": 39,
+      "failed_assertions": [
+        "changed_quote_no_delivery",
+        "freshness_advanced_quote"
+      ],
+      "journal_rows": 103,
+      "resources": {
+        "failures": "2",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "8fef741901efb1f9413ada4058d37cf6a06b54d4fb977c23ba10b2858ca09f84",
+        "ex5": "55c357bc0937d0e45294cb4cd8b18ef871c06686f770682590768e70468d1abe",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CGeneration-chart": {
+      "checks": 41,
+      "failed_assertions": [
+        "old_native_rejected_after_restore",
+        "stale_generation"
+      ],
+      "journal_rows": 105,
+      "resources": {
+        "failures": "2",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "de80ac122c0e453f26a5f1374e340f73afb0c9297043669f94cf510eb56ffebd",
+        "ex5": "9f440c08b9eac20379844b0616af5c0c97234a4c2cc780e17a9e94a3e2303920",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CDuplicate-chart": {
+      "checks": 41,
+      "failed_assertions": [
+        "duplicate_signal"
+      ],
+      "journal_rows": 105,
+      "resources": {
+        "failures": "1",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "c54db7c0f544b1640dfcad2980d418bf58fdb150877b5c88b596d5aa8034855c",
+        "ex5": "fe3d32d8ab96d8b376989ee37d4588da4852d7b7aea6ab5bc22435d88d460948",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CAlign-chart": {
+      "checks": 41,
+      "failed_assertions": [
+        "old_source_gap"
+      ],
+      "journal_rows": 105,
+      "resources": {
+        "failures": "1",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "7",
+        "ack": "9",
+        "rejected": "0"
+      },
+      "hashes": {
+        "source": "ab1a761d9162d353da7b7578c85c891994662fc8edde9dd92e5fa2ba59917dfd",
+        "ex5": "7d4db905999ddb47d6d3f99ab12bac4d1adc87a0a61c366a7632b69b4745ee05",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "16",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    },
+    "D05CShared-chart": {
+      "checks": 41,
+      "failed_assertions": [
+        "peer_after_custom_bind",
+        "peer_after_rollback",
+        "rollback_shared_handle_kept"
+      ],
+      "journal_rows": 106,
+      "resources": {
+        "failures": "3",
+        "stage": "4",
+        "created": "16",
+        "released": "16",
+        "kept": "0",
+        "ack": "13",
+        "rejected": "3"
+      },
+      "hashes": {
+        "source": "75ecb49df127256e4680387eee877ad1802e8579dd121ea39925632ca4327a52",
+        "ex5": "4f6b2fbecb973d96320ed644be48f745d463653b2cb35e87ff114b30d0f1896c",
+        "vendor_ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+      },
+      "missing": {
+        "handle": "-1",
+        "error": "4802"
+      },
+      "invalid_initialization": {
+        "handle": "13",
+        "create_error": "0",
+        "copied": "-1",
+        "bars": "0"
+      }
+    }
+  },
+  "vendor": {
+    "commit": "6ea9a765b7ae285cbaa8fea395914d8dff9edb9c",
+    "source": "f134768c53df9acfab85da4c9a871931d13eff93bccda1ee94134ee18d1385f3",
+    "ex5": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6"
+  },
+  "tester_report": {
+    "run_id": "7725844369162200495",
+    "generated_bars": 634,
+    "generated_ticks": 2510,
+    "symbol": "EURUSD",
+    "initial_deposit": 10000.0,
+    "withdrawal": 0.0,
+    "profit": 0.0,
+    "deals": 0,
+    "trades": 0
+  },
+  "parity": {
+    "rows": 15,
+    "unique_native_samples": 9,
+    "cutoff": "1797416160",
+    "max_abs_delta": 1.5720758028692217e-13,
+    "tolerance": 1e-10,
+    "prior_d05b_macd_delta": 0.0
+  },
+  "right_extension": {
+    "tester_closed_bars": 3,
+    "max_abs_delta": 0.0,
+    "period_change_max_abs_delta": 0.00014450253832265503
+  },
+  "initial_tester_attempt": {
+    "run_id": "7725842221265912488",
+    "generated_bars": 1434,
+    "generated_ticks": 5713,
+    "symbol": "EURUSD",
+    "error_id": 565,
+    "error_text": ""
+  },
+  "sha256": {
+    "ADOPTION.md": "dd02861b4f0d5ae868739614f79c967b6a4e3c20e56f4111ef10f170ca45e1af",
+    "cases.mqh": "e2d0250bb430c8c5140ae9d0b405091bb6a4018924d017d9958bdcb486aa909e",
+    "D05CAlign.mq5": "ab1a761d9162d353da7b7578c85c891994662fc8edde9dd92e5fa2ba59917dfd",
+    "D05CDuplicate.mq5": "c54db7c0f544b1640dfcad2980d418bf58fdb150877b5c88b596d5aa8034855c",
+    "D05CFresh.mq5": "8fef741901efb1f9413ada4058d37cf6a06b54d4fb977c23ba10b2858ca09f84",
+    "D05CGeneration.mq5": "de80ac122c0e453f26a5f1374e340f73afb0c9297043669f94cf510eb56ffebd",
+    "D05CGreen.mq5": "74bbf4f1b19c65300d41f476b78e0dffc7851cb0ad6dbe8d66d5bc5c09ba1843",
+    "D05CProof.mq5": "3cfb7a60847bed60764e97548bc805ca0fa8654036b2b62a0b7531c99e4035d7",
+    "D05CRed.mq5": "a0df18ba463845e68788e65442308ffadd4be8efc6b43f90a7840a1f6b5963ce",
+    "D05CShared.mq5": "75ecb49df127256e4680387eee877ad1802e8579dd121ea39925632ca4327a52",
+    "D05CStatic.mq5": "56d6768387cd10a8dbc5ef3ea6936388c84ba9fa3996f3fadcf0e81c6355cec1",
+    "initial_green.mq5.in": "d554d9fdd4fba67b0b2968eca24a2d85cd9385e4fb42d04ae4b168ade0309f43",
+    "inventory.py": "61b7781c43276baefc3dcf2342fabb5b8ea9fae306f7182809eff3c83e29b343",
+    "logs/D05CAlign-chart-chart.json": "cd34666d8141705939fd13babf227199b623726a48e658004d1a60456c8fdc1c",
+    "logs/D05CAlign-chart-closed.json": "6549b9d128b8a01be5a3f13d0d72d4eb0532c1c7450578f2de1f31c37888cf87",
+    "logs/D05CAlign-chart-compile.json": "a9f2a7af88ef951628a0c8d89f261eacd406795492ef944f106cbb06a8d75e86",
+    "logs/D05CAlign-chart-hashes.json": "46b29b2581c4b79d480bafd70e4508a555803ff72a8daead4531583ec4822638",
+    "logs/D05CAlign-chart-journal.json": "f5fa4e81d7fe63be1a06ca2d425ad4c4a5e5aaabba4e19d655142ea1320ec140",
+    "logs/D05CDuplicate-chart-chart.json": "252978b784f6276a7db4f50ac898f8456eacac31950a0301b06840c6b265cbb8",
+    "logs/D05CDuplicate-chart-closed.json": "27bfd029333702ccd7be33182530e11c565394a195421b1be28b5b116f2ff504",
+    "logs/D05CDuplicate-chart-compile.json": "93c1f08c6265133ef218f2bd1b29b6064e2ba16af2dc478b3b5f13cd5ce38446",
+    "logs/D05CDuplicate-chart-hashes.json": "4d0c1b020a1de0eb6e07a788460b1d8b1cedb6a31592fd824bf824a3aaa54294",
+    "logs/D05CDuplicate-chart-journal.json": "0159f3c50e1613a3d3194c2f6421a67ec978a12cce4aef7d0493b4c1faf2af3d",
+    "logs/D05CFresh-chart-chart.json": "2d57eb8b71a078ed1bd4c98cbbda3b79031ab3ef9d35cee14a1e6ab85f029113",
+    "logs/D05CFresh-chart-closed.json": "fccff6b95abc1fd7322b9fbe8a680ef017185d9bac956b45bc5f6e3269dd0b43",
+    "logs/D05CFresh-chart-compile.json": "25d447e22f7ccc44c298d7dd5b470a589f7b67f5c400b4917428a5261b9b127f",
+    "logs/D05CFresh-chart-hashes.json": "7760148035c8bbbe31be632258f29cbb78d131e5a57e78cb9847017afe910874",
+    "logs/D05CFresh-chart-journal.json": "d0c0d79757a7db8c1c8a1f59c2bf3c2c8c36ffbf478a90f629f3eb25acb32162",
+    "logs/D05CGeneration-chart-chart.json": "61c96949ab0c185ffe4d0c18a559bf6aeacd87944bbf596c00beb17e34655913",
+    "logs/D05CGeneration-chart-closed.json": "d7a43a57785edeca411c0541a402688e51a6af68295d3d00908d097a8b91b8fd",
+    "logs/D05CGeneration-chart-compile.json": "25e1cfed30bb8b4ecf7a03334b317a5cbc2ea51461d81c417986f61a692bbc47",
+    "logs/D05CGeneration-chart-hashes.json": "2ff1121dfd25f8941f5a9823d492a2f6b135415fcac24fa92be75dcb5ba634a9",
+    "logs/D05CGeneration-chart-journal.json": "dfa77d6929644cc9fb82d119b0293ce0bfb621f2775827e93288b41b4f753097",
+    "logs/D05CGreen-chart-chart.json": "e3e1954e8dd678aba4d3d7113eb52b9842179bb50d5adda2b35edf088a964135",
+    "logs/D05CGreen-chart-closed.json": "144e7756e4636c6f5bceef77a9bdcc8dbdd9ef3af26844a3e6b9b0683feb4eb0",
+    "logs/D05CGreen-chart-compile.json": "8988f5c0624b497c71eb0d47acb4a6afe2e4776371ac8bb21eb16952edc78dc3",
+    "logs/D05CGreen-chart-hashes.json": "9fb1736c80c290b56c9b0130c80168f536e9291635924438fe820b15db6dd172",
+    "logs/D05CGreen-chart-journal.json": "ce7c315d9db709205c93d72125865b357ee31b5e1b3fb26902c177231b13a51b",
+    "logs/D05CGreen-tester-hashes.json": "9fb1736c80c290b56c9b0130c80168f536e9291635924438fe820b15db6dd172",
+    "logs/D05CGreen-tester-journal.json": "dc25ee48f12e549af16fbb5c9949a994917e2443948a764831eb04b6b0a9310f",
+    "logs/D05CGreen-tester-report.json": "a1b2182d8f43756fca39df66f7e88503bbd8eb93597150870f39f1cf69d40673",
+    "logs/D05CGreen-tester-run.json": "9a6699074c9c24aad01bc3cb6467b0af8233c762f7410aff049f185936cba7fc",
+    "logs/D05CGreen-tester-wait.json": "19a02b3e17ce505eec3bf8d4226d74437ac62ca17e4087c6706d06e1159d9f6d",
+    "logs/D05CProof-chart-chart.json": "6062a70f5ec678c01faaf9a74ca1865fbf6730e3f39f79a7dcae02e6a41743b0",
+    "logs/D05CProof-chart-closed.json": "e12ee049bf007ebb61e65ed5ea5b78f4e1213a257cc91e7165a5e2c6dc9ad51b",
+    "logs/D05CProof-chart-compile.json": "750945524e4bf2e8bc5da66128dc92d24a19c941b9b81ea8523befc6fbebce88",
+    "logs/D05CProof-chart-hashes.json": "fd5def229ca59f4aa628160e7e37d3443eba2fe376e262f30e50712121994abe",
+    "logs/D05CProof-chart-journal.json": "087a917be2e9df288864d9c0f5098208180369b815ce2dd9996279d695b8bae3",
+    "logs/D05CProof-tester-hashes.json": "fd5def229ca59f4aa628160e7e37d3443eba2fe376e262f30e50712121994abe",
+    "logs/D05CProof-tester-journal.json": "7d31ec0d4790cbb17a86c6e6fab8380783a291ae4a0961ba33637882f7076cc3",
+    "logs/D05CProof-tester-report.json": "7491f2bdf314338ee69dff75ef68375b3d99478efcf5b23db108cf0929d70c6a",
+    "logs/D05CProof-tester-run.json": "8af4c9b3f6484670ffd3323de508779720275fe456531f6b83df1d00628e0b43",
+    "logs/D05CProof-tester-wait.json": "c6cc8629e0a60b3accf4174571bdebb2233cdb7b5d0ebd6fbb45bc23511a7c13",
+    "logs/D05CRed-chart-chart.json": "a98f16638b6b94e3f8033d08fa5a805308d9abdffa814805d9f792c5b2152ce2",
+    "logs/D05CRed-chart-closed.json": "fa8a8188b64d549afed70b2c2e74722469c030b81c2f5629159bb19d64bade04",
+    "logs/D05CRed-chart-compile.json": "ec9f295c2e0d002c717fb7f514ffaab804f517e8e97370f5ceb642b82a348a58",
+    "logs/D05CRed-chart-hashes.json": "71882922cadf20db4d38a2b87879b94b046e0f05c2dd88fd6f03f1e0b520f132",
+    "logs/D05CRed-chart-journal.json": "54f9ff4a492409c0b750cc242ee3859b989906d72ed5ab4c4493c2d3e39b6fd9",
+    "logs/D05CShared-chart-chart.json": "79af2c6cd84a2b153ceecda31909ffc5e32f00913815a1ff9aeefb87828c23c8",
+    "logs/D05CShared-chart-closed.json": "fb2a6d4488309afde54a65c1cc8aecd707f91db8695c71f9657a4713cf414595",
+    "logs/D05CShared-chart-compile.json": "30c0eb74175dafa7c97030916ba412be982a940059c5bd1c02976ed438ad7ad0",
+    "logs/D05CShared-chart-hashes.json": "79136123b1970f499968f33446f008564a4334fc4f9e6436a126510ec9fd0cb8",
+    "logs/D05CShared-chart-journal.json": "cd33f2608cacbec9a13db51f5bd3f5b7468a1e82fc1bba1ff4e16b7ec692e204",
+    "logs/D05CStatic-chart-chart.json": "1f07de0ecc5eef19816ad8a45171abc10d384736893ef880bb48904a6e72d91b",
+    "logs/D05CStatic-chart-closed.json": "2af5a726c6466511ca5325786d299d0ab179d421ee09aaacc5e9dc0436f25bb7",
+    "logs/D05CStatic-chart-compile.json": "5a83a28d451ed38fe1b085de4ed03fc2c5cb10090146e101e2daec4c9c94b3de",
+    "logs/D05CStatic-chart-hashes.json": "34461d576803869676adaec26a089549f25e6ab91c91778b0888b8fc32879e94",
+    "logs/D05CStatic-chart-journal.json": "f891ae77fdd90fa7c5ce2a6b2cde7803175031642f8e95733d86d4382bd71f83",
+    "logs/vendor-compile.json": "7683446506a0e10d8d1a06a756c369335441dfc77172cfe96135deedaf6faf36",
+    "logs/vendor-hashes.json": "1a21658d663b8772984f8256fc91a5d132c731e7384452b3c5c98b7531c4a791",
+    "PLAN.md": "a13f8acfccee9545702cbe109f2709e372eea3954c4dbe2043bb08c2f71552fe",
+    "proof.mq5.in": "7827f933e7ea52a2883651b8a624b32b861ccb59546c9bb498bf210485814148",
+    "RED-to-GREEN.diff": "bceb14fbb18f68b4722b387d7d08409efca92f12396fbc0d6479f99201b48ca5",
+    "red.mq5.in": "4f90799bebc370d65061e9e70332549a4d3b2a884e19cafd9e305b3c284cfd99",
+    "red_cases.mqh": "15de32127d25c10ffeced73fa50d9350fc5ff2622a609c236f5b3e3a2e282200",
+    "REPORT.md": "0aa23d506a2cbe062a40c74bdc17d9fbd6dffd084ae121fb0755b187250d6b7f",
+    "resource-inventory.json": "d0f74255a76b61ab9b9d1e3d0b8102319ab979f278de80219835c1c054d553a9",
+    "run_native.py": "8f7bde6d3485f68402b2e1f15a6ce130b2c817eb8474fc23d51975483766294f",
+    "verify.py": "e0bc6326a23eb68b1c83f8921ac44876807f97e175b10b7acfd4010307c6bea2"
+  }
+}

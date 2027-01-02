@@ -1,0 +1,372 @@
+{
+  "records_count": 61,
+  "truncated": false,
+  "records": [
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|INIT build=6410 tester=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK same_tick_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK frozen got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK delayed_advances got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK backlog_wrong_attested_tick got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK disconnect got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK disconnect_with_prior_valid_proof got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK reconnect_reject_old_epoch got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK reconnect_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK reinit_reject_old_epoch got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK reinit_certified got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK reload_reject_old_generation got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK not_synchronized got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK noncausal got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK quote_at_close got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK quote_before_close got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK quote_from_future got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK crossed_quote got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK zero_bid got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK warmup_boundary got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK warmup_exact got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK short_copy got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK empty_buffer got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK valid_equal_none got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK valid_buy got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK valid_sell got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK mtf_buy got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK mtf_sell got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK mtf_disagree got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK mtf_none got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|CHECK mtf_invalid got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 00:00:00   D05Reference|BIND count=3 fast=12 generation=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|SAMPLE initial frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=2 history_first=1735776000 bars=716340 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|SAMPLE initial frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=1 history_first=1735776000 bars=143721 main=-0.000134478660577253 signal=-1.91071612528009e-05 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|CHECK closed_consumable got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|SAMPLE initial frame=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 shift=1 history_first=1735776000 bars=48140 main=-0.0004042595796063253 signal=-0.0004220730296783264 dir=1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|AND count=3 direction=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|CLOCK tester=1 now=1797416220 estimated_server=1797416220000 quote=1797416220000 connected=1 sync=1 causal=1 attested=0 gate=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:17:00   D05Reference|CHECK operational_unattested_blocks got=0 expected=0"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|SAMPLE reread frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=31 history_first=1735776000 bars=716953 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|SAMPLE reread frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=7 history_first=1735776000 bars=143844 main=-0.000134478660577253 signal=-1.91071612528009e-05 dir=-1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|SAMPLE reread frame=2 tf=15 open=1797415200 close=1797416100 cutoff=1797416160 shift=3 history_first=1735776000 bars=48182 main=-0.0004042595796063253 signal=-0.0004220730296783264 dir=1 gen=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK repaint_same_closed_value got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK identical_reload got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK invalid_reload got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|BIND count=1 fast=12 generation=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:46:00   D05Reference|CHECK reload_one got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:47:00   D05Reference|SAMPLE one frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=32 history_first=1735776000 bars=716982 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 gen=3"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:47:00   D05Reference|CHECK one_fresh_and_old_block got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:47:00   D05Reference|BIND count=2 fast=12 generation=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:47:00   D05Reference|CHECK reload_two got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:48:00   D05Reference|SAMPLE two frame=0 tf=1 open=1797416100 close=1797416160 cutoff=1797416160 shift=33 history_first=1735776000 bars=716983 main=-0.0002414878460972325 signal=-0.0001598185190884846 dir=-1 gen=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:48:00   D05Reference|SAMPLE two frame=1 tf=5 open=1797415800 close=1797416100 cutoff=1797416160 shift=7 history_first=1735776000 bars=143850 main=-0.000134478660577253 signal=-1.91071612528009e-05 dir=-1 gen=4"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:48:00   D05Reference|CHECK two_fresh got=1 expected=1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:48:00   D05Reference|AND count=2 direction=-1"
+    },
+    {
+      "code": 0,
+      "time": "2027.01.01 15:19:03.651",
+      "source": "Core 1",
+      "message": "2026.12.16 10:48:00   D05Reference|END failures=0 stage=3"
+    }
+  ]
+}
