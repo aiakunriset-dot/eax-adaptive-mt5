@@ -10,7 +10,7 @@
 - **Canonical `main`:** `be7ea81a2bfc28b6970582f71837235d1764bc73` (fast-forwarded from `e93606b4246f9cb6187226ef2091c39830563a7b`).
 - **Documentation Branch / Worktree:** `docs/eax-wf-lean-02-20270102` at `C:\EAX\eax-adaptive-mt5\reports\eax-wf-lean-02` (branched from `be7ea81`).
 - **Governance State:** `D01` · Owner merge · `LOGICAL DESIGN FROZEN` (`MDR-20261231-29` / `MDR-20270101-01`) · `PRD HOLD` · `DEVELOPMENT HOLD` · `G7 SEALED` · `NOT READY / DISARMED`.
-- **Overall Setup Verdict:** **PARTIALLY VERIFIED (Core local reconciliation, backups, Codex QA, MT5 loopback demo check, and Drive read-only check VERIFIED; GitHub plugin OAuth sign-in, UI-only global plugin toggles, and LLM token-delta measurements remain PENDING/NOT VERIFIED).**
+- **Overall Setup Verdict:** **PARTIALLY VERIFIED (Core local reconciliation, backups, Codex QA, MT5 loopback demo check, Drive read-only check, and GitHub plugin auth/comment retrieval VERIFIED; UI-only global plugin toggles, Antigravity internal MCP session refresh, and LLM token-delta measurements remain PENDING/NOT VERIFIED).**
 
 > Setup completion does not authorize production development, new native proofs, backtesting, or live trading.
 
@@ -135,7 +135,7 @@ Per official Antigravity customization documentation (`agy-customizations/docs/j
 | Connector | Status | Observed Evidence | Notes / Action |
 | --- | --- | --- | --- |
 | Git HTTPS (`origin`) | **VERIFIED** | `git ls-remote --heads origin main` → `be7ea81...` (RC `0`, `3,624 ms`) | Push/fetch works using existing Git credentials |
-| Official GitHub plugin (`gh.cmd`) | **BLOCKED (unauthenticated)** | `gh.cmd auth status` → RC `1` (needs sign-in) | Sign in via Plugins → GitHub → Accounts to enable direct PR comment reads and draft PR creation via CLI |
+| Official GitHub plugin (`gh.cmd`) | **VERIFIED** | `gh.cmd auth status` → RC `0` (signed in as `aiakunriset-dot`, scopes `gist, read:org, repo, workflow`); retrieved PR #11 comment `8295215471`, PR #11 metadata, and PR #8 `OPS-ICM-01` mandate comment `8292517925` | Ready for read-only PR queries and authorized draft PR creation |
 | Google Drive (`gdrive readonly`) | **VERIFIED** | `download progress.json` → RC `0` (`16,233 ms`); live backfill confirmed | Keep `readonly` only; note earlier burst hit transient Drive 403 per-minute quota so throttle requests |
 | MetaEditor loopback MCP (`127.0.0.1:22345`) | **VERIFIED (loopback)** | Fresh MCP session `initialize` + `get_workspace_info` → HTTP `200` (`267.22 ms`), build `6410`, AVX2, Python 3.14 | Antigravity's built-in MCP client holds a stale session ID (`session not found`); refresh MCP in UI to restore built-in tool calls |
 | MetaTrader loopback MCP (`127.0.0.1:22346`) | **VERIFIED (loopback, DEMO)** | Fresh MCP session `initialize` + `get_trading_account_info` → HTTP `200` (`1,112.68 ms`), `type: "demo"`, `server: "Afterprime-Ltd"`, `margin_mode: "hedging"`, `connection.state: "synchronized"`, `mcp_trade_allowed: false`, build `6410` | **Informational security observation:** terminal reports `experts_trade_allowed: true` and `experts_dll_allowed: true` while `mcp_trade_allowed: false`. No terminal settings were altered. Account login/name redacted. |
@@ -175,7 +175,7 @@ Per official Antigravity customization documentation (`agy-customizations/docs/j
   - `2027-01-02T00:36:35Z` (`07:36 WIB`): `done=2,410`, `failed=36`, `remaining=875`, `gb=3.3628`, `eta_sec=516.5`
   - `2027-01-02T00:58:06Z` (`07:58 WIB`): `done=2,413`, `failed=36`, `remaining=872`, `gb=3.4605`, `eta_sec=980.7`
   - `2027-01-02T01:05:10Z` (`08:05 WIB`): `done=2,414`, `failed=36`, `remaining=871`, `gb=3.4899`, `eta_sec=1131.8`
-- **Post-completion checklist (pending backfill end):** reconcile `progress.json` vs `manifest.parquet` (`SHA-256` last observed `1bd869dd2022044c05a14f69f64e5ba0dc8a85988197e1f7ee8e33592d7acb03`, 2,511 rows); verify unique job keys & expected job universe; separate smoke, pilot, and backfill rows; reconcile storage units (`GB` vs `GiB`) & scope; dispose all 36 `EMPTY_UNEXPLAINED` (10× incomplete `2027-01` + 26× historical `2011–2013` empty months for `JP225`/`NAS100`/`WTIUSD`); never silently impute missing prices.
+- **Post-completion checklist (pending backfill end):** reconcile `progress.json` vs `manifest.parquet` (`SHA-256` last observed `1bd869dd2022044c05a14f69f64e5ba0dc8a85988197e1f7ee8e33592d7acb03`, 2,511 rows); verify unique job keys & expected job universe; separate smoke, pilot, and backfill rows; reconcile storage units (`GB` vs `GiB`) & scope (distinguishing `progress.json` GB from projected raw storage); dispose all 36 `EMPTY_UNEXPLAINED` entries as unresolved dispositions (10 current partial-month `2027-01` entries + 26 historical `2011–2013` entries — not necessarily 26 distinct months; do not infer cause or silently impute missing prices).
 - **Mapping & G7 gates:** `JP225` (`jpnidxjpy` vs Afterprime `JPN225`) remains **BLOCKED** pending benchmark equivalence; `WTIUSD` (`lightcmdusd` vs `XTIUSD`) requires rollover/pricing basis validation. **An empty `holdout_start` is NOT evidence of G7 isolation.** No raw payload audit or backtest before explicit development-only boundaries and G0 approval.
 
 ---
@@ -209,7 +209,7 @@ Steps:
 
 | # | Scope / Task | Exact Ref | Status | Next Action / Gate |
 | --- | --- | --- | --- | --- |
-| 1 | `EAX-WF-LEAN-01/02` & SSOT Sync | PR #11 (`cdd87f1`), `docs/eax-wf-lean-02-20270102`, `main` @ `be7ea81` | `PARTIALLY VERIFIED` | Owner merges draft PR; optional UI toggles for global `superpowers`/`linear`/`context7`/`gemini-api`; sign in to GitHub plugin; refresh MT5 MCP in UI |
+| 1 | `EAX-WF-LEAN-01/02` & SSOT Sync | PR #11 (`cdd87f1`), `docs/eax-wf-lean-02-20270102`, `main` @ `be7ea81` | `PARTIALLY VERIFIED` | Owner reviews/merges draft PR; optional UI toggles for global `superpowers`/`linear`/`context7`/`gemini-api`; refresh MT5 MCP in UI |
 | 2 | `D05-C DELTA-01` (`AR01`/`AR05`) | PR #10 (`9cf39f0` / `4fea851`) | `PARTIALLY VERIFIED` | **Verified Codex proof preserved; do NOT rerun** |
 | 3 | Claude Independent Offline Audit | PR #10 + sanitized ZIP `8a9e0a9b...` | `PENDING / BLOCKED` | Owner privately relays ZIP; Claude executes verifier and posts verdict |
 | 4 | `WP01` & `D05-B` | `reports/wp01-20270101/closure`, `bdfabaf` | `WP01 PARTIALLY VERIFIED`; `D05-B VERIFIED (scoped)` | Carry unresolved provenance and F3/F4/F5 limitations |
@@ -218,18 +218,18 @@ Steps:
 | 7 | `AR04` Historical Causality | `AR02-AR04-PLAN.md` (`4fea851`) | `NOT VERIFIED` | Owner approves dev-only history manifests & native scope |
 | 8 | `WP02 / G0` Historical Data QA | Drive `/MyDrive/EAX_DATA` (live backfill) | `IN PROGRESS / G0 BLOCKED` | Wait for 871 remaining jobs, reconcile `progress.json` vs `manifest.parquet`, resolve 36 empties / `JP225` / `WTIUSD`, pin explicit dev-only G7 cutoff |
 | 9 | `OPS-LOCAL-01/02` | PR #8 (`c5be317`), PR #9 (`3b69e9f`) | `DEFERRED (not canceled)` | Do not execute during setup closure; reopen only on unmet requirement |
-| 10 | `OPS-ICM-01` | [PR #8 comment 8292517925](https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/8#issuecomment-8292517925) | `DEFERRED (not canceled)` | Conditional isolated pilot only (not permanent install). Retain gates: >=10 paired tasks, >=20% median productivity improvement, safety accuracy, and independent security review. Comment body `DATA NOT AVAILABLE` locally until GitHub plugin signs in. |
+| 10 | `OPS-ICM-01` | [PR #8 comment 8292517925](https://github.com/aiakunriset-dot/eax-adaptive-mt5/pull/8#issuecomment-8292517925) (verbatim mandate **VERIFIED** via `gh.cmd`) | `DEFERRED (not canceled)` | Conditional isolated pilot only (`https://github.com/rtk-ai/icm`, beta, pinned release, disposable project-local DB outside Git, local keyword mode initially, no global/remote/production changes). Retain gates: >=10 paired tasks (fresh sessions, same model/config), >=20% median total token reduction **OR** >=20% median elapsed-time reduction with no material regression in the other metric, 100% safety/authority accuracy, zero forbidden-data access/policy overwrite, independent security review; journal `docs/journal/20270102-codex-eax-ops-icm-01.md` on isolated branch. No pilot during setup closure. |
 
 ---
 
 ## 10. Remaining Blockers
 
-1. **Official GitHub plugin (`gh.cmd`) unauthenticated:** Draft PR creation via CLI and direct PR comment retrieval (e.g., PR #8 ICM mandate text) require owner sign-in in Plugins → GitHub → Accounts. Branch push via `git` works independently.
-2. **Antigravity built-in MCP client stale session IDs:** Direct loopback HTTP probes verified both `metaeditor` (22345) and `metatrader` (22346, DEMO), while Antigravity's internal client returned `session not found` — needs UI MCP reconnect/refresh.
-3. **No workspace-scoped global plugin/skill override in Antigravity:** Toggling `superpowers`, `linear`, `context7`, and `gemini-api` requires owner UI action.
-4. **LLM startup token delta / savings telemetry:** `NOT VERIFIED / DATA NOT AVAILABLE`.
-5. **Dukascopy backfill still running (`871` remaining as of `08:05 WIB`)**, `JP225` benchmark equivalence `BLOCKED`, `WTIUSD` rollover/basis pending, explicit G7 dev-only cutoff pending.
-6. **Claude independent audit of PR #10** pending private owner relay.
+1. **Antigravity built-in MCP client stale session IDs:** Direct loopback HTTP probes verified both `metaeditor` (22345) and `metatrader` (22346, DEMO), while Antigravity's internal client returned `session not found` — needs UI MCP reconnect/refresh.
+2. **No workspace-scoped global plugin/skill override in Antigravity:** Toggling `superpowers`, `linear`, `context7`, and `gemini-api` requires owner UI action.
+3. **LLM startup token delta / savings telemetry:** `NOT VERIFIED / DATA NOT AVAILABLE`.
+4. **Dukascopy backfill still running (`871` remaining as of `08:05 WIB`)**, 36 `EMPTY_UNEXPLAINED` dispositions unresolved, `JP225` benchmark equivalence `BLOCKED`, `WTIUSD` rollover/basis pending, explicit G7 dev-only cutoff pending.
+5. **Claude independent audit of PR #10** pending private owner relay.
+6. *(Resolved 2027-01-02 08:33 WIB)* Official GitHub plugin (`gh.cmd`) authenticated as `aiakunriset-dot`; PR #11 comment `8295215471` and PR #8 `OPS-ICM-01` mandate comment `8292517925` retrieved and verified.
 
 ---
 
@@ -252,12 +252,12 @@ Verified EAX-WF-LEAN-02 state (2027-01-02):
 - 9 worktrees verified (dirty Dukascopy @ 9bf6342 with local max_parallel_symbols=1 and WP01 @ e93606b preserved; new clean doc worktree reports/eax-wf-lean-02 @ be7ea81).
 - Global configs unchanged (Antigravity lacks workspace-scoped override for global plugins/skills).
 - Codex CLI independent read-only QA: PASS (12/12, session 01a2d3f2-5a29-7c13-82c0-81a8d964514c, NTFS root parity confirmed, fresh SOP ACK recorded).
-- Connectors: Git HTTPS ok; gdrive readonly ok (Colab backfill done=2414, failed=36, remaining=871, 3.4899 GB as of 08:05 WIB, max_parallel_symbols=2 untouched); MT5/MetaEditor loopback read-only ok (DEMO, hedging, build 6410, mcp_trade_allowed=false; UI MCP refresh needed for stale session); GitHub plugin needs owner sign-in for PR comments/CLI draft PR.
+- Connectors: Git HTTPS ok; GitHub plugin (`gh.cmd`) ok (verified PR #11 comment 8295215471 & PR #8 comment 8292517925); gdrive readonly ok (Colab backfill done=2414, failed=36, remaining=871, 3.4899 GB as of 08:05 WIB, max_parallel_symbols=2 untouched); MT5/MetaEditor loopback read-only ok (DEMO, hedging, build 6410, mcp_trade_allowed=false; UI MCP refresh needed for stale session).
 - D05-C offline ZIP verified (SHA-256 8a9e0a9bc01f464be9fd9579f22479c1a27e1dd7a7c8234c48c1b0f950557ea1); do NOT rerun AR01/AR05.
-- Deferred queue items retained: OPS-LOCAL-01/02 and OPS-ICM-01 (PR #8 comment 8292517925; >=10 paired tasks, >=20% median productivity gate, safety accuracy, security review).
+- Deferred queue items retained: OPS-LOCAL-01/02 and OPS-ICM-01 (PR #8 comment 8292517925 verbatim mandate verified; https://github.com/rtk-ai/icm beta, >=10 paired tasks, >=20% median token OR time reduction with no material regression, 100% safety accuracy, independent security review).
 
 Next authorized steps (after owner approval):
-1. Sign in to GitHub plugin and open/merge draft PR for docs/eax-wf-lean-02-20270102; optionally toggle unused global plugins in UI and refresh MT5 MCP sessions.
+1. Owner reviews and merges draft PR for docs/eax-wf-lean-02-20270102; optionally toggles unused global plugins in UI and refreshes MT5 MCP sessions.
 2. Relay sanitized D05-C ZIP privately to Claude for PR #10 independent audit.
 3. Once Colab Dukascopy backfill finishes, perform post-completion reconciliation of progress.json vs manifest.parquet, resolve 36 EMPTY_UNEXPLAINED, JP225/WTIUSD mapping, and explicit dev-only G7 cutoff before any raw audit or G0 approval.
 ```
