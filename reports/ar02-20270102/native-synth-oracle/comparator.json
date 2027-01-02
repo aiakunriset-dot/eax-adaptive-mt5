@@ -1,0 +1,171 @@
+{
+  "schema_version": "eax-ar02-native-synth-comparator-v1",
+  "purpose": "Independent sealed oracle and comparator contract for EAX-AR02 manufactured synthetic native verification. No tolerance relaxation.",
+  "symbol": "EAX_SYN_AR02_70102",
+  "fixture_json_sha256": "4e067d780bc14cddac1e34af337895597aa259ed30fc07fe0cb73648d78b116a",
+  "expected_rows_per_run": 90,
+  "expected_prefix_rows_per_run": 15,
+  "expected_extension_rows_per_run": 75,
+  "expected_acquire_release_pairs_per_run": 30,
+  "expected_custom_indicator_loads_per_run": 24,
+  "expected_custom_indicator_removals_per_run": 24,
+  "expected_phases": [
+    1440,
+    1500
+  ],
+  "expected_cutoffs": [
+    1440,
+    1455,
+    1470,
+    1485,
+    1500
+  ],
+  "expected_timeframes_min": [
+    1,
+    5,
+    15
+  ],
+  "key_fields": [
+    "symbol",
+    "phase",
+    "cutoff_min",
+    "provider",
+    "tf_min",
+    "open_time",
+    "close_time",
+    "shift",
+    "bufA",
+    "bufB"
+  ],
+  "provider_contracts": {
+    "0": {
+      "name": "A",
+      "ex5_sha256": "3b61bab77aa48754fdb2fe3bbd9bdabde0b7d237f3a5fa015285ba3e9051e4f6",
+      "ex5_bytes": 8448,
+      "buffers": [
+        0,
+        1
+      ],
+      "param_signature": {
+        "kind": 43,
+        "count": 2,
+        "offset": 1
+      },
+      "math_rule": "dir = sign(close[idx] - close[idx-5]); valA == float(dir); bitsB_u64 == 4652016544738862694 (1001.05)"
+    },
+    "1": {
+      "name": "B",
+      "ex5_sha256": "c56756fc2580c1ac3780482b65c0ba374e30273ce326bf13d357020e22c46cd9",
+      "ex5_bytes": 8324,
+      "buffers": [
+        0,
+        1
+      ],
+      "param_signature": {
+        "kind": 43,
+        "count": 3,
+        "offset": 1
+      },
+      "math_rule": "dir = -sign(close[idx] - close[idx-5]) == -dir(A); valA == float(dir); bitsB_u64 == 4656519924573858798 (2002.050025)"
+    },
+    "2": {
+      "name": "J20",
+      "ex5_sha256": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "ex5_bytes": 43802,
+      "buffers": [
+        2,
+        3
+      ],
+      "param_signature": {
+        "kind": 43,
+        "count": 17,
+        "offset": 1
+      },
+      "math_rule": "finite non-EMPTY_VALUE; dir == sign(valA); valB == float(dir); distinct bitsA_u64 vs J20.5 on all 18 pairs"
+    },
+    "3": {
+      "name": "J20.5",
+      "ex5_sha256": "66237ffced3d1746c56ec108fc026b7ff4682f9bbd3737ca31fc03225c839ea6",
+      "ex5_bytes": 43802,
+      "buffers": [
+        2,
+        3
+      ],
+      "param_signature": {
+        "kind": 43,
+        "count": 17,
+        "offset": 1
+      },
+      "math_rule": "finite non-EMPTY_VALUE; dir == sign(valA); valB == float(dir); distinct bitsA_u64 vs J20 on all 18 pairs"
+    },
+    "4": {
+      "name": "MACD",
+      "ex5_sha256": null,
+      "ex5_bytes": null,
+      "buffers": [
+        0,
+        1
+      ],
+      "param_signature": {
+        "kind": 23,
+        "count": 4,
+        "offset": 0
+      },
+      "math_rule": "native iMACD(12,26,9,PRICE_CLOSE); finite non-EMPTY_VALUE; dir == sign(valA - valB); independent Python EMA12/EMA26/SMA9 cross-check <= 1e-12"
+    }
+  },
+  "same_environment_numeric_rule": "exact_ieee754_u64_bits_equality",
+  "tolerance_relaxation_allowed": false,
+  "exact_discrete_fields": [
+    "key",
+    "dir",
+    "bars_calculated",
+    "copyA",
+    "copyB"
+  ],
+  "closed_bar_stability_rule": {
+    "cutoff_min": 1440,
+    "phase_prefix": 1440,
+    "phase_extension": 1500,
+    "pair_count": 15,
+    "invariant_fields": [
+      "open_time",
+      "close_time",
+      "bufA",
+      "bufB",
+      "bitsA_u64",
+      "bitsB_u64",
+      "dir"
+    ],
+    "shift_delta_formula": "60 // tf_min",
+    "bars_calculated_formula": "phase // tf_min + 1"
+  },
+  "lifecycle_rules": {
+    "service_events": [
+      "started",
+      "stopped",
+      "disabled"
+    ],
+    "terminal_shutdown_suffix": "shutdown with 0",
+    "forbidden_terminal_substrings": [
+      "authorized on",
+      "login on",
+      "order ",
+      "deal ",
+      "position ",
+      "AutoTrading enabled"
+    ]
+  },
+  "required_negative_controls": [
+    "wrong_tf",
+    "adjacent_bar",
+    "swapped_buffers",
+    "mutated_ieee754_bit",
+    "mutated_direction",
+    "truncated_row_count",
+    "duplicate_row_key",
+    "failed_release_ack",
+    "wrong_param_signature",
+    "prefix_stability_drift"
+  ]
+}

@@ -1,0 +1,60 @@
+LL	0	19:09:49.756	Terminal	453 files updated
+NF	0	19:09:56.339	Terminal	MetaTrader 5 x64 build 6410 started for MetaQuotes Ltd.
+EI	3	19:09:56.347	MCP	bind error [loopback endpoint already in use]
+ED	3	19:09:56.347	Compiler	Please update your MetaEditor to the latest version
+DG	2	19:09:59.708	MQL5.community	authorization failed
+RH	0	19:10:18.271	Services	service 'AR02Reference' started
+PN	0	19:10:18.417	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) loaded succesfully
+OO	0	19:10:18.525	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) removed
+HP	0	19:10:18.564	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) loaded succesfully
+GF	0	19:10:18.672	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) removed
+CE	0	19:10:18.753	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+NP	0	19:10:18.863	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+CO	0	19:10:18.865	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+QO	0	19:10:18.983	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+ID	0	19:10:19.084	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) loaded succesfully
+OJ	0	19:10:19.193	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) loaded succesfully
+FL	0	19:10:19.222	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) removed
+LP	0	19:10:19.308	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) removed
+JK	0	19:10:19.311	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+HJ	0	19:10:19.413	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+FE	0	19:10:19.418	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+JQ	0	19:10:19.529	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+IQ	0	19:10:19.629	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) loaded succesfully
+FS	0	19:10:19.737	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) loaded succesfully
+IE	0	19:10:19.750	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) removed
+QI	0	19:10:19.847	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) removed
+KQ	0	19:10:19.849	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+PO	0	19:10:19.959	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+QH	0	19:10:19.962	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+RI	0	19:10:20.078	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+PI	0	19:10:20.180	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) loaded succesfully
+QL	0	19:10:20.290	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M1) removed
+ES	0	19:10:20.290	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) loaded succesfully
+GS	0	19:10:20.392	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M1) removed
+IH	0	19:10:20.396	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+JF	0	19:10:20.511	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) loaded succesfully
+HP	0	19:10:20.527	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+CL	0	19:10:20.623	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M1) removed
+IG	0	19:10:20.723	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) loaded succesfully
+QF	0	19:10:20.834	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M5) removed
+EI	0	19:10:20.834	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) loaded succesfully
+GR	0	19:10:20.947	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+QO	0	19:10:20.961	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M5) removed
+PO	0	19:10:21.050	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+FH	0	19:10:21.053	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) loaded succesfully
+OF	0	19:10:21.178	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M5) removed
+HN	0	19:10:21.270	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) loaded succesfully
+CP	0	19:10:21.380	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) loaded succesfully
+IP	0	19:10:21.393	Indicators	custom indicator TPV_PinProviderA (EAX_SYN_AR02_70102,M15) removed
+JK	0	19:10:21.492	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+NJ	0	19:10:21.506	Indicators	custom indicator TPV_PinProviderB (EAX_SYN_AR02_70102,M15) removed
+GR	0	19:10:21.601	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+MM	0	19:10:21.604	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) loaded succesfully
+DL	0	19:10:21.716	Indicators	custom indicator JackJill(bar)_MTF (EAX_SYN_AR02_70102,M15) removed
+MK	0	19:10:21.812	Services	service 'AR02Reference' stopped
+OS	2	19:10:31.547	MQL5.community	authorization failed
+IK	0	19:11:10.399	Services	service 'AR02Reference' disabled
+EP	0	19:11:15.394	Terminal	exit with code 0
+JF	0	19:11:15.603	Terminal	stopped with 0
+GE	0	19:11:15.728	Terminal	shutdown with 0
