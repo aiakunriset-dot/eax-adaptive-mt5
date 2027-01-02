@@ -1,0 +1,25 @@
+{
+  "scope": "AR02 logic RED source and compilation only",
+  "original_commit": "9cf39f050e4f1c03b07e5c953a4627594ca3287f",
+  "original_sha256": "aca9a57950daee4ebad5ccff841d306ba9692ec2771f1fd86593b3c8d22fd940",
+  "binding_start_to_before_Read_sha256": "c5735ad71be148cb2b78a1885fbdbd410f3fff6587f34a0a6d75713d7508ab77",
+  "restored_binding_exact": true,
+  "release_peer_direction_checked": true,
+  "static_forbidden_call_scan_hits": 0,
+  "compiler_exit": 1,
+  "compiler_result": "Result: 0 errors, 0 warnings, 3704 ms elapsed, cpu='X64 Regular'",
+  "raw_log_sha256": "31185c384dbefab223acfd45730f4c8d93938e4c00e59f3111f92afedbcdb701",
+  "private_ex5_sha256": "cf406b56a6313cc84e2315d106a4f3a84786d53ae24ceb81d363c923ed24bd25",
+  "files": {
+    "AR02Red.mq5": "f60818afa160de7486aef0f3243f8ac11449e4a2a9ec03dc28756bc51d47bc76",
+    "original-to-red.diff": "023f80a036b653119e432bbeb6067f825621eee53d7d85e2e2b79672cabb82a8",
+    "compile.log.txt": "d3238f6c4ccdde9d1593d94216d4f2f2e0f6325bba108d480d420f21b9cb1e50"
+  },
+  "runtime_dispatched": false,
+  "runtime_cases_observed": 0,
+  "RED": "NOT VERIFIED",
+  "GREEN": "NOT VERIFIED",
+  "mutations": "NOT VERIFIED",
+  "regression": "NOT VERIFIED",
+  "B3_B4": "BLOCKED"
+}
